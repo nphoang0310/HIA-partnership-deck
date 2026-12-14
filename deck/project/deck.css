@@ -604,6 +604,9 @@ section.dark .foot p { color: #8FA79F; }
 .bx-glow { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
 
 .mx-src.mx-brand { padding: 4px 16px; bottom: auto; top: 12px; }
-#danh-muc .mx-ph { background: #FFFFFF; height: 250px; }
-#danh-muc .mx-ph img.p { height: 250px; padding-top: 30px; box-sizing: border-box; }
+#danh-muc .mx-ph { background: #FFFFFF; height: 214px; }
+#danh-muc .mx-ph img.p { height: 214px; padding-top: 26px; box-sizing: border-box; }
+#danh-muc .mx { margin-top: 26px; }
 .mx-src.mx-brand p { font-weight: 700; letter-spacing: 0.02em; }
+.mxc.mx-star { border: 2px solid var(--gold); }
+.mxc.mx-star .mx-src.mx-brand { background: var(--gold-ink); }
