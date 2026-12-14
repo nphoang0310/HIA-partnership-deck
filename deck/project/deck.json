@@ -55,8 +55,9 @@
       "start": "tai-san"
     },
     "s4": {
+      "before": null,
       "description": "Chia doanh thu, kênh bán và cách tham gia",
-      "start": "chia-doanh-thu"
+      "start": "so-sanh-thiet-ke"
     },
     "s5": {
       "description": "Phụ lục: benchmark và nguồn số liệu",
