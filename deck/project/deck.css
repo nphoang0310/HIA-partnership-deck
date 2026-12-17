@@ -657,3 +657,7 @@ section.dark .foot p { color: #8FA79F; }
 .vt-lab.vt-lab2 i { margin-top: 5px; }
 .vt-lab.vt-lab2 p { font-size: 24px; line-height: 1.3; color: var(--body); }
 #gioi-thieu p.g-x::before { content: ''; position: absolute; left: 0; top: 11px; width: 14px; height: 14px; border-radius: 50%; border: 3px solid var(--red); box-sizing: border-box; }
+#loi-ich-kd .kd-items { padding: 20px 26px 24px; gap: 14px; }
+#loi-ich-kd .kd-items p { font-size: 26px; line-height: 1.28; }
+#loi-ich-kd .kd-items p::before { top: 10px; }
+#loi-ich-kd .kd-vis { height: 200px; }
