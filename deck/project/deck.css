@@ -661,3 +661,22 @@ section.dark .foot p { color: #8FA79F; }
 #loi-ich-kd .kd-items p { font-size: 26px; line-height: 1.28; }
 #loi-ich-kd .kd-items p::before { top: 10px; }
 #loi-ich-kd .kd-vis { height: 200px; }
+
+/* cam-on v5: museum scene, one camera push shared by both photos */
+#cam-on { background: #0b1512; }
+#cam-on .bx-stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
+#cam-on .bx-stage .bx-img { animation: none; transform-origin: 76% 52%; }
+#cam-on .bx-stage { animation: bxpush 26s ease-in-out infinite alternate; transform-origin: 76% 52%; }
+@keyframes bxpush { from { transform: scale(1); } to { transform: scale(1.07); } }
+#cam-on .bx-open.fragment { opacity: 0; transform: none; filter: brightness(0.7); transition: opacity 1.8s ease, filter 2.4s ease; }
+#cam-on .bx-open.fragment.visible { opacity: 1; filter: brightness(1); }
+#cam-on .ty-veil { left: 0; right: auto; background: linear-gradient(90deg, rgba(8,18,15,0.88) 0%, rgba(8,18,15,0.62) 34%, rgba(8,18,15,0) 56%); }
+#cam-on .bx-glow { mix-blend-mode: screen; }
+#cam-on .bx-glow.fragment { opacity: 0; transform: none; transition: opacity 2.2s ease 0.6s; }
+#cam-on .bx-glow.fragment.visible { opacity: 1; }
+#cam-on .bx-val.fragment { width: 300px; opacity: 0; transform: translateY(380px) scale(0.3); transition: opacity 1s ease, transform 1.6s cubic-bezier(.16,.8,.24,1); }
+#cam-on .bx-val.fragment.visible { opacity: 1; transform: none; }
+#cam-on .bx-val .ic { width: 104px; height: 104px; border: 2px solid rgba(255,226,168,0.9); background: radial-gradient(circle, rgba(60,40,10,0.55), rgba(8,18,15,0.8)); box-shadow: 0 0 36px rgba(255,200,110,0.45); }
+#cam-on .bx-val .ic x-icon { color: #FFE2A8; }
+#cam-on .bx-val .ic { animation: bxhalo 3.6s ease-in-out infinite; }
+@keyframes bxhalo { 0%, 100% { box-shadow: 0 0 22px rgba(255,200,110,0.3); } 50% { box-shadow: 0 0 48px rgba(255,200,110,0.65); } }
