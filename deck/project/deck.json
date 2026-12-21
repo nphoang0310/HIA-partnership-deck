@@ -25,17 +25,17 @@
     "gioi-thieu",
     "he-sinh-thai",
     "mo-hinh",
-    "thach-thuc",
     "luan-diem",
+    "thach-thuc",
     "tai-san",
     "danh-muc",
-    "loi-ich",
+    "so-sanh-thiet-ke",
     "loi-ich-kd",
     "thi-truong",
     "chia-doanh-thu",
     "gia-tri-tem",
-    "so-sanh-thiet-ke",
     "kenh-ban",
+    "loi-ich",
     "de-xuat",
     "cam-on",
     "benchmark",
@@ -60,7 +60,7 @@
     "s4": {
       "before": null,
       "description": "Chia doanh thu, kênh bán và cách tham gia",
-      "start": "so-sanh-thiet-ke"
+      "start": "kenh-ban"
     },
     "s5": {
       "description": "Phụ lục: benchmark và nguồn số liệu",
