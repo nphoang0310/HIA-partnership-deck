@@ -24,9 +24,9 @@
     "cover",
     "gioi-thieu",
     "he-sinh-thai",
-    "luan-diem",
     "mo-hinh",
     "thach-thuc",
+    "luan-diem",
     "tai-san",
     "danh-muc",
     "loi-ich",
@@ -47,9 +47,10 @@
       "start": "cover"
     },
     "s2": {
-      "before": null,
+      "before": "tai-san",
       "description": "Thị trường và cách hệ sinh thái vận hành",
-      "start": "mo-hinh"
+      "seq": 0,
+      "start": null
     },
     "s3": {
       "before": null,
