@@ -789,3 +789,14 @@ section.dark .foot p { color: #D9B79A; }
 .ml-row.hia .ml-no { color: var(--gold-light); }
 .ml-row.hia h3, .ml-row.hia .ml-pg { color: var(--cream); }
 .ml-row.hia .ml-body p { color: #F3D9A8; }
+
+
+/* section marker on the right edge: Phần 1, 2, 3 */
+.sn { position: absolute; right: 40px; top: 448px; width: 48px; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+.sn::before { content: ""; position: absolute; left: 23px; top: 24px; bottom: 24px; width: 2px; background: rgba(127,61,17,0.3); }
+.sn p { position: relative; width: 48px; height: 48px; box-sizing: border-box; border-radius: 50%; border: 2px solid rgba(127,61,17,0.45); background: var(--cream); color: var(--gold-ink); font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.sn p.on { background: var(--gold-ink); border-color: var(--gold-ink); color: var(--gold-light); box-shadow: 0 0 0 5px rgba(232,188,66,0.35); }
+section.alt .sn p:not(.on) { background: var(--cream-2); }
+section.dark .sn::before { background: rgba(232,188,66,0.4); }
+section.dark .sn p { background: var(--green); border-color: rgba(232,188,66,0.55); color: var(--gold-light); }
+section.dark .sn p.on { background: var(--gold-light); border-color: var(--gold-light); color: var(--ink); }
