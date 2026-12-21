@@ -1,0 +1,60 @@
+{
+  "v": 5,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-21T02:17:17Z"
+  },
+  "lists": "css",
+  "format": {
+    "v": 1,
+    "shared": [
+      "project/deck.css"
+    ]
+  },
+  "title": "HIA – Mời nhà thiết kế cùng sáng tạo từ di sản",
+  "cover": "cover",
+  "order": [
+    "cover",
+    "gioi-thieu",
+    "toan-canh",
+    "doi-tuong",
+    "gia-tri",
+    "kho-tu-lieu",
+    "hoa-tiet",
+    "quy-trinh",
+    "kenh",
+    "quan-he",
+    "dong-tien",
+    "he-sinh-thai",
+    "loi-moi"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Lời mời, HIA là ai và toàn cảnh mô hình hợp tác",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Nhà thiết kế nhận được gì: giá trị, kho tư liệu, hoạ tiết thành sản phẩm",
+      "start": "doi-tuong"
+    },
+    "s3": {
+      "description": "Cách cộng tác, cửa vào và mối quan hệ lâu dài",
+      "start": "quy-trinh"
+    },
+    "s4": {
+      "description": "Dòng tiền, đối tác và lời mời tham gia",
+      "start": "dong-tien"
+    }
+  },
+  "faces": {
+    "be-vietnam-pro": {
+      "family": "Be Vietnam Pro",
+      "href": "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    },
+    "playfair-display": {
+      "family": "Playfair Display",
+      "href": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    }
+  },
+  "designSystems": []
+}
