@@ -22,6 +22,7 @@
   "lists": "css",
   "order": [
     "cover",
+    "muc-luc",
     "gioi-thieu",
     "he-sinh-thai",
     "mo-hinh",
@@ -38,7 +39,6 @@
     "loi-ich",
     "de-xuat",
     "cam-on",
-    "benchmark",
     "nguon"
   ],
   "sections": {
@@ -63,8 +63,9 @@
       "start": "kenh-ban"
     },
     "s5": {
+      "before": null,
       "description": "Phụ lục: benchmark và nguồn số liệu",
-      "start": "benchmark"
+      "start": "nguon"
     }
   },
   "title": "HIA – Mời hợp tác khai thác giá trị di sản"
