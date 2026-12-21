@@ -728,15 +728,32 @@ section.dark .foot p { color: #D9B79A; }
 /* gioi-thieu: content centred after the gaps strip moved to he-sinh-thai */
 .gt { margin-top: 96px; }
 
-/* mo-hinh gaps */
-.mh-solid { position: absolute; left: 0; top: 0; width: 1664px; height: 220px; }
-.mh-solid.fragment { opacity: 0; transform: none; transition: opacity 0.8s ease 1.2s; }
-.mh-solid.fragment.visible { opacity: 1; }
-.mh-gap { position: absolute; top: 134px; width: 220px; height: 76px; box-sizing: border-box; padding: 0 8px; border-radius: 14px; background: var(--gold-light); box-shadow: 0 0 0 4px rgba(232,188,66,0.25); display: flex; align-items: center; justify-content: center; }
-.mh-gap p { font-size: 24px; line-height: 1.12; font-weight: 700; color: var(--green-deep); text-align: center; }
-.mh-gap.fragment { opacity: 0; transform: scale(0.6); transition: opacity 0.5s ease, transform 0.6s cubic-bezier(.2,.8,.2,1.3); }
-.mh-gap.fragment.visible { opacity: 1; transform: none; }
-
+/* mo-hinh: chain with HIA bridges */
+#mo-hinh { background: #28425B; }
+#mo-hinh .mh { position: absolute; left: 128px; top: 300px; width: 1664px; height: 340px; }
+#mo-hinh .mh-line, #mo-hinh .mh-draw { position: absolute; left: 0; top: 0; width: 1664px; height: 120px; }
+.mh-draw path { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.1s cubic-bezier(.4,0,.2,1); }
+.mh-draw.fragment { opacity: 1; transform: none; }
+.mh-draw.fragment.visible path { stroke-dashoffset: 0; }
+.mh-node { position: absolute; top: 16px; width: 88px; height: 88px; box-sizing: border-box; border-radius: 50%; background: #1C3045; border: 3px solid #E8BC42; display: flex; align-items: center; justify-content: center; }
+.mh-node x-icon { width: 44px; height: 44px; color: #E8BC42; }
+.mh-chip { position: absolute; top: 28px; width: 168px; height: 64px; box-sizing: border-box; padding: 0 10px; border-radius: 12px; background: #E8BC42; box-shadow: 0 0 0 5px rgba(232,188,66,0.22); display: flex; align-items: center; justify-content: center; }
+.mh-chip p { font-size: 24px; line-height: 1.08; font-weight: 700; color: #28425B; text-align: center; }
+.mh-chip.fragment { opacity: 0; transform: scale(0.5); transition: opacity 0.4s ease, transform 0.55s cubic-bezier(.2,.8,.2,1.3); }
+.mh-chip.fragment.visible { opacity: 1; transform: none; }
+.mh-cols { position: absolute; left: 0; top: 128px; width: 1664px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 24px; }
+.mh-cols div { text-align: center; }
+.mh-cols .no { font-size: 24px; font-weight: 800; color: #E8BC42; }
+.mh-cols h3 { font-size: 28px; line-height: 1.2; font-weight: 700; color: var(--cream); margin-top: 2px; }
+.mh-cols p { font-size: 24px; line-height: 1.3; color: var(--on-dark); margin-top: 8px; }
+.mh-cols p.no { margin-top: 0; color: #E8BC42; }
+.mh-key { position: absolute; left: 128px; top: 660px; display: flex; align-items: center; gap: 14px; }
+.mh-key span { width: 44px; height: 26px; border-radius: 6px; background: #E8BC42; }
+.mh-key p { font-size: 24px; color: var(--cream); }
+.mh-key.fragment { opacity: 0; transform: none; transition: opacity 0.6s ease 1.5s; }
+.mh-key.fragment.visible { opacity: 1; }
+#mo-hinh .hia-band { position: absolute; left: 128px; top: 724px; width: 1664px; box-sizing: border-box; margin: 0; padding: 20px 32px; }
+#mo-hinh .hia-band p:not(.tag) { font-size: 26px !important; line-height: 1.3 !important; }
 
 /* de-xuat: light theme, icons, next steps */
 #de-xuat { background: #F7F1E3; }
