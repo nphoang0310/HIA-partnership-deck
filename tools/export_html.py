@@ -20,6 +20,7 @@ sub=lambda t: re.sub(r'/_blob/([0-9a-f]{32})', lambda m: uri(m[1]), t)
 fc=open(S+'/prev/local.css').read()
 fc=re.sub(r'url\(/fonts/(f\d+\.woff2)\)', lambda m:'url(data:font/woff2;base64,'+base64.b64encode(open(S+'/prev/fonts/'+m[1],'rb').read()).decode()+')', fc)
 I={ # simple line icons, 24 viewBox
+'Book':'<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M6.5 17A2.5 2.5 0 0 0 4 19.5 2.5 2.5 0 0 0 6.5 22H20v-5"/>','Search':'<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>','Lock':'<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>','Database':'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
 'Globe':'<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/>',
 'Verified':'<path d="M12 2l2.4 1.8 3-.2.9 2.9 2.5 1.7-1 2.8 1 2.8-2.5 1.7-.9 2.9-3-.2L12 22l-2.4-1.8-3 .2-.9-2.9-2.5-1.7 1-2.8-1-2.8 2.5-1.7.9-2.9 3 .2z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
 'CheckCircle':'<circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/>',
