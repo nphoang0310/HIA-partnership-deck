@@ -268,3 +268,21 @@ section#loi-moi h2.title { font-size: 112px; line-height: 1.02; letter-spacing: 
 .lm-f .k { font-size: 24px; color: var(--muted); }
 .lm-f .v { font-size: 30px; font-weight: 700; color: var(--ink); margin-top: 2px; }
 .lm-card img { position: absolute; left: 48px; bottom: 36px; height: 52px; width: auto; }
+
+/* ---------- thach-thuc: pains → HIA answers ---------- */
+.tt-hd { position: absolute; margin: 0; top: 296px; font-size: 24px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-ink); }
+.tt-rows { position: absolute; left: 128px; top: 340px; width: 1664px; display: flex; flex-direction: column; }
+.tt-row { display: grid; grid-template-columns: 600px 112px 952px; align-items: center; height: 116px; border-top: 1px solid var(--line); }
+.tt-row:last-child { border-bottom: 1px solid var(--line); }
+.tt-p { display: flex; gap: 18px; align-items: center; }
+.tt-p svg { flex: none; }
+.tt-p h3 { font-size: 28px; line-height: 1.2; font-weight: 700; color: var(--ink); }
+.tt-p p { font-size: 24px; line-height: 1.3; color: var(--muted); margin-top: 4px; }
+.tt-ar { justify-self: center; }
+.tt-o { display: flex; gap: 20px; align-items: center; height: 100px; box-sizing: border-box; padding: 0 24px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); }
+.tt-o .no { font-family: var(--serif); font-style: italic; font-size: 40px; line-height: 1; color: var(--gold); flex: none; }
+.tt-o p { font-size: 24px; line-height: 1.32; color: var(--body); }
+.tt-money { background: var(--deep); border-color: var(--deep); }
+.tt-money .pct { font-family: var(--serif); font-size: 64px; font-weight: 700; line-height: 1; color: var(--champagne); flex: none; white-space: nowrap; }
+.tt-money p { color: var(--on-dark); }
+.tt-money b { color: var(--champagne); }
