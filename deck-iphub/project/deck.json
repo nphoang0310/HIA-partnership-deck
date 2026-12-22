@@ -1,0 +1,72 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-12-11T08:00:28Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "faces": {
+    "be-vietnam-pro": {
+      "family": "Be Vietnam Pro",
+      "href": "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "muc-luc",
+    "gioi-thieu",
+    "he-sinh-thai",
+    "mo-hinh",
+    "luan-diem",
+    "thach-thuc",
+    "tai-san",
+    "danh-muc",
+    "ip-hub",
+    "loi-ich-kd",
+    "chia-doanh-thu",
+    "thi-truong",
+    "gia-tri-tem",
+    "kenh-ban",
+    "loi-ich",
+    "de-xuat",
+    "cam-on",
+    "nguon"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Lời mời và lý do hợp tác lúc này",
+      "start": "cover"
+    },
+    "s2": {
+      "before": "tai-san",
+      "description": "Thị trường và cách hệ sinh thái vận hành",
+      "seq": 0,
+      "start": null
+    },
+    "s3": {
+      "before": null,
+      "description": "Lợi ích, kho dữ liệu và ý tưởng sản phẩm",
+      "start": "tai-san"
+    },
+    "s4": {
+      "before": null,
+      "description": "Chia doanh thu, kênh bán và cách tham gia",
+      "start": "kenh-ban"
+    },
+    "s5": {
+      "before": null,
+      "description": "Phụ lục: benchmark và nguồn số liệu",
+      "start": "nguon"
+    }
+  },
+  "title": "HIA – Mời hợp tác (bản giới thiệu IP Hub)"
+}
