@@ -29,8 +29,8 @@
     "luan-diem",
     "thach-thuc",
     "tai-san",
-    "danh-muc",
     "ip-hub",
+    "danh-muc",
     "loi-ich-kd",
     "chia-doanh-thu",
     "thi-truong",
@@ -38,8 +38,7 @@
     "kenh-ban",
     "loi-ich",
     "de-xuat",
-    "cam-on",
-    "nguon"
+    "cam-on"
   ],
   "sections": {
     "s1": {
@@ -65,7 +64,8 @@
     "s5": {
       "before": null,
       "description": "Phụ lục: benchmark và nguồn số liệu",
-      "start": "nguon"
+      "seq": 0,
+      "start": null
     }
   },
   "title": "HIA – Mời hợp tác (bản giới thiệu IP Hub)"
