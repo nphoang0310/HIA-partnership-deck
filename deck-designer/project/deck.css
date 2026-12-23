@@ -366,14 +366,13 @@ section#loi-moi h2.title { font-size: 112px; line-height: 1.02; letter-spacing: 
 .ml-row.on .t { color: var(--paper); }
 .ml-row.on .r { color: var(--champagne); }
 
-/* ---------- prog: section tracker ---------- */
-.prog { position: absolute; top: 60px; right: 128px; display: flex; gap: 10px; z-index: 5; }
-.prog p { position: relative; margin: 0; display: flex; align-items: baseline; gap: 8px; padding: 14px 4px 0; min-width: 200px; white-space: nowrap; font-size: 24px; line-height: 1.1; color: var(--muted); opacity: 0.75; }
-.prog p::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; border-radius: 2px; background: currentColor; opacity: 0.35; }
-.prog b { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 26px; }
-.prog p.done::before { opacity: 0.8; }
-.prog p.on { color: var(--deep); opacity: 1; font-weight: 700; }
-.prog p.on::before { background: var(--gold); opacity: 1; height: 6px; }
-.dark .prog p, .night .prog p { color: var(--on-dark-2); }
-.dark .prog p.on, .night .prog p.on { color: var(--champagne); }
-.dark .prog p.on::before, .night .prog p.on::before { background: var(--gold-light); }
+/* ---------- sn: section tracker (same as partnership deck) ---------- */
+.sn { position: absolute; right: 40px; top: 448px; width: 48px; display: flex; flex-direction: column; align-items: center; gap: 20px; z-index: 5; }
+.sn::before { content: ""; position: absolute; left: 23px; top: 24px; bottom: 24px; width: 2px; background: rgba(127,61,17,0.3); }
+.sn p { position: relative; margin: 0; width: 48px; height: 48px; box-sizing: border-box; border-radius: 50%; border: 2px solid rgba(127,61,17,0.45); background: var(--paper); color: var(--gold-ink); font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.sn p.on { background: var(--gold-ink); border-color: var(--gold-ink); color: var(--gold-light); box-shadow: 0 0 0 5px rgba(232,188,66,0.35); }
+section.alt .sn p:not(.on) { background: var(--paper-2); }
+section.dark .sn::before, section.night .sn::before { background: rgba(232,188,66,0.4); }
+section.dark .sn p, section.night .sn p { background: var(--deep); border-color: rgba(232,188,66,0.55); color: var(--gold-light); }
+section.night .sn p { background: var(--night); }
+section.dark .sn p.on, section.night .sn p.on { background: var(--gold-light); border-color: var(--gold-light); color: var(--night); }
