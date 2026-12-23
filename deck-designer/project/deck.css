@@ -354,3 +354,14 @@ section#loi-moi h2.title { font-size: 112px; line-height: 1.02; letter-spacing: 
 .cg-role { position: absolute; left: 128px; top: 776px; width: 1664px; box-sizing: border-box; display: grid; grid-template-columns: 260px 1fr; align-items: center; gap: 24px; padding: 22px 32px; border: 1.5px solid rgba(243,210,122,0.6); border-radius: 14px; background: rgba(243,210,122,0.08); }
 .cg-role .k { font-family: var(--serif); font-style: italic; font-size: 34px; font-weight: 600; color: var(--champagne); }
 .cg-role .v { font-size: 26px; line-height: 1.4; color: var(--paper); }
+
+/* ---------- muc-luc: table of contents ---------- */
+.ml { position: absolute; left: 128px; top: 320px; width: 1664px; border-top: 2px solid var(--brown); }
+.ml-row { display: grid; grid-template-columns: 220px 1fr 260px; align-items: center; height: 136px; padding: 0 36px; border-bottom: 1px solid #D8C49A; }
+.ml-row .n { font-family: var(--serif); font-style: italic; font-size: 96px; font-weight: 600; line-height: 1; color: var(--gold); }
+.ml-row .t { font-size: 40px; line-height: 1.2; font-weight: 700; color: var(--ink); }
+.ml-row .r { font-size: 28px; font-weight: 600; text-align: right; color: var(--gold-ink); }
+.ml-row.on { background: var(--deep); border-radius: 14px; border-bottom-color: transparent; }
+.ml-row.on .n { color: var(--champagne); }
+.ml-row.on .t { color: var(--paper); }
+.ml-row.on .r { color: var(--champagne); }

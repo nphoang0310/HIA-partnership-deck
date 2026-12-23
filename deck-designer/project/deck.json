@@ -26,6 +26,7 @@
   "lists": "css",
   "order": [
     "cover",
+    "muc-luc",
     "gioi-thieu",
     "vong-gia-tri",
     "chuoi-gia-tri",
@@ -45,20 +46,20 @@
   ],
   "sections": {
     "s1": {
-      "description": "Giới thiệu về HIA: sứ mệnh, hệ sinh thái và vai trò trong chuỗi giá trị",
+      "description": "Giới thiệu về HIA",
       "start": "cover"
     },
     "s2": {
-      "description": "Nhà thiết kế nhận được gì: giá trị, kho tư liệu, hoạ tiết thành sản phẩm",
+      "description": "Cơ hội, thách thức của nhà thiết kế và sáng tạo",
       "start": "doi-tuong"
     },
     "s3": {
-      "description": "Cách cộng tác, cửa vào và mối quan hệ lâu dài",
-      "start": "quy-trinh"
+      "description": "Giải pháp của HIA",
+      "start": "giai-phap"
     },
     "s4": {
-      "description": "Dòng tiền, đối tác và lời mời tham gia",
-      "start": "dong-tien"
+      "description": "Mời hợp tác",
+      "start": "loi-moi"
     }
   },
   "title": "HIA – Mời nhà thiết kế cùng sáng tạo từ di sản"
