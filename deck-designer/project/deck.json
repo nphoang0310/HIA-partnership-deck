@@ -54,12 +54,8 @@
       "start": "doi-tuong"
     },
     "s3": {
-      "description": "Giải pháp của HIA",
+      "description": "Giải pháp của HIA và lời mời hợp tác",
       "start": "giai-phap"
-    },
-    "s4": {
-      "description": "Mời hợp tác",
-      "start": "loi-moi"
     }
   },
   "title": "HIA – Mời nhà thiết kế cùng sáng tạo từ di sản"

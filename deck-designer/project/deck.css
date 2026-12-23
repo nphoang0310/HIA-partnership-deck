@@ -47,7 +47,7 @@ section.dark .lede, section.night .lede { color: var(--on-dark); }
 .mk.tr { left: 1834px; top: 52px; border-right-width: 2px; border-top-width: 2px; }
 .mk.bl { left: 52px; top: 994px; border-left-width: 2px; border-bottom-width: 2px; }
 .mk.br { left: 1834px; top: 994px; border-right-width: 2px; border-bottom-width: 2px; }
-.ab { position: absolute; left: 1292px; top: 58px; width: 500px; text-align: right; font-family: var(--serif); font-style: italic; font-size: 24px; color: var(--muted); animation: fadein 1s 0.3s ease-out both; }
+.ab { position: absolute; left: 1292px; top: 132px; width: 500px; text-align: right; font-family: var(--serif); font-style: italic; font-size: 24px; color: var(--muted); animation: fadein 1s 0.3s ease-out both; }
 section.dark .ab, section.night .ab { color: var(--on-dark-2); }
 .grid12 { position: absolute; left: 128px; top: 0; width: 1664px; height: 1080px; background: repeating-linear-gradient(90deg, rgba(201,138,31,0.10) 0px, rgba(201,138,31,0.10) 1px, rgba(201,138,31,0) 1px, rgba(201,138,31,0) 138.67px); animation: fadein 1.6s ease-out both; }
 .foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; display: flex; justify-content: space-between; align-items: flex-end; }
@@ -365,3 +365,15 @@ section#loi-moi h2.title { font-size: 112px; line-height: 1.02; letter-spacing: 
 .ml-row.on .n { color: var(--champagne); }
 .ml-row.on .t { color: var(--paper); }
 .ml-row.on .r { color: var(--champagne); }
+
+/* ---------- prog: section tracker ---------- */
+.prog { position: absolute; top: 60px; right: 128px; display: flex; gap: 10px; z-index: 5; }
+.prog p { position: relative; margin: 0; display: flex; align-items: baseline; gap: 8px; padding: 14px 4px 0; min-width: 200px; white-space: nowrap; font-size: 24px; line-height: 1.1; color: var(--muted); opacity: 0.75; }
+.prog p::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; border-radius: 2px; background: currentColor; opacity: 0.35; }
+.prog b { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 26px; }
+.prog p.done::before { opacity: 0.8; }
+.prog p.on { color: var(--deep); opacity: 1; font-weight: 700; }
+.prog p.on::before { background: var(--gold); opacity: 1; height: 6px; }
+.dark .prog p, .night .prog p { color: var(--on-dark-2); }
+.dark .prog p.on, .night .prog p.on { color: var(--champagne); }
+.dark .prog p.on::before, .night .prog p.on::before { background: var(--gold-light); }
