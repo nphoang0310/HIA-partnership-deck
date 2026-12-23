@@ -393,3 +393,13 @@ section.dark .sn p.on, section.night .sn p.on { background: var(--gold-light); b
 .hn-tag { float: right; margin: 4px 0 0 12px; padding: 2px 12px; border-radius: 999px; background: var(--paper-2); font-size: 24px; color: var(--muted); }
 .hn-take { position: absolute; left: 128px; top: 898px; width: 1664px; margin: 0; font-size: 26px; line-height: 1.4; color: var(--body); }
 .hn-take b { color: var(--deep); }
+.hc-row { grid-template-columns: repeat(2, 1fr); }
+.hc-card { box-sizing: border-box; height: 270px; display: grid; grid-template-columns: 300px 1fr; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+.hc-pic { position: relative; overflow: hidden; background: var(--deep); }
+.hc-pic img { width: 100%; height: 100%; object-fit: cover; display: block; animation: kb 18s ease-in-out infinite alternate; }
+.hc-ph { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; text-align: center; border: 2px dashed rgba(243,210,122,0.6); box-sizing: border-box; }
+.hc-ph p { font-size: 24px; line-height: 1.3; color: var(--champagne); padding: 0 16px; }
+.hc-txt { padding: 20px 24px; border-top: 5px solid var(--gold); }
+.hc-card h3 { font-family: var(--serif); font-size: 34px; line-height: 1.05; font-weight: 700; color: var(--deep); }
+.hc-txt { padding: 18px 22px; }
+.hc-txt .hn-d { margin-top: 8px; line-height: 1.3; }
