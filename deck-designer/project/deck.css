@@ -443,3 +443,6 @@ section.dark .back a, section.night .back a { color: var(--champagne); }
 .pd-ph p { font-size: 24px; line-height: 1.25; color: var(--gold-ink); }
 .hub-logo { display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 40%, #7A2A14, var(--deep) 70%); }
 .hub-logo img { width: 190px; height: auto; }
+.seg3 { grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.seg3 .seg-vis svg { left: auto; right: 40px; }
+.seg3 .seg-body { padding: 28px 36px 32px; }
