@@ -34,16 +34,15 @@
     "co-hoi",
     "hop-tac-nghe-si",
     "noi-lo",
-    "giai-phap",
     "gia-tri",
     "kenh",
     "kho-tu-lieu",
-    "bao-ve",
-    "he-sinh-thai",
-    "quan-he",
-    "dong-tien",
     "hoa-tiet",
     "quy-trinh",
+    "bao-ve",
+    "he-sinh-thai",
+    "dong-tien",
+    "quan-he",
     "loi-moi"
   ],
   "sections": {
@@ -56,8 +55,9 @@
       "start": "doi-tuong"
     },
     "s3": {
+      "before": null,
       "description": "Giải pháp của HIA và lời mời hợp tác",
-      "start": "giai-phap"
+      "start": "gia-tri"
     }
   },
   "title": "HIA – Mời nhà thiết kế cùng sáng tạo từ di sản"
