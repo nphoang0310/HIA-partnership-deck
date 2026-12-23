@@ -413,3 +413,18 @@ section.dark .sn p.on, section.night .sn p.on { background: var(--gold-light); b
 .back a { color: var(--gold-ink); text-decoration: none; }
 section.dark .back, section.night .back { background: rgba(255,255,255,0.08); color: var(--champagne); }
 section.dark .back a, section.night .back a { color: var(--champagne); }
+.bv-card { height: 516px; box-sizing: border-box; display: grid; grid-template-columns: 250px 1fr 190px; gap: 26px; padding: 28px; background: var(--card); }
+.bv-pic { border-radius: 10px; overflow: hidden; background: var(--paper-2); }
+.bv-pic img { width: 100%; height: 100%; object-fit: cover; display: block; animation: kb 18s ease-in-out infinite alternate; }
+.bv-info { display: flex; flex-direction: column; }
+.bv-k { font-size: 24px; line-height: 1.2; color: var(--muted); margin-top: 10px; }
+.bv-k:first-child { margin-top: 0; }
+.bv-v { font-size: 26px; line-height: 1.25; font-weight: 700; color: var(--ink); }
+.bv-ok { white-space: nowrap; align-self: flex-start; margin-top: 4px; padding: 2px 12px; font-size: 24px; font-weight: 700; color: var(--paper); background: #515A33; border-radius: 999px; }
+.bv-tg { display: flex; margin-top: 18px; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; align-self: flex-start; }
+.bv-off, .bv-on { white-space: nowrap; padding: 4px 16px; font-size: 24px; font-weight: 600; }
+.bv-off { color: var(--muted); }
+.bv-on { color: var(--paper); background: var(--gold-ink); }
+.bv-trace { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; border-left: 1px dashed #D8C49A; padding-left: 20px; }
+.bv-qr { display: block; width: 170px; height: 170px; animation: fadein 1s 0.6s ease-out both; }
+.bv-cap { font-size: 24px; line-height: 1.25; text-align: center; color: var(--body); }
