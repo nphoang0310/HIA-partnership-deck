@@ -441,3 +441,5 @@ section.dark .back a, section.night .back a { color: var(--champagne); }
 .pd-o { color: var(--gold-ink); font-weight: 500; }
 .pd-ph { width: 160px; height: 160px; display: flex; align-items: center; justify-content: center; text-align: center; border: 2px dashed var(--gold); border-radius: 22px; box-sizing: border-box; background: var(--paper-2); }
 .pd-ph p { font-size: 24px; line-height: 1.25; color: var(--gold-ink); }
+.hub-logo { display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 40%, #7A2A14, var(--deep) 70%); }
+.hub-logo img { width: 190px; height: auto; }
