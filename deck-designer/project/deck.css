@@ -428,3 +428,12 @@ section.dark .back a, section.night .back a { color: var(--champagne); }
 .bv-trace { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; border-left: 1px dashed #D8C49A; padding-left: 20px; }
 .bv-qr { display: block; width: 170px; height: 170px; animation: fadein 1s 0.6s ease-out both; }
 .bv-cap { font-size: 24px; line-height: 1.25; text-align: center; color: var(--body); }
+.hl-top { width: auto; font-size: 30px; }
+.hc-wide { left: 128px; width: 1664px; }
+.hc-wide .hc-card { height: 250px; }
+.hc-3 { grid-template-columns: repeat(3, 1fr); }
+.hc-3 .hc-card { grid-template-columns: 180px 1fr; }
+.hc-3 .hc-txt { padding: 16px 20px; }
+.hc-3 .hn-tag { float: none; display: inline-block; margin: 0 0 6px 0; }
+.hc-3 .hc-card { height: 280px; }
+.hc-3 .hc-card h3 { font-size: 30px; }
