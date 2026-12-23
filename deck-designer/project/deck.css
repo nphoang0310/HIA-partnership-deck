@@ -399,7 +399,17 @@ section.dark .sn p.on, section.night .sn p.on { background: var(--gold-light); b
 .hc-pic img { width: 100%; height: 100%; object-fit: cover; display: block; animation: kb 18s ease-in-out infinite alternate; }
 .hc-ph { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; text-align: center; border: 2px dashed rgba(243,210,122,0.6); box-sizing: border-box; }
 .hc-ph p { font-size: 24px; line-height: 1.3; color: var(--champagne); padding: 0 16px; }
-.hc-txt { padding: 20px 24px; border-top: 5px solid var(--gold); }
+.hc-txt { padding: 18px 22px; border-top: 5px solid var(--gold); }
 .hc-card h3 { font-family: var(--serif); font-size: 34px; line-height: 1.05; font-weight: 700; color: var(--deep); }
-.hc-txt { padding: 18px 22px; }
 .hc-txt .hn-d { margin-top: 8px; line-height: 1.3; }
+.g5 { position: absolute; left: 128px; top: 290px; width: 1600px; border-top: 2px solid var(--ink); }
+.g5-row { display: grid; grid-template-columns: 96px 470px 1fr; column-gap: 28px; align-items: start; padding: 10px 0; border-bottom: 1px solid #D8C49A; }
+.g5-row .n { font-family: var(--serif); font-style: italic; font-size: 64px; line-height: 0.95; font-weight: 500; color: var(--gold); }
+.g5-h h3 { font-size: 30px; line-height: 1.2; font-weight: 700; color: var(--ink); }
+.g5-more { margin-top: 2px; font-size: 24px; font-weight: 600; color: var(--gold-ink); }
+.g5-more a { color: var(--gold-ink); text-decoration: underline; }
+.g5-d { font-size: 24px; line-height: 1.34; color: var(--body); }
+.back { position: absolute; right: 190px; bottom: 44px; margin: 0; padding: 8px 20px; font-size: 24px; font-weight: 600; color: var(--gold-ink); background: var(--paper-2); border-radius: 999px; white-space: nowrap; }
+.back a { color: var(--gold-ink); text-decoration: none; }
+section.dark .back, section.night .back { background: rgba(255,255,255,0.08); color: var(--champagne); }
+section.dark .back a, section.night .back a { color: var(--champagne); }

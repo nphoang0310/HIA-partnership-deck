@@ -37,7 +37,7 @@ const show=()=>{S.forEach((s,n)=>s.classList.toggle('cur',n===i));steps[i].forEa
 const go=(n,end)=>{if(n<0||n>=S.length)return;i=n;f=end?steps[i].length:0;show()};
 const next=()=>f<steps[i].length?(f++,show()):go(i+1);const prev=()=>f>0?(f--,show()):go(i-1,true);
 addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next()}else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}else if(e.key==='Home')go(0);else if(e.key==='End')go(S.length-1,true);else if(e.key==='f')document.documentElement.requestFullscreen?.()});
-addEventListener('click',e=>{(e.clientX<innerWidth/3?prev:next)()});
+addEventListener('click',e=>{const a=e.target.closest('a[href^="#"],[data-href^="#"]');if(a){const id=(a.getAttribute('href')||a.dataset.href).slice(1),n=S.findIndex(s=>s.id===id);if(n>=0){e.preventDefault();go(n);return}}(e.clientX<innerWidth/3?prev:next)()});
 let tx=null;addEventListener('touchstart',e=>tx=e.touches[0].clientX);addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>40)(d<0?next:prev)();tx=null});
 addEventListener('resize',fit);addEventListener('beforeprint',()=>S.forEach(s=>s.querySelectorAll('.fragment').forEach(e=>e.classList.add('visible'))));
 fit();const h=parseInt(location.hash.slice(1));go(h>0&&h<=S.length?h-1:0)})();'''
