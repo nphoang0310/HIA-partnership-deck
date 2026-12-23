@@ -27,6 +27,8 @@
   "order": [
     "cover",
     "gioi-thieu",
+    "vong-gia-tri",
+    "chuoi-gia-tri",
     "doi-tuong",
     "co-hoi",
     "noi-lo",
@@ -43,7 +45,7 @@
   ],
   "sections": {
     "s1": {
-      "description": "Lời mời, HIA là ai và toàn cảnh mô hình hợp tác",
+      "description": "Giới thiệu về HIA: sứ mệnh, hệ sinh thái và vai trò trong chuỗi giá trị",
       "start": "cover"
     },
     "s2": {
