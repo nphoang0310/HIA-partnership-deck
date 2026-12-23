@@ -376,3 +376,9 @@ section.dark .sn::before, section.night .sn::before { background: rgba(232,188,6
 section.dark .sn p, section.night .sn p { background: var(--deep); border-color: rgba(232,188,66,0.55); color: var(--gold-light); }
 section.night .sn p { background: var(--night); }
 section.dark .sn p.on, section.night .sn p.on { background: var(--gold-light); border-color: var(--gold-light); color: var(--night); }
+.ch-stat { display: inline-block; margin-right: 10px; padding: 2px 14px; border-radius: 999px; background: var(--gold-light); color: var(--night); font-size: 24px; font-weight: 700; white-space: nowrap; }
+.ch-src { position: absolute; left: 128px; top: 902px; width: 1664px; margin: 0; color: var(--on-dark-2); }
+#co-hoi .ch-list { top: 296px; }
+#co-hoi .ch-it { padding: 16px 0; }
+#co-hoi .ch-it h3 { font-size: 30px; }
+#co-hoi .ch-it div p { font-size: 24px; line-height: 1.45; }
