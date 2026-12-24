@@ -538,3 +538,20 @@ section.dark .back a, section.night .back a { color: var(--champagne); }
 .tx-phone { left: 640px; width: 380px; }
 .tx-name { font-size: 30px; }
 .tx-scan { left: 470px; }
+/* Designer money slide */
+.mn-c { position: absolute; top: 310px; width: 438px; height: 450px; box-sizing: border-box; padding: 32px 32px 28px; border-radius: 22px; background: var(--card); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 14px; }
+.mn-st { font-size: 24px; font-weight: 600; letter-spacing: 0.04em; color: var(--gold-ink); }
+.mn-c h3 { font-family: var(--serif); font-size: 48px; line-height: 1.1; font-weight: 600; color: var(--ink); }
+.mn-d { font-size: 26px; line-height: 1.4; color: var(--body); }
+.mn-tag { margin-top: auto; align-self: flex-start; font-size: 24px; font-weight: 600; color: var(--gold-ink); border: 1px solid var(--gold); border-radius: 999px; padding: 4px 16px; }
+.mn-arr { position: absolute; top: 490px; width: 38px; text-align: center; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; }
+.mn-hi { width: 712px; background: var(--deep); border: none; box-shadow: 0 22px 44px rgba(89,27,14,0.28); }
+.mn-hi .mn-st { color: #F3D27A; }
+.mn-big { display: flex; align-items: center; gap: 24px; }
+.mn-pct { font-family: var(--serif); font-size: 150px; line-height: 0.9; font-weight: 600; color: #F3D27A; white-space: nowrap; }
+.mn-of { font-size: 30px; line-height: 1.3; font-weight: 600; color: var(--champagne); }
+.mn-hi .mn-d { color: #E9D9BE; }
+.mn-ex { margin-top: auto; font-size: 24px; line-height: 1.35; color: var(--champagne); background: rgba(243,210,122,0.12); border-left: 4px solid #F3D27A; padding: 10px 16px; border-radius: 0 10px 10px 0; }
+.mn-cost { position: absolute; left: 128px; top: 800px; width: 1664px; display: flex; align-items: center; gap: 14px; flex-wrap: nowrap; }
+.mn-cost-k { font-family: var(--serif); font-style: italic; font-size: 30px; color: var(--muted); margin-right: 10px; white-space: nowrap; }
+.mn-chip { font-size: 24px; color: var(--body); background: var(--paper-2); border: 1px solid var(--line); border-radius: 999px; padding: 6px 18px; white-space: nowrap; }
