@@ -671,3 +671,28 @@ section.dark .back a, section.night .back a { color: var(--champagne); }
 .ig-sm:hover p { transform: translateY(-4px); }
 .ig-hint { position: absolute; left: 1160px; top: 950px; width: 632px; text-align: right; font-size: 24px; font-style: italic; font-family: var(--serif); color: var(--muted); }
 .ig-hint { top: 240px; }
+/* Procedures slide: HIA centred */
+.px-col { position: absolute; top: 290px; width: 520px; height: 640px; box-sizing: border-box; padding: 28px 30px; border-radius: 22px; background: var(--paper-2); border: 1px solid var(--line); }
+.px-col h3 { font-family: var(--serif); font-size: 38px; line-height: 1.1; font-weight: 600; color: var(--ink); }
+.px-org { font-size: 24px; line-height: 1.3; color: var(--muted); margin-top: 8px; }
+.px-big { font-family: var(--serif); font-size: 64px; line-height: 1; font-weight: 600; color: var(--red); margin: 18px 0 16px; }
+.px-big span { font-family: inherit; font-size: 26px; font-weight: 600; color: var(--red); }
+.px-steps { position: relative; display: flex; flex-direction: column; gap: 10px; }
+.px-steps::before { content: ""; position: absolute; left: 19px; top: 20px; bottom: 20px; width: 2px; background: rgba(158,52,18,0.3); }
+.px-s { position: relative; display: flex; gap: 16px; align-items: flex-start; }
+.px-n { width: 40px; height: 40px; flex: none; border-radius: 50%; background: var(--card); border: 2px solid rgba(158,52,18,0.5); color: var(--red); font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.px-s h4 { font-size: 26px; line-height: 1.2; font-weight: 700; color: var(--ink); padding-top: 4px; }
+.px-t { font-size: 24px; font-weight: 600; color: var(--gold-ink); }
+.px-w { font-size: 24px; color: var(--red); }
+.px-arr { position: absolute; top: 560px; width: 32px; text-align: center; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; }
+.px-hia { position: absolute; left: 680px; top: 262px; width: 560px; height: 696px; box-sizing: border-box; padding: 40px 40px; border-radius: 28px; background: radial-gradient(120% 80% at 50% 0%, #7A2A14 0%, var(--deep) 60%); box-shadow: 0 30px 60px rgba(89,27,14,0.38), 0 0 0 3px var(--gold); text-align: center; overflow: hidden; }
+.px-mark { position: absolute; right: -60px; bottom: -60px; width: 300px; opacity: 0.08; }
+.px-k { display: inline-block; font-size: 24px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--deep); background: #F3D27A; border-radius: 999px; padding: 6px 22px; }
+.px-hia h3 { font-family: var(--serif); font-size: 52px; line-height: 1.12; font-weight: 600; color: #FFF6E0; margin: 22px 0 30px; }
+.px-hia h3 i { color: #F3D27A; }
+.px-it { display: flex; gap: 20px; align-items: flex-start; text-align: left; padding: 22px 0; border-top: 1px solid rgba(243,210,122,0.3); }
+.px-it svg { flex: none; }
+.px-it h4 { font-size: 30px; line-height: 1.2; font-weight: 700; color: #F3D27A; }
+.px-it p { font-size: 26px; line-height: 1.35; color: #E9D9BE; margin-top: 6px; }
+.px-hia { top: 282px; height: 656px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.px-it { align-self: stretch; }
