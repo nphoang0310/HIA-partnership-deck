@@ -185,7 +185,7 @@ S('hanh-trinh', '', 3, 'Một hành trình tham quan', 'Trải nghiệm nối li
 HV = [('Ngôi sao 14 cánh', 'Tâm mặt trống, vị trí của mặt trời trong hoa văn Đông Sơn.'), ('Vành người và nhà sàn', 'Người múa, giã gạo, đánh trống: một ngày hội được khắc lại.'), ('Vành hươu và chim', 'Đàn hươu đi thành hàng, xen giữa là chim đang bay.'), ('Vành chim Lạc', 'Chim mỏ dài sải cánh, nối nhau quanh mặt trống.')]
 S('cham-hien-vat', 'night', 3, 'Trình diễn trên một hiện vật', 'Một mặt trống, <i>bốn câu chuyện</i>',
   '''<div class="hv-d rise" style="--i:1"><img src="{{drum}}" alt="Mặt trống đồng Ngọc Lũ, các vành hoa văn đồng tâm quanh ngôi sao 14 cánh"><div class="hv-sh"></div></div>
-<svg class="hv-rg" width="820" height="820" viewBox="0 0 820 820" data-alt="decorative"><circle cx="410" cy="410" r="190" fill="none" stroke="#F3D27A" stroke-width="3" stroke-dasharray="4 8"/></svg>
+<svg class="hv-rg" width="820" height="820" viewBox="0 0 820 820" data-alt="decorative"><circle cx="410" cy="410" r="300" fill="none" stroke="#140602" stroke-opacity="0.82" stroke-width="220"/><circle cx="410" cy="410" r="190" fill="none" stroke="#F3D27A" stroke-width="3" stroke-dasharray="4 8"/></svg>
 <div class="hv-l">''' + ''.join(f'<div class="hv-i{" on" if i < 2 else ""} rise" style="--i:{i+2}" data-hv="{i}"><p class="n">{i+1}</p><div><h3>{h}</h3><p class="d">{d}</p></div></div>' for i, (h, d) in enumerate(HV)) + '''</div>
 <p class="hv-tl hint" data-hv-hint="1">Trống Ngọc Lũ, văn hoá Đông Sơn, Bảo tàng Lịch sử Quốc gia</p>''',
   'Trang trình diễn. Một hiện vật có thể kể nhiều câu chuyện, tuỳ lớp hoa văn khách chọn. Trong bản tương tác: bấm từng lớp để mặt trống tối đi và chỉ sáng vành hoa văn đó; bật đèn soi rồi di tay để tự khám phá; kéo để xoay mặt trống. Cùng nội dung này chạy được trên bàn chạm, điện thoại hoặc tường chiếu. Phần diễn giải hoa văn cần cán bộ chuyên môn của bảo tàng duyệt trước khi dùng chính thức.')
@@ -219,7 +219,7 @@ QH = [('Trưng bày tương tác tại bảo tàng', 'Phòng immersive, bàn ch�
 S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Bảo tàng giữ quyền quyết định <i>với từng hiện vật</i>',
   '''<div class="qh-win rise" style="--i:2"><div class="qh-bar"><p>Phạm vi sử dụng tư liệu</p><p class="r">Minh hoạ</p></div>
 <div class="qh-pic"><img src="{{lamp}}" alt="Đèn đồng hình người quỳ trên nền tối"></div><p class="qh-nm"><b>Đèn người quỳ</b></p>
-<div class="qh-r">''' + ''.join(f'<div class="qh-t{" on" if on else ""}" data-qh="{i}"><div><h3>{h}</h3><p class="d">{d}</p></div><div class="qh-sw"><i></i></div></div>' for i, (h, d, on) in enumerate(QH)) + '''</div>
+<div class="qh-r">''' + ''.join(f'<div class="qh-t{" on" if on else ""}" data-qh="{i}"><div><h3>{h}</h3><p class="d">{d}</p></div><div class="qh-sw"><div class="kn"></div></div></div>' for i, (h, d, on) in enumerate(QH)) + '''</div>
 <p class="qh-out" data-qh-out="1">Cho phép: trưng bày tương tác, giáo dục, thiết kế sản phẩm. Các mục đích khác phải xin phép bảo tàng.</p></div>
 <div class="qh-l">''' + ''.join(f'<div class="qh-p rise" style="--i:{i+3}"><p class="n">{i+1}</p><div><h3>{h}</h3><p class="d">{d}</p></div></div>' for i, (h, d) in enumerate([
   ('Quyền ghi rõ trong hợp đồng', 'HIA đề xuất dữ liệu số hoá từ hiện vật thuộc về bảo tàng; HIA dùng trong phạm vi và thời hạn được cấp.'),

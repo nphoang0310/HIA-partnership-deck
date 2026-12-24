@@ -293,7 +293,7 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .dv-f { position: absolute; left: 0; top: 440px; width: 920px; height: 208px; box-sizing: border-box; padding: 22px 32px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 36px; }
 .dv-f .k { font-size: 24px; color: var(--gold-light); font-weight: 600; }
 .dv-f .v { font-size: 25px; line-height: 1.36; color: var(--on-dark); margin-top: 6px; }
-.dv-room { position: absolute; left: 0; top: -40px; width: 920px; height: 518px; object-fit: cover; }
+.dv-room { position: absolute; left: 0; top: 0; width: 920px; height: 440px; object-fit: cover; }
 /* hanh-trinh */
 .ht-who { position: absolute; left: 128px; top: 278px; display: flex; gap: 14px; align-items: center; }
 .ht-w { font-size: 26px; font-weight: 600; color: var(--gold-ink); padding: 10px 24px; border: 2px solid #CDB27C; border-radius: 999px; background: var(--card); }
@@ -312,7 +312,7 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 /* cham-hien-vat: mặt trống */
 .hv-d { position: absolute; left: 1000px; top: 110px; width: 820px; height: 820px; border-radius: 50%; overflow: hidden; }
 .hv-d img { display: block; width: 820px; height: 820px; border-radius: 50%; }
-.hv-sh { position: absolute; left: 0; top: 0; width: 820px; height: 820px; border-radius: 50%; background: radial-gradient(circle at 50% 50%, rgba(20,6,2,0) 0px, rgba(20,6,2,0) 190px, rgba(20,6,2,0.78) 192px, rgba(20,6,2,0.78) 420px); }
+.hv-sh { position: absolute; left: 0; top: 0; width: 820px; height: 820px; border-radius: 50%;  }
 .hv-rg { position: absolute; left: 1000px; top: 110px; }
 .hv-l { position: absolute; left: 128px; top: 312px; width: 780px; }
 .hv-i { display: grid; grid-template-columns: 62px 1fr; column-gap: 18px; padding: 15px 20px 16px 16px; border-top: 1px solid rgba(243,210,122,0.3); border-left: 5px solid transparent; }
@@ -356,9 +356,9 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .qh-t h3 { font-size: 26px; line-height: 1.2; font-weight: 700; color: var(--ink); }
 .qh-t .d { font-size: 24px; line-height: 1.3; color: var(--body); margin-top: 2px; }
 .qh-sw { position: relative; width: 96px; height: 52px; box-sizing: border-box; border-radius: 999px; background: #A08F7E; }
-.qh-sw i { position: absolute; left: 6px; top: 6px; width: 40px; height: 40px; border-radius: 50%; background: #FCFAF5; transition: transform 0.25s ease-out; }
+.qh-sw .kn { position: absolute; left: 6px; top: 6px; width: 40px; height: 40px; border-radius: 50%; background: #FCFAF5; transition: transform 0.25s ease-out; }
 .qh-t.on .qh-sw { background: #2F6B3A; }
-.qh-t.on .qh-sw i { transform: translateX(44px); }
+.qh-t.on .qh-sw .kn { transform: translateX(44px); }
 .qh-out { position: absolute; left: 28px; right: 28px; bottom: 22px; box-sizing: border-box; padding: 13px 20px; border-radius: 10px; background: #F6E7C3; font-size: 24px; line-height: 1.34; font-weight: 600; color: var(--ink); }
 .qh-l { position: absolute; left: 1088px; top: 300px; width: 704px; }
 .qh-p { display: grid; grid-template-columns: 66px 1fr; column-gap: 16px; padding: 18px 0 19px; border-top: 1px solid #D8C49A; }
@@ -621,7 +621,7 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 <div class="eyebrow rise"><div class="rule"></div><p class="kicker">Trình diễn trên một hiện vật</p></div>
 <h2 class="title rise" style="--i:1">Một mặt trống, <i>bốn câu chuyện</i></h2>
 <div class="hv-d rise" style="--i:1"><img data-i="drum" alt="Mặt trống đồng Ngọc Lũ, các vành hoa văn đồng tâm quanh ngôi sao 14 cánh"><div class="hv-sh"></div></div>
-<svg class="hv-rg" width="820" height="820" viewBox="0 0 820 820" data-alt="decorative"><circle cx="410" cy="410" r="190" fill="none" stroke="#F3D27A" stroke-width="3" stroke-dasharray="4 8"/></svg>
+<svg class="hv-rg" width="820" height="820" viewBox="0 0 820 820" data-alt="decorative"><circle cx="410" cy="410" r="300" fill="none" stroke="#140602" stroke-opacity="0.82" stroke-width="220"/><circle cx="410" cy="410" r="190" fill="none" stroke="#F3D27A" stroke-width="3" stroke-dasharray="4 8"/></svg>
 <div class="hv-l"><div class="hv-i on rise" style="--i:2" data-hv="0"><p class="n">1</p><div><h3>Ngôi sao 14 cánh</h3><p class="d">Tâm mặt trống, vị trí của mặt trời trong hoa văn Đông Sơn.</p></div></div><div class="hv-i on rise" style="--i:3" data-hv="1"><p class="n">2</p><div><h3>Vành người và nhà sàn</h3><p class="d">Người múa, giã gạo, đánh trống: một ngày hội được khắc lại.</p></div></div><div class="hv-i rise" style="--i:4" data-hv="2"><p class="n">3</p><div><h3>Vành hươu và chim</h3><p class="d">Đàn hươu đi thành hàng, xen giữa là chim đang bay.</p></div></div><div class="hv-i rise" style="--i:5" data-hv="3"><p class="n">4</p><div><h3>Vành chim Lạc</h3><p class="d">Chim mỏ dài sải cánh, nối nhau quanh mặt trống.</p></div></div></div>
 <p class="hv-tl hint" data-hv-hint="1">Trống Ngọc Lũ, văn hoá Đông Sơn, Bảo tàng Lịch sử Quốc gia</p>
 <div class="sn" aria-label="Phần 3: Giải pháp của HIA"><p class="">1</p><p class="">2</p><p class="on">3</p></div>
@@ -662,7 +662,7 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 <h2 class="title w rise" style="--i:1">Bảo tàng giữ quyền quyết định <i>với từng hiện vật</i></h2>
 <div class="qh-win rise" style="--i:2"><div class="qh-bar"><p>Phạm vi sử dụng tư liệu</p><p class="r">Minh hoạ</p></div>
 <div class="qh-pic"><img data-i="lamp" alt="Đèn đồng hình người quỳ trên nền tối"></div><p class="qh-nm"><b>Đèn người quỳ</b></p>
-<div class="qh-r"><div class="qh-t on" data-qh="0"><div><h3>Trưng bày tương tác tại bảo tàng</h3><p class="d">Phòng immersive, bàn chạm, AR</p></div><div class="qh-sw"><i></i></div></div><div class="qh-t on" data-qh="1"><div><h3>Giáo dục, nghiên cứu</h3><p class="d">Phi thương mại, ghi nguồn</p></div><div class="qh-sw"><i></i></div></div><div class="qh-t on" data-qh="2"><div><h3>Thiết kế sản phẩm</h3><p class="d">Từng mẫu cần bảo tàng duyệt</p></div><div class="qh-sw"><i></i></div></div><div class="qh-t" data-qh="3"><div><h3>Bên thứ ba quảng cáo</h3><p class="d">Xét riêng từng đề nghị</p></div><div class="qh-sw"><i></i></div></div></div>
+<div class="qh-r"><div class="qh-t on" data-qh="0"><div><h3>Trưng bày tương tác tại bảo tàng</h3><p class="d">Phòng immersive, bàn chạm, AR</p></div><div class="qh-sw"><div class="kn"></div></div></div><div class="qh-t on" data-qh="1"><div><h3>Giáo dục, nghiên cứu</h3><p class="d">Phi thương mại, ghi nguồn</p></div><div class="qh-sw"><div class="kn"></div></div></div><div class="qh-t on" data-qh="2"><div><h3>Thiết kế sản phẩm</h3><p class="d">Từng mẫu cần bảo tàng duyệt</p></div><div class="qh-sw"><div class="kn"></div></div></div><div class="qh-t" data-qh="3"><div><h3>Bên thứ ba quảng cáo</h3><p class="d">Xét riêng từng đề nghị</p></div><div class="qh-sw"><div class="kn"></div></div></div></div>
 <p class="qh-out" data-qh-out="1">Cho phép: trưng bày tương tác, giáo dục, thiết kế sản phẩm. Các mục đích khác phải xin phép bảo tàng.</p></div>
 <div class="qh-l"><div class="qh-p rise" style="--i:3"><p class="n">1</p><div><h3>Quyền ghi rõ trong hợp đồng</h3><p class="d">HIA đề xuất dữ liệu số hoá từ hiện vật thuộc về bảo tàng; HIA dùng trong phạm vi và thời hạn được cấp.</p></div></div><div class="qh-p rise" style="--i:4"><p class="n">2</p><div><h3>Mỗi mục đích, một lần cho phép</h3><p class="d">Trưng bày, giáo dục và thương mại được tách riêng trên HIA IP Hub, thay cho một giấy phép chung.</p></div></div><div class="qh-p rise" style="--i:5"><p class="n">3</p><div><h3>Thẩm định trước khi công bố</h3><p class="d">Nội dung và mẫu sản phẩm được cán bộ chuyên môn của bảo tàng duyệt.</p></div></div><div class="qh-p rise" style="--i:6"><p class="n">4</p><div><h3>Rút lại khi có sai phạm</h3><p class="d">Bảo tàng có quyền dừng việc sử dụng nếu nội dung làm sai lệch giá trị di sản.</p></div></div></div>
 <div class="sn" aria-label="Phần 3: Giải pháp của HIA"><p class="">1</p><p class="">2</p><p class="on">3</p></div>
