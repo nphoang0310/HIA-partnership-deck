@@ -703,3 +703,8 @@ section.dark .back a, section.night .back a { color: var(--champagne); }
 .stair.top .qk { color: var(--deep); opacity: 0.75; }
 .stair.qh3 p.d b { font-weight: 800; }
 .qh-cap { left: 128px; top: 300px; width: 1000px; text-align: left; }
+/* HIA card: gold variant */
+.px-hia { background: linear-gradient(160deg, #F7DC8C 0%, #E8B44A 55%, #D4952A 100%); box-shadow: 0 30px 60px rgba(89,27,14,0.35), 0 0 0 3px var(--deep), inset 0 0 0 10px rgba(255,246,224,0.35); }
+.px-hia .px-k { background: var(--deep); color: #F7DC8C; }
+.px-hia .px-mark { filter: brightness(0.25) sepia(1) saturate(3) hue-rotate(-20deg); opacity: 0.14; width: 340px; }
+.px-hia .px-it { border-top-color: rgba(89,27,14,0.28); }
