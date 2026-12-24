@@ -696,3 +696,10 @@ section.dark .back a, section.night .back a { color: var(--champagne); }
 .px-it p { font-size: 26px; line-height: 1.35; color: #E9D9BE; margin-top: 6px; }
 .px-hia { top: 282px; height: 656px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .px-it { align-self: stretch; }
+/* quan-he: 3 steps with do / get */
+.stair.qh3 { width: 540px; gap: 6px; }
+.stair.qh3 h3 { margin-bottom: 8px; }
+.stair .qk { font-size: 24px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--champagne); margin-top: 6px; }
+.stair.top .qk { color: var(--deep); opacity: 0.75; }
+.stair.qh3 p.d b { font-weight: 800; }
+.qh-cap { left: 128px; top: 300px; width: 1000px; text-align: left; }
