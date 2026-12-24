@@ -267,15 +267,22 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .op-so { position: absolute; left: 128px; top: 776px; width: 1664px; box-sizing: border-box; padding: 26px 36px; background: var(--deep); border-radius: 14px; display: grid; grid-template-columns: 300px 1fr; gap: 28px; align-items: center; }
 .op-so .k { font-family: var(--serif); font-style: italic; font-size: 34px; line-height: 1.15; color: var(--champagne); }
 .op-so .v { font-size: 28px; line-height: 1.4; color: var(--paper); }
-/* kinh-nghiem: ba bảo tàng */
-.cs3 { position: absolute; left: 128px; top: 300px; width: 1664px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
-.cs { box-sizing: border-box; height: 610px; padding: 32px 34px; background: rgba(243,210,122,0.07); border: 1.5px solid rgba(243,210,122,0.38); border-radius: 18px; display: flex; flex-direction: column; }
-.cs .pl { font-size: 24px; color: var(--on-dark-2); }
-.cs h3 { font-family: var(--serif); font-size: 36px; line-height: 1.16; font-weight: 600; color: var(--paper); margin-top: 6px; min-height: 84px; }
-.cs .num { font-family: var(--serif); font-size: 80px; line-height: 1; font-weight: 600; color: var(--champagne); margin-top: 20px; white-space: nowrap; }
-.cs .num span { font-size: 34px; }
-.cs .d { font-size: 26px; line-height: 1.42; color: var(--on-dark); margin-top: 16px; }
-.cs .ls { margin-top: auto; padding-top: 18px; border-top: 1px solid rgba(243,210,122,0.35); font-size: 25px; line-height: 1.38; font-weight: 600; color: var(--gold-light); }
+/* kinh-nghiem: ba trường hợp immersive, khoảng trống và nguồn thu */
+.im { position: absolute; left: 128px; top: 280px; width: 1664px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.im-c { box-sizing: border-box; height: 430px; padding: 22px 28px; background: rgba(243,210,122,0.07); border: 1.5px solid rgba(243,210,122,0.38); border-radius: 18px; }
+.im-p { font-size: 24px; line-height: 1.35; color: var(--on-dark-2); }
+.im-c h3 { font-family: var(--serif); font-size: 32px; line-height: 1.2; font-weight: 600; color: var(--paper); margin-top: 2px; white-space: nowrap; }
+.im-n { font-family: var(--serif); font-size: 60px; line-height: 1.1; font-weight: 600; color: var(--champagne); margin-top: 10px; white-space: nowrap; }
+.im-n span { font-size: 28px; }
+.im-k { font-size: 24px; line-height: 1.35; font-weight: 700; color: var(--gold-light); margin-top: 10px; }
+.im-d { font-size: 24px; line-height: 1.35; color: var(--on-dark); }
+.im-v { position: absolute; left: 128px; top: 734px; width: 1664px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.im-g { box-sizing: border-box; height: 200px; padding: 20px 28px; border-radius: 18px; border: 1.5px solid rgba(243,210,122,0.38); color: var(--on-dark); }
+.im-g h3 { font-family: var(--serif); font-size: 32px; line-height: 1.2; font-weight: 600; color: var(--champagne); margin-bottom: 8px; }
+.im-g p { font-size: 25px; line-height: 1.38; color: inherit; }
+.im-g.me { background: var(--champagne); border-color: var(--champagne); color: var(--ink); }
+.im-g.me h3 { color: var(--ink); }
+.im-g.me b { font-weight: 700; color: var(--red); }
 /* dich-vu: danh mục bên trái, sân khấu bên phải */
 .dv-l { position: absolute; left: 128px; top: 268px; width: 700px; }
 .dv-g { font-size: 26px; font-weight: 700; color: var(--red); padding: 0 0 8px; }
@@ -524,8 +531,8 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 <h2 class="title rise" style="--i:1;margin-top:60px">Mục lục</h2>
 <div class="ml" style="top:360px">
 <div class="ml-row rise" style="--i:2" data-go="gioi-thieu"><p class="n">01</p><p class="t">Giới thiệu về HIA</p><p class="r">Trang 3–5</p></div>
-<div class="ml-row rise" style="--i:3" data-go="doi-tuong"><p class="n">02</p><p class="t">Cơ hội, thách thức của bảo tàng</p><p class="r">Trang 6–11</p></div>
-<div class="ml-row on rise" style="--i:4" data-go="giai-phap"><p class="n">03</p><p class="t">Giải pháp của HIA</p><p class="r">Trang 12–22</p></div>
+<div class="ml-row rise" style="--i:3" data-go="doi-tuong"><p class="n">02</p><p class="t">Cơ hội, thách thức của bảo tàng</p><p class="r">Trang 6–10</p></div>
+<div class="ml-row on rise" style="--i:4" data-go="giai-phap"><p class="n">03</p><p class="t">Giải pháp của HIA</p><p class="r">Trang 11–22</p></div>
 </div>
 <div class="mk tl"></div><div class="mk tr"></div><div class="mk bl"></div><div class="mk br"></div>
 <div class="foot"><img data-i="logo-red" alt="Logo HIA"><p class="pg"></p></div>
@@ -612,40 +619,25 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 
 </section>
 
-<section id="kinh-nghiem" class="dark" lang="vi" data-transition="fade">
-
-<div class="eyebrow rise"><div class="rule"></div><p class="kicker">Kinh nghiệm quốc tế</p></div>
-<h2 class="title rise" style="--i:1">Trải nghiệm số có ích khi <i>phục vụ hiện vật gốc</i></h2>
-<div class="cs3">
-<div class="cs rise" style="--i:2"><p class="pl">Đôn Hoàng, Trung Quốc</p><h3>Hang Mạc Cao: xem phim trước, vào hang sau</h3><p class="num">1.200 <span>người/giờ</span></p><p class="d">Lượng khách giờ cao điểm giảm từ 2.200 người, sau khi khách xem hai phim 20 phút rồi mới vào hang.</p><p class="ls">Nội dung số có thể giảm áp lực lên di tích dễ tổn thương.</p></div>
-<div class="cs rise" style="--i:3"><p class="pl">Cleveland, Hoa Kỳ</p><h3>ArtLens: phòng tương tác dẫn về tác phẩm</h3><p class="num">74%</p><p class="d">Người được khảo sát (438 phiếu) cho biết phòng tương tác khuyến khích họ nhìn tác phẩm kỹ hơn.</p><p class="ls">Tương tác tốt giúp khách trở lại quan sát bản gốc.</p></div>
-<div class="cs rise" style="--i:4"><p class="pl">Seoul, Hàn Quốc</p><h3>Bảo tàng Quốc gia: phòng số và thương hiệu MU:DS</h3><p class="num">41,3 <span>tỷ won</span></p><p class="d">Doanh thu sản phẩm MU:DS năm 2025. Bảo tàng cũng vận hành các phòng trưng bày số nhập vai từ năm 2020.</p><p class="ls">Trải nghiệm và sản phẩm từ hiện vật cùng nằm trong một chiến lược.</p></div>
-</div>
-<div class="sn" aria-label="Phần 2: Cơ hội, thách thức của bảo tàng"><p class="">1</p><p class="on">2</p><p class="">3</p></div>
-<div class="mk tl"></div><div class="mk tr"></div><div class="mk bl"></div><div class="mk br"></div>
-<div class="foot"><img data-i="logo-ivory" alt="Logo HIA"><p>Nguồn đầy đủ ở trang cuối</p><p class="pg"></p></div>
-
-</section>
-
 <section id="so-sanh" lang="vi" data-transition="fade">
 
 <div class="eyebrow rise"><div class="rule"></div><p class="kicker">Tiềm năng thương mại</p></div>
 <h2 class="title rise" style="--i:1">Hiện vật là tài sản <i>có thể tạo nguồn thu</i></h2>
-<div class="tn"><div class="tn-c rise" style="--i:2"><h3>MU:DS</h3><p class="tn-n">Bảo tàng Quốc gia Hàn Quốc</p><div class="tn-bars"><div class="tn-col"><p class="tn-bv">21,3</p><div class="tn-b" style="height:101px"></div><p class="tn-by">2024</p></div><div class="tn-col"><p class="tn-bv">41,3</p><div class="tn-b" style="height:196px"></div><p class="tn-by">2025</p></div><div class="tn-col"><p class="tn-bv">44,2</p><div class="tn-b" style="height:210px"></div><p class="tn-by">2026*</p></div></div><p class="tn-s">Doanh thu, tỷ won. *Tính đến 7/12</p><div class="tn-cc"><p class="tn-big">2.288 mẫu</p><p class="tn-s">sản phẩm đang bán, tháng 8/2025</p></div></div><div class="tn-c rise" style="--i:3"><h3>Cố Cung</h3><p class="tn-n">Bắc Kinh, Trung Quốc</p><div class="tn-bars"><div class="tn-col"><p class="tn-bv">0,6</p><div class="tn-b" style="height:84px"></div><p class="tn-by">2013</p></div><div class="tn-col"><p class="tn-bv">gần 1</p><div class="tn-b" style="height:138px"></div><p class="tn-by">2016</p></div><div class="tn-col"><p class="tn-bv">1,5</p><div class="tn-b" style="height:210px"></div><p class="tn-by">2017</p></div></div><p class="tn-s">Doanh thu, tỷ tệ</p><div class="tn-cc"><p class="tn-big">Hơn 9.600 loại</p><p class="tn-s">sản phẩm văn hoá, năm 2018</p></div></div><div class="tn-c me rise" style="--i:4"><h3>Việt Nam đang có nhu cầu</h3><div class="tn-r"><p class="tn-rv">21,55 triệu</p><p class="tn-rd">khách quốc tế trong 11 tháng năm 2026, cao nhất từ trước tới nay</p></div><div class="tn-r"><p class="tn-rv">162 USD</p><p class="tn-rd">mỗi khách chi mua sắm một chuyến, Thái Lan khoảng 300 USD</p></div><div class="tn-r"><p class="tn-rv">77,3%</p><p class="tn-rd">Gen Z được khảo sát sẵn sàng mua sản phẩm mang bản sắc Việt</p></div><div class="tn-r"><p class="tn-rv">2,5 lần</p><p class="tn-rd">giá hàng chính hãng tại di tích so với hàng trôi nổi</p></div></div></div>
+<div class="tn"><div class="tn-c rise" style="--i:2"><h3>MU:DS</h3><p class="tn-n">Bảo tàng Quốc gia Hàn Quốc</p><div class="tn-bars"><div class="tn-col"><p class="tn-bv">21,3</p><div class="tn-b" style="height:101px"></div><p class="tn-by">2024</p></div><div class="tn-col"><p class="tn-bv">41,3</p><div class="tn-b" style="height:196px"></div><p class="tn-by">2025</p></div><div class="tn-col"><p class="tn-bv">44,2</p><div class="tn-b" style="height:210px"></div><p class="tn-by">2026*</p></div></div><p class="tn-s">Doanh thu, tỷ won. *Tính đến 7/12</p><div class="tn-cc"><p class="tn-big">2.288 mẫu</p><p class="tn-s">sản phẩm đang bán, tháng 8/2025</p></div></div><div class="tn-c rise" style="--i:3"><h3>Cố Cung</h3><p class="tn-n">Bắc Kinh, Trung Quốc</p><div class="tn-bars"><div class="tn-col"><p class="tn-bv">0,6</p><div class="tn-b" style="height:84px"></div><p class="tn-by">2013</p></div><div class="tn-col"><p class="tn-bv">gần 1</p><div class="tn-b" style="height:138px"></div><p class="tn-by">2016</p></div><div class="tn-col"><p class="tn-bv">1,5</p><div class="tn-b" style="height:210px"></div><p class="tn-by">2017</p></div></div><p class="tn-s">Doanh thu, tỷ tệ</p><div class="tn-cc"><p class="tn-big">Hơn 9.600 mẫu</p><p class="tn-s">sản phẩm văn hoá, năm 2018</p></div></div><div class="tn-c me rise" style="--i:4"><h3>Việt Nam đang có nhu cầu</h3><div class="tn-r"><p class="tn-rv">21,55 triệu</p><p class="tn-rd">khách quốc tế trong 11 tháng năm 2026, cao nhất từ trước tới nay</p></div><div class="tn-r"><p class="tn-rv">162 USD</p><p class="tn-rd">mỗi khách chi mua sắm một chuyến, Thái Lan khoảng 300 USD</p></div><div class="tn-r"><p class="tn-rv">77,3%</p><p class="tn-rd">Gen Z được khảo sát sẵn sàng mua sản phẩm mang bản sắc Việt</p></div><div class="tn-r"><p class="tn-rv">2,5 lần</p><p class="tn-rd">giá hàng chính hãng tại di tích so với hàng trôi nổi</p></div></div></div>
 <div class="sn" aria-label="Phần 2: Cơ hội, thách thức của bảo tàng"><p class="">1</p><p class="on">2</p><p class="">3</p></div>
 <div class="mk tl"></div><div class="mk tr"></div><div class="mk bl"></div><div class="mk br"></div>
-<div class="foot"><img data-i="logo-red" alt="Logo HIA"><p>Nguồn đầy đủ ở trang cuối</p><p class="pg"></p></div>
+<div class="foot"><img data-i="logo-red" alt="Logo HIA"><p class="pg"></p></div>
 
 </section>
 
-<section id="kha-thi" class="dark" lang="vi" data-transition="fade">
+<section id="kinh-nghiem" class="dark" lang="vi" data-transition="fade">
 
-<div class="eyebrow rise"><div class="rule"></div><p class="kicker">Khả thi tại Việt Nam</p></div>
-<h2 class="title rise" style="--i:1">Bốn mô hình immersive, <i>bắt đầu từ quy mô nhỏ</i></h2>
-<div class="kt4"><div class="kt rise" style="--i:2;margin-top:126px"><p class="b">Làm trước</p><h3>Một hiện vật, một căn phòng</h3><p class="d">Bản sao độ nét cao, trình chiếu, bàn chạm. Không đụng đến hiện vật gốc.</p><div class="rf"><p class="pl">Nhật Bản</p><p class="num">732.690 lượt khách</p><p class="s">20 hoạt động trải nghiệm di sản, 2018–2022</p></div></div><div class="kt rise" style="--i:3;margin-top:84px"><p class="b">Bước hai</p><h3>Tour đêm 3D mapping</h3><p class="d">Dùng sân và kiến trúc sẵn có, bán vé riêng.</p><div class="rf"><p class="pl">TP. Hồ Chí Minh</p><p class="num">Gần 2.000 vé</p><p class="s">đặt trong chưa đầy hai tuần, Bảo tàng Chứng tích Chiến tranh</p></div></div><div class="kt rise" style="--i:4;margin-top:42px"><p class="b">Bước ba</p><h3>Bộ trải nghiệm lưu động</h3><p class="d">Làm một lần, luân chuyển qua nhiều bảo tàng để chia chi phí.</p><div class="rf"><p class="pl">Paris, REVIVRE</p><p class="num">Từ 150 m²</p><p class="s">trải nghiệm AR 15 phút, có bản lưu động</p></div></div><div class="kt rise" style="--i:5;margin-top:0px"><p class="b">Dài hạn</p><h3>Phòng immersive cố định</h3><p class="d">Đầu tư khi thí điểm đã có số liệu về khách.</p><div class="rf"><p class="pl">Singapore Odyssea</p><p class="num">Mở từ 8/2025</p><p class="s">vòng tay RFID cá nhân hoá hành trình</p></div></div></div>
+<div class="eyebrow rise"><div class="rule"></div><p class="kicker">Tiềm năng của immersive</p></div>
+<h2 class="title rise" style="--i:1">Immersive lan toả di sản, <i>tạo nguồn thu</i></h2>
+<div class="im"><div class="im-c rise" style="--i:2"><p class="im-p">Indianapolis, Hoa Kỳ</p><h3>THE LUME, Bảo tàng Newfields</h3><p class="im-n">235.000 <span>lượt khách</span></p><p class="im-k">Thương mại</p><p class="im-d">Hơn 8.600 lượt mua, gia hạn thẻ hội viên trong bốn tháng đầu</p><p class="im-k">Lan toả</p><p class="im-d">Triển lãm đông khách nhất trong 140 năm của bảo tàng</p></div><div class="im-c rise" style="--i:3"><p class="im-p">Paris, Pháp</p><h3>Chuyến đi VR, Bảo tàng Orsay</h3><p class="im-n">Gần 80.000 <span>lượt khách</span></p><p class="im-k">Thương mại</p><p class="im-d">Nội dung làm một lần, sau đó bán vé tiếp tại Atlanta, Hoa Kỳ</p><p class="im-k">Lan toả</p><p class="im-d">96% khách được hỏi muốn tìm hiểu thêm về hội hoạ Ấn tượng</p></div><div class="im-c rise" style="--i:4"><p class="im-p">Tokyo, Nhật Bản</p><h3>teamLab Planets</h3><p class="im-n">2,5 triệu <span>lượt khách một năm</span></p><p class="im-k">Thương mại</p><p class="im-d">Kỷ lục Guinness: bảo tàng của một nhóm nghệ sĩ đông khách nhất</p><p class="im-k">Lan toả</p><p class="im-d">Khoảng 70% khách đến từ nước ngoài</p></div></div><div class="im-v"><div class="im-g rise" style="--i:5"><h3>Khoảng trống tại Việt Nam</h3><p>177 bảo tàng, hơn 4 triệu tài liệu, hiện vật. Một số nơi đã có 3D mapping, VR, nhưng còn thiếu nội dung dài hạn từ hiện vật và số liệu doanh thu được công bố.</p></div><div class="im-g me rise" style="--i:6"><h3>Nguồn thu mới cho bảo tàng</h3><p>Tour đêm 3D mapping ở Bảo tàng Chứng tích Chiến tranh: vé <b>150.000 đ</b>, vé tham quan thường <b>40.000 đ</b>. Gần <b>2.000 vé</b> được đặt trong chưa đầy hai tuần.</p></div></div>
 <div class="sn" aria-label="Phần 2: Cơ hội, thách thức của bảo tàng"><p class="">1</p><p class="on">2</p><p class="">3</p></div>
 <div class="mk tl"></div><div class="mk tr"></div><div class="mk bl"></div><div class="mk br"></div>
-<div class="foot"><img data-i="logo-ivory" alt="Logo HIA"><p>Thứ tự ưu tiên là đánh giá sơ bộ, sẽ xác nhận sau khảo sát</p><p class="pg"></p></div>
+<div class="foot"><img data-i="logo-ivory" alt="Logo HIA"><p>Nguồn đầy đủ ở trang cuối</p><p class="pg"></p></div>
 
 </section>
 
@@ -695,6 +687,17 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 <div class="sn" aria-label="Phần 3: Giải pháp của HIA"><p class="">1</p><p class="">2</p><p class="on">3</p></div>
 <div class="mk tl"></div><div class="mk tr"></div><div class="mk bl"></div><div class="mk br"></div>
 <div class="foot"><img data-i="logo-red" alt="Logo HIA"><p class="pg"></p></div>
+
+</section>
+
+<section id="kha-thi" class="dark" lang="vi" data-transition="fade">
+
+<div class="eyebrow rise"><div class="rule"></div><p class="kicker">Khả thi tại Việt Nam</p></div>
+<h2 class="title rise" style="--i:1">Bốn mô hình immersive, <i>bắt đầu từ quy mô nhỏ</i></h2>
+<div class="kt4"><div class="kt rise" style="--i:2;margin-top:126px"><p class="b">Làm trước</p><h3>Một hiện vật, một căn phòng</h3><p class="d">Bản sao độ nét cao, trình chiếu, bàn chạm. Không đụng đến hiện vật gốc.</p><div class="rf"><p class="pl">Nhật Bản</p><p class="num">732.690 lượt khách</p><p class="s">20 hoạt động trải nghiệm di sản, 2018–2022</p></div></div><div class="kt rise" style="--i:3;margin-top:84px"><p class="b">Bước hai</p><h3>Tour đêm 3D mapping</h3><p class="d">Dùng sân và kiến trúc sẵn có, bán vé riêng.</p><div class="rf"><p class="pl">TP. Hồ Chí Minh</p><p class="num">Gần 2.000 vé</p><p class="s">đặt trong chưa đầy hai tuần, Bảo tàng Chứng tích Chiến tranh</p></div></div><div class="kt rise" style="--i:4;margin-top:42px"><p class="b">Bước ba</p><h3>Bộ trải nghiệm lưu động</h3><p class="d">Làm một lần, luân chuyển qua nhiều bảo tàng để chia chi phí.</p><div class="rf"><p class="pl">Paris, REVIVRE</p><p class="num">Từ 150 m²</p><p class="s">trải nghiệm AR 15 phút, có bản lưu động</p></div></div><div class="kt rise" style="--i:5;margin-top:0px"><p class="b">Dài hạn</p><h3>Phòng immersive cố định</h3><p class="d">Đầu tư khi thí điểm đã có số liệu về khách.</p><div class="rf"><p class="pl">Singapore Odyssea</p><p class="num">Mở từ 8/2025</p><p class="s">vòng tay RFID cá nhân hoá hành trình</p></div></div></div>
+<div class="sn" aria-label="Phần 3: Giải pháp của HIA"><p class="">1</p><p class="">2</p><p class="on">3</p></div>
+<div class="mk tl"></div><div class="mk tr"></div><div class="mk bl"></div><div class="mk br"></div>
+<div class="foot"><img data-i="logo-ivory" alt="Logo HIA"><p>Thứ tự ưu tiên là đánh giá sơ bộ, sẽ xác nhận sau khảo sát</p><p class="pg"></p></div>
 
 </section>
 
@@ -818,7 +821,7 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 
 <div class="eyebrow rise"><div class="rule"></div><p class="kicker">Phụ lục</p></div>
 <h2 class="title rise" style="--i:1">Nguồn số liệu <i>và ghi chú</i></h2>
-<div class="ng"><div class="ng-r"><p class="k">Chính sách trong nước</p><p class="v">QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14, 16. NQ 299/NQ-CP (29/9/2026), Điều 1 khoản 4đ. Luật 45/2024/QH15, Điều 74, 75, 77. 7% GDP: NQ 80-NQ/TW (7/1/2026), QĐ 2486/QĐ-TTg (14/11/2025).</p></div><div class="ng-r"><p class="k">Mạc Cao, ArtLens</p><p class="v">Xinhua, 1/8/2017, theo cán bộ khu di tích, cùng thời gian áp dụng đặt vé trước. Cleveland Museum of Art, đánh giá tác động ArtLens Gallery, 2019 (438 phiếu); Artnet News.</p></div><div class="ng-r"><p class="k">MU:DS, Cố Cung</p><p class="v">MU:DS: Herald Business, Segye, 1/2026; Korea.net, 12/2026; Dong-A Ilbo, 10/2025. Phòng số: ICOM ASPAC. Cố Cung: Xinhua, 5/2018 và 2/2019; báo cáo Zhiyan, 2/2019.</p></div><div class="ng-r"><p class="k">Thị trường Việt Nam</p><p class="v">Cục Thống kê, 12/2026: khách quốc tế. BCG, dẫn trên CafeF, 10/2026: chi mua sắm. Khảo sát của HIA: Gen Z, giá quà lưu niệm.</p></div><div class="ng-r"><p class="k">Mô hình immersive</p><p class="v">Trung tâm Khai thác Di sản Văn hoá Nhật Bản, 8/2023. MNHN Paris: REVIVRE. Bảo tàng Quốc gia Singapore. Báo chí trong nước, 12/2026: tour đêm.</p></div><div class="ng-r"><p class="k">Phí bản quyền</p><p class="v">Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.</p></div><div class="ng-r"><p class="k">Hiện vật</p><p class="v">Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.</p></div><div class="ng-r"><p class="k">Hình ảnh</p><p class="v">Không gian immersive là phối cảnh. Màn hình dịch vụ, bảng phạm vi sử dụng và bảng tính nguồn thu là minh hoạ.</p></div></div>
+<div class="ng"><div class="ng-r"><p class="k">Chính sách trong nước</p><p class="v">QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14, 16. NQ 299/NQ-CP (29/9/2026), Điều 1 khoản 4đ. Luật 45/2024/QH15, Điều 74, 75, 77. 7% GDP: NQ 80-NQ/TW (7/1/2026), QĐ 2486/QĐ-TTg (14/11/2025).</p></div><div class="ng-r"><p class="k">Case immersive</p><p class="v">IBJ, Blooloop, IndyStar: THE LUME, 2021–2022. Musée d’Orsay; Paris Region, 5/2025: VR “Paris 1874”. teamLab, Guinness World Records, 7/2024: teamLab Planets.</p></div><div class="ng-r"><p class="k">MU:DS, Cố Cung</p><p class="v">MU:DS: Herald Business, Segye, 1/2026; Korea.net, 12/2026; Dong-A Ilbo, 10/2025. Cố Cung: Xinhua, 5/2018 và 2/2019; báo cáo Zhiyan, 2/2019.</p></div><div class="ng-r"><p class="k">Thị trường Việt Nam</p><p class="v">Cục Thống kê, 12/2026: khách quốc tế. BCG, dẫn trên CafeF, 10/2026: chi mua sắm. Khảo sát của HIA: Gen Z, giá quà lưu niệm.</p></div><div class="ng-r"><p class="k">Mô hình immersive</p><p class="v">Trung tâm Khai thác Di sản Văn hoá Nhật Bản, 8/2023. MNHN Paris. Bảo tàng Quốc gia Singapore. Việt Nam: Báo Văn hóa, 8/2026 (177 bảo tàng), 12/2026 (tour đêm); SGGP (giá vé).</p></div><div class="ng-r"><p class="k">Phí bản quyền</p><p class="v">Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.</p></div><div class="ng-r"><p class="k">Hiện vật</p><p class="v">Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.</p></div><div class="ng-r"><p class="k">Hình ảnh</p><p class="v">Không gian immersive là phối cảnh. Màn hình dịch vụ, bảng phạm vi sử dụng và bảng tính nguồn thu là minh hoạ.</p></div></div>
 <div class="mk tl"></div><div class="mk tr"></div><div class="mk bl"></div><div class="mk br"></div>
 <div class="foot"><img data-i="logo-red" alt="Logo HIA"><p class="pg"></p></div>
 

@@ -40,8 +40,8 @@ SLIDES.append(('muc-luc', f'''<section id="muc-luc" class="alt" lang="vi" data-t
 <h2 class="title rise" style="--i:1;margin-top:60px">Mục lục</h2>
 <div class="ml" style="top:360px">
 <div class="ml-row rise" style="--i:2" data-go="gioi-thieu"><p class="n">01</p><p class="t">{P1}</p><p class="r">Trang 3–5</p></div>
-<div class="ml-row rise" style="--i:3" data-go="doi-tuong"><p class="n">02</p><p class="t">{P2}</p><p class="r">Trang 6–11</p></div>
-<div class="ml-row on rise" style="--i:4" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 12–22</p></div>
+<div class="ml-row rise" style="--i:3" data-go="doi-tuong"><p class="n">02</p><p class="t">{P2}</p><p class="r">Trang 6–10</p></div>
+<div class="ml-row on rise" style="--i:4" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 11–22</p></div>
 </div>
 {MK}
 <div class="foot"><img src="{{{{logo-red}}}}" alt="Logo HIA"><p class="pg"></p></div>
@@ -127,39 +127,29 @@ S('co-hoi', '', 2, 'Cơ hội', 'Chính sách mới trong thời kỳ <i>công n
 <div class="op-so rise" style="--i:6"><p class="k">Luật Di sản văn hoá</p><p class="v">Hoạt động trưng bày của bảo tàng bao gồm trưng bày điện tử. Luật cũng ghi nhận hoạt động trải nghiệm tại bảo tàng và cho phép bảo tàng công lập sử dụng tài sản công để cung cấp dịch vụ theo quy định.</p></div>''',
   'Bốn mốc này lấy từ văn bản của Đảng và Chính phủ. Quyết định 1956 năm 2026 đặt hạn cuối năm 2027 cho việc số hoá và chia sẻ dữ liệu di sản, và dự kiến ban hành bộ tiêu chí hiệu quả hoạt động bảo tàng vào tháng 3 năm 2027. Nghị quyết 299 năm 2026 đặt mục tiêu 80 phần trăm người học vào năm 2028 và 100 phần trăm vào năm 2030; đây là chỉ tiêu chung về hoạt động văn hoá và giáo dục di sản, không phải chỉ tiêu riêng về thăm bảo tàng. Luật Di sản văn hoá 2024 có hiệu lực từ 1/7/2025, các điều 74, 75 và 77. Mục tiêu công nghiệp văn hoá đóng góp 7 phần trăm GDP vào năm 2030 nằm trong Nghị quyết 80 của Bộ Chính trị năm 2026 và Quyết định 2486 năm 2025 của Thủ tướng; đây là mục tiêu của cả ngành, không phải của riêng bảo tàng. Phần của bảo tàng là đưa hiện vật đang lưu kho vào khai thác: số hoá một lần, sau đó cấp quyền cho trưng bày, trải nghiệm và sản phẩm.', grid=True, w=True)
 
-# ---------- 8. Kinh nghiệm quốc tế ----------
-S('kinh-nghiem', 'dark', 2, 'Kinh nghiệm quốc tế', 'Trải nghiệm số có ích khi <i>phục vụ hiện vật gốc</i>',
-  '''<div class="cs3">
-<div class="cs rise" style="--i:2"><p class="pl">Đôn Hoàng, Trung Quốc</p><h3>Hang Mạc Cao: xem phim trước, vào hang sau</h3><p class="num">1.200 <span>người/giờ</span></p><p class="d">Lượng khách giờ cao điểm giảm từ 2.200 người, sau khi khách xem hai phim 20 phút rồi mới vào hang.</p><p class="ls">Nội dung số có thể giảm áp lực lên di tích dễ tổn thương.</p></div>
-<div class="cs rise" style="--i:3"><p class="pl">Cleveland, Hoa Kỳ</p><h3>ArtLens: phòng tương tác dẫn về tác phẩm</h3><p class="num">74%</p><p class="d">Người được khảo sát (438 phiếu) cho biết phòng tương tác khuyến khích họ nhìn tác phẩm kỹ hơn.</p><p class="ls">Tương tác tốt giúp khách trở lại quan sát bản gốc.</p></div>
-<div class="cs rise" style="--i:4"><p class="pl">Seoul, Hàn Quốc</p><h3>Bảo tàng Quốc gia: phòng số và thương hiệu MU:DS</h3><p class="num">41,3 <span>tỷ won</span></p><p class="d">Doanh thu sản phẩm MU:DS năm 2025. Bảo tàng cũng vận hành các phòng trưng bày số nhập vai từ năm 2020.</p><p class="ls">Trải nghiệm và sản phẩm từ hiện vật cùng nằm trong một chiến lược.</p></div>
-</div>''',
-  'Ba bài học, mỗi bài có giới hạn riêng nên cần nói đúng mức. Mạc Cao: số liệu do cán bộ khu di tích cung cấp cho Tân Hoa Xã năm 2017, cùng thời gian khu di tích còn áp dụng đặt vé trước. Cleveland: khảo sát của bảo tàng, công bố năm 2019. Seoul: hai việc diễn ra song song; không có nghiên cứu nào cho thấy phòng số nhập vai trực tiếp tạo ra doanh thu sản phẩm hay lượng khách. Nếu được hỏi vì sao cần kịch bản và vận hành dài hạn: đơn vị tổ chức Immersive Van Gogh tại Bắc Mỹ đã xin bảo hộ phá sản năm 2023.', 'Nguồn đầy đủ ở trang cuối')
-
-# ---------- 9. Tiềm năng thương mại ----------
+# ---------- 8. Tiềm năng thương mại ----------
 TN = [('21,55 triệu', 'khách quốc tế trong 11 tháng năm 2026, cao nhất từ trước tới nay'),
   ('162 USD', 'mỗi khách chi mua sắm một chuyến, Thái Lan khoảng 300 USD'),
   ('77,3%', 'Gen Z được khảo sát sẵn sàng mua sản phẩm mang bản sắc Việt'),
   ('2,5 lần', 'giá hàng chính hãng tại di tích so với hàng trôi nổi')]
 TB = [('MU:DS', 'Bảo tàng Quốc gia Hàn Quốc', [('2024', '21,3', 101), ('2025', '41,3', 196), ('2026*', '44,2', 210)], 'Doanh thu, tỷ won. *Tính đến 7/12', '2.288 mẫu', 'sản phẩm đang bán, tháng 8/2025'),
-  ('Cố Cung', 'Bắc Kinh, Trung Quốc', [('2013', '0,6', 84), ('2016', 'gần 1', 138), ('2017', '1,5', 210)], 'Doanh thu, tỷ tệ', 'Hơn 9.600 loại', 'sản phẩm văn hoá, năm 2018')]
+  ('Cố Cung', 'Bắc Kinh, Trung Quốc', [('2013', '0,6', 84), ('2016', 'gần 1', 138), ('2017', '1,5', 210)], 'Doanh thu, tỷ tệ', 'Hơn 9.600 mẫu', 'sản phẩm văn hoá, năm 2018')]
 S('so-sanh', '', 2, 'Tiềm năng thương mại', 'Hiện vật là tài sản <i>có thể tạo nguồn thu</i>',
   '<div class="tn">' + ''.join(f'<div class="tn-c rise" style="--i:{n}"><h3>{a}</h3><p class="tn-n">{b}</p><div class="tn-bars">'
   + ''.join(f'<div class="tn-col"><p class="tn-bv">{v}</p><div class="tn-b" style="height:{h}px"></div><p class="tn-by">{y}</p></div>' for y, v, h in bars)
   + f'</div><p class="tn-s">{cap}</p><div class="tn-cc"><p class="tn-big">{big}</p><p class="tn-s">{d}</p></div></div>' for n, (a, b, bars, cap, big, d) in enumerate(TB, 2))
   + '<div class="tn-c me rise" style="--i:4"><h3>Việt Nam đang có nhu cầu</h3>' + ''.join(f'<div class="tn-r"><p class="tn-rv">{v}</p><p class="tn-rd">{d}</p></div>' for v, d in TN) + '</div></div>',
-  'Hai cột đầu là bằng chứng hiện vật tạo ra doanh thu lớn. MU:DS tăng từ 21,3 lên 41,3 tỷ won trong năm 2025, một phần nhờ làn sóng văn hoá Hàn. Cố Cung đạt khoảng 1,5 tỷ tệ năm 2017 theo lời giám đốc khi đó; có nguồn khác nêu trên 1 tỷ tệ do khác phạm vi tính. Số năm 2013 và 2016 lấy từ báo cáo tư vấn được báo chí dẫn lại. Hai số khác năm và khác phạm vi, không dùng để xếp hạng. Cột bên phải cho thấy Việt Nam có khách và có nhu cầu, nhưng thiếu sản phẩm chính hãng. Số Gen Z và mức chênh giá lấy từ khảo sát của HIA. Khi được hỏi về cách tổ chức: MU:DS do một quỹ điều hành toàn bộ, Cố Cung để nhiều đơn vị cùng khai thác và năm 2018 từng gây nhầm lẫn về nguồn chính thức, vì vậy HIA đề xuất một đầu mối cấp quyền.',
-  foot='Nguồn đầy đủ ở trang cuối')
+  'Hai cột đầu là bằng chứng hiện vật tạo ra doanh thu lớn. MU:DS tăng từ 21,3 lên 41,3 tỷ won trong năm 2025, một phần nhờ làn sóng văn hoá Hàn. Cố Cung đạt khoảng 1,5 tỷ tệ năm 2017 theo lời giám đốc khi đó; có nguồn khác nêu trên 1 tỷ tệ do khác phạm vi tính. Số năm 2013 và 2016 lấy từ báo cáo tư vấn được báo chí dẫn lại. Hai số khác năm và khác phạm vi, không dùng để xếp hạng. Cột bên phải cho thấy Việt Nam có khách và có nhu cầu, nhưng thiếu sản phẩm chính hãng. Số Gen Z và mức chênh giá lấy từ khảo sát của HIA. Khi được hỏi về cách tổ chức: MU:DS do một quỹ điều hành toàn bộ, Cố Cung để nhiều đơn vị cùng khai thác và năm 2018 từng gây nhầm lẫn về nguồn chính thức, vì vậy HIA đề xuất một đầu mối cấp quyền.')
 
-# ---------- 10. Mô hình khả thi ----------
-KT = [('Làm trước', 'Một hiện vật, một căn phòng', 'Bản sao độ nét cao, trình chiếu, bàn chạm. Không đụng đến hiện vật gốc.', 'Nhật Bản', '732.690 lượt khách', '20 hoạt động trải nghiệm di sản, 2018–2022'),
-  ('Bước hai', 'Tour đêm 3D mapping', 'Dùng sân và kiến trúc sẵn có, bán vé riêng.', 'TP. Hồ Chí Minh', 'Gần 2.000 vé', 'đặt trong chưa đầy hai tuần, Bảo tàng Chứng tích Chiến tranh'),
-  ('Bước ba', 'Bộ trải nghiệm lưu động', 'Làm một lần, luân chuyển qua nhiều bảo tàng để chia chi phí.', 'Paris, REVIVRE', 'Từ 150 m²', 'trải nghiệm AR 15 phút, có bản lưu động'),
-  ('Dài hạn', 'Phòng immersive cố định', 'Đầu tư khi thí điểm đã có số liệu về khách.', 'Singapore Odyssea', 'Mở từ 8/2025', 'vòng tay RFID cá nhân hoá hành trình')]
-S('kha-thi', 'dark', 2, 'Khả thi tại Việt Nam', 'Bốn mô hình immersive, <i>bắt đầu từ quy mô nhỏ</i>',
-  '<div class="kt4">' + ''.join(f'<div class="kt rise" style="--i:{i+2};margin-top:{(3-i)*42}px"><p class="b">{b}</p><h3>{h}</h3><p class="d">{d}</p><div class="rf"><p class="pl">{pl}</p><p class="num">{n}</p><p class="s">{x}</p></div></div>' for i, (b, h, d, pl, n, x) in enumerate(KT)) + '</div>',
-  'Bốn mô hình xếp theo thứ tự nên làm. Đọc từ trái sang phải: quy mô và mức đầu tư tăng dần. Nhật Bản: số liệu của Trung tâm Khai thác Di sản Văn hoá, cộng 20 hoạt động có đếm khách. TP. Hồ Chí Minh: tour đêm của Bảo tàng Chứng tích Chiến tranh, vé người lớn 150.000 đồng, không phải dự án của HIA. Không tìm thấy số khách công bố của Singapore Odyssea. Thứ tự ưu tiên là đánh giá sơ bộ, chưa có báo giá kỹ thuật; cần khảo sát từng bảo tàng.',
-  foot='Thứ tự ưu tiên là đánh giá sơ bộ, sẽ xác nhận sau khảo sát')
+# ---------- 9. Tiềm năng của immersive ----------
+IM = [('Indianapolis, Hoa Kỳ', 'THE LUME, Bảo tàng Newfields', '235.000', 'lượt khách', 'Hơn 8.600 lượt mua, gia hạn thẻ hội viên trong bốn tháng đầu', 'Triển lãm đông khách nhất trong 140 năm của bảo tàng'),
+  ('Paris, Pháp', 'Chuyến đi VR, Bảo tàng Orsay', 'Gần 80.000', 'lượt khách', 'Nội dung làm một lần, sau đó bán vé tiếp tại Atlanta, Hoa Kỳ', '96% khách được hỏi muốn tìm hiểu thêm về hội hoạ Ấn tượng'),
+  ('Tokyo, Nhật Bản', 'teamLab Planets', '2,5 triệu', 'lượt khách một năm', 'Kỷ lục Guinness: bảo tàng của một nhóm nghệ sĩ đông khách nhất', 'Khoảng 70% khách đến từ nước ngoài')]
+S('kinh-nghiem', 'dark', 2, 'Tiềm năng của immersive', 'Immersive lan toả di sản, <i>tạo nguồn thu</i>',
+  '<div class="im">' + ''.join(f'<div class="im-c rise" style="--i:{i+2}"><p class="im-p">{p}</p><h3>{h}</h3><p class="im-n">{n} <span>{u}</span></p><p class="im-k">Thương mại</p><p class="im-d">{a}</p><p class="im-k">Lan toả</p><p class="im-d">{b}</p></div>' for i, (p, h, n, u, a, b) in enumerate(IM)) + '</div>'
+  + '<div class="im-v"><div class="im-g rise" style="--i:5"><h3>Khoảng trống tại Việt Nam</h3><p>177 bảo tàng, hơn 4 triệu tài liệu, hiện vật. Một số nơi đã có 3D mapping, VR, nhưng còn thiếu nội dung dài hạn từ hiện vật và số liệu doanh thu được công bố.</p></div>'
+  + '<div class="im-g me rise" style="--i:6"><h3>Nguồn thu mới cho bảo tàng</h3><p>Tour đêm 3D mapping ở Bảo tàng Chứng tích Chiến tranh: vé <b>150.000 đ</b>, vé tham quan thường <b>40.000 đ</b>. Gần <b>2.000 vé</b> được đặt trong chưa đầy hai tuần.</p></div></div>',
+  'Ba trường hợp cho thấy immersive vừa bán được vé, vừa đưa bảo tàng đến công chúng mới. Newfields: số khách do đơn vị vận hành công bố, báo Indianapolis Business Journal dẫn lại; triển lãm Van Gogh, 7/2021 đến 5/2022. Triển lãm sau còn khoảng 120.000 khách, nên nội dung cần làm mới đều đặn. Orsay: trải nghiệm VR “Một tối với các hoạ sĩ Ấn tượng, Paris 1874”, năm 2024; tỷ lệ 96% là khảo sát do bảo tàng đặt hàng một viện độc lập. teamLab Planets: 4/2023 đến 3/2024, là bảo tàng nghệ thuật số, không trưng bày hiện vật. Ba nơi đều không công bố doanh thu riêng của phần immersive. Việt Nam: chưa tìm thấy bảo tàng nào công bố doanh thu riêng từ immersive, đây là điều HIA có thể giúp đo từ dự án đầu tiên. Tour đêm tại Bảo tàng Chứng tích Chiến tranh không phải dự án của HIA.', 'Nguồn đầy đủ ở trang cuối')
 
 # ---------- 11. Thách thức ----------
 svg = lambda p: f'<svg width="72" height="72" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#9E3412" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">{p}</g></svg>'
@@ -206,6 +196,16 @@ S('hanh-trinh', '', 3, 'Một hành trình tham quan', 'Trải nghiệm nối li
 <div class="ht6">''' + ''.join(f'<div class="ht-c{" on" if i in (2, 3) else ""} rise" style="--i:{i+3}"><p class="ht-dot">{i+1}</p><h3>{h}</h3><p class="d">{d}</p></div>' for i, (h, d) in enumerate(HT)) + '''</div>
 <div class="ht-get rise" style="--i:9"><p class="k">Bảo tàng nhận được</p><p class="v" data-ht-get="1">Số liệu tổng hợp, không định danh: hiện vật được chạm nhiều, thời lượng tại từng điểm, ngôn ngữ sử dụng. Đây là căn cứ để điều chỉnh trưng bày và báo cáo hiệu quả.</p></div>''',
   'Các dịch vụ có giá trị nhất khi nối thành một hành trình. Trang này đi theo khách quốc tế từ trước chuyến đi đến sau khi về nhà. Trong bản tương tác, đổi nhóm khách để xem cùng sáu điểm chạm nhưng nội dung khác cho đoàn học sinh và gia đình. Dữ liệu chỉ thu ở dạng tổng hợp, không định danh; cách thu cụ thể do hai bên thống nhất theo quy định về bảo vệ dữ liệu cá nhân.', w=True)
+
+# ---------- 14. Mô hình khả thi ----------
+KT = [('Làm trước', 'Một hiện vật, một căn phòng', 'Bản sao độ nét cao, trình chiếu, bàn chạm. Không đụng đến hiện vật gốc.', 'Nhật Bản', '732.690 lượt khách', '20 hoạt động trải nghiệm di sản, 2018–2022'),
+  ('Bước hai', 'Tour đêm 3D mapping', 'Dùng sân và kiến trúc sẵn có, bán vé riêng.', 'TP. Hồ Chí Minh', 'Gần 2.000 vé', 'đặt trong chưa đầy hai tuần, Bảo tàng Chứng tích Chiến tranh'),
+  ('Bước ba', 'Bộ trải nghiệm lưu động', 'Làm một lần, luân chuyển qua nhiều bảo tàng để chia chi phí.', 'Paris, REVIVRE', 'Từ 150 m²', 'trải nghiệm AR 15 phút, có bản lưu động'),
+  ('Dài hạn', 'Phòng immersive cố định', 'Đầu tư khi thí điểm đã có số liệu về khách.', 'Singapore Odyssea', 'Mở từ 8/2025', 'vòng tay RFID cá nhân hoá hành trình')]
+S('kha-thi', 'dark', 3, 'Khả thi tại Việt Nam', 'Bốn mô hình immersive, <i>bắt đầu từ quy mô nhỏ</i>',
+  '<div class="kt4">' + ''.join(f'<div class="kt rise" style="--i:{i+2};margin-top:{(3-i)*42}px"><p class="b">{b}</p><h3>{h}</h3><p class="d">{d}</p><div class="rf"><p class="pl">{pl}</p><p class="num">{n}</p><p class="s">{x}</p></div></div>' for i, (b, h, d, pl, n, x) in enumerate(KT)) + '</div>',
+  'Bốn mô hình xếp theo thứ tự nên làm. Đọc từ trái sang phải: quy mô và mức đầu tư tăng dần. Nhật Bản: số liệu của Trung tâm Khai thác Di sản Văn hoá, cộng 20 hoạt động có đếm khách. TP. Hồ Chí Minh: tour đêm của Bảo tàng Chứng tích Chiến tranh, vé người lớn 150.000 đồng, không phải dự án của HIA. Không tìm thấy số khách công bố của Singapore Odyssea. Thứ tự ưu tiên là đánh giá sơ bộ, chưa có báo giá kỹ thuật; cần khảo sát từng bảo tàng.',
+  foot='Thứ tự ưu tiên là đánh giá sơ bộ, sẽ xác nhận sau khảo sát')
 
 # ---------- 13. Chạm hiện vật ----------
 HV = [('Ngôi sao 14 cánh', 'Tâm mặt trống, vị trí của mặt trời trong hoa văn Đông Sơn.'), ('Vành người và nhà sàn', 'Người múa, giã gạo, đánh trống: một ngày hội được khắc lại.'), ('Vành hươu và chim', 'Đàn hươu đi thành hàng, xen giữa là chim đang bay.'), ('Vành chim Lạc', 'Chim mỏ dài sải cánh, nối nhau quanh mặt trống.')]
@@ -347,13 +347,13 @@ SLIDES.append(('loi-moi', f'''<section id="loi-moi" class="dark" lang="vi" data-
 
 # ---------- 20. Nguồn ----------
 NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14, 16. NQ 299/NQ-CP (29/9/2026), Điều 1 khoản 4đ. Luật 45/2024/QH15, Điều 74, 75, 77. 7% GDP: NQ 80-NQ/TW (7/1/2026), QĐ 2486/QĐ-TTg (14/11/2025).'),
-  ('Mạc Cao, ArtLens', 'Xinhua, 1/8/2017, theo cán bộ khu di tích, cùng thời gian áp dụng đặt vé trước. Cleveland Museum of Art, đánh giá tác động ArtLens Gallery, 2019 (438 phiếu); Artnet News.'),
-  ('MU:DS, Cố Cung', 'MU:DS: Herald Business, Segye, 1/2026; Korea.net, 12/2026; Dong-A Ilbo, 10/2025. Phòng số: ICOM ASPAC. Cố Cung: Xinhua, 5/2018 và 2/2019; báo cáo Zhiyan, 2/2019.'),
+  ('Case immersive', 'IBJ, Blooloop, IndyStar: THE LUME, 2021–2022. Musée d’Orsay; Paris Region, 5/2025: VR “Paris 1874”. teamLab, Guinness World Records, 7/2024: teamLab Planets.'),
+  ('MU:DS, Cố Cung', 'MU:DS: Herald Business, Segye, 1/2026; Korea.net, 12/2026; Dong-A Ilbo, 10/2025. Cố Cung: Xinhua, 5/2018 và 2/2019; báo cáo Zhiyan, 2/2019.'),
   ('Thị trường Việt Nam', 'Cục Thống kê, 12/2026: khách quốc tế. BCG, dẫn trên CafeF, 10/2026: chi mua sắm. Khảo sát của HIA: Gen Z, giá quà lưu niệm.'),
-  ('Mô hình immersive', 'Trung tâm Khai thác Di sản Văn hoá Nhật Bản, 8/2023. MNHN Paris: REVIVRE. Bảo tàng Quốc gia Singapore. Báo chí trong nước, 12/2026: tour đêm.'),
+  ('Mô hình immersive', 'Trung tâm Khai thác Di sản Văn hoá Nhật Bản, 8/2023. MNHN Paris. Bảo tàng Quốc gia Singapore. Việt Nam: Báo Văn hóa, 8/2026 (177 bảo tàng), 12/2026 (tour đêm); SGGP (giá vé).'),
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
   ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
   ('Hình ảnh', 'Không gian immersive là phối cảnh. Màn hình dịch vụ, bảng phạm vi sử dụng và bảng tính nguồn thu là minh hoạ.')]
-S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Doanh thu MU:DS, khảo sát ArtLens và mốc mở phòng số ở Seoul, phần lớn số liệu ở trang 9 và 10 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
+S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Phần lớn số liệu ở trang 8, 9 và 14 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
 
 SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'doi-tuong'}, 's3': {'description': P3, 'start': 'giai-phap'}}

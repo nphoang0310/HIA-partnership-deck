@@ -16,15 +16,22 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .op-so .k { font-family: var(--serif); font-style: italic; font-size: 34px; line-height: 1.15; color: var(--champagne); }
 .op-so .v { font-size: 28px; line-height: 1.4; color: var(--paper); }
 
-/* kinh-nghiem: ba bảo tàng */
-.cs3 { position: absolute; left: 128px; top: 300px; width: 1664px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
-.cs { box-sizing: border-box; height: 610px; padding: 32px 34px; background: rgba(243,210,122,0.07); border: 1.5px solid rgba(243,210,122,0.38); border-radius: 18px; display: flex; flex-direction: column; }
-.cs .pl { font-size: 24px; color: var(--on-dark-2); }
-.cs h3 { font-family: var(--serif); font-size: 36px; line-height: 1.16; font-weight: 600; color: var(--paper); margin-top: 6px; min-height: 84px; }
-.cs .num { font-family: var(--serif); font-size: 80px; line-height: 1; font-weight: 600; color: var(--champagne); margin-top: 20px; white-space: nowrap; }
-.cs .num span { font-size: 34px; }
-.cs .d { font-size: 26px; line-height: 1.42; color: var(--on-dark); margin-top: 16px; }
-.cs .ls { margin-top: auto; padding-top: 18px; border-top: 1px solid rgba(243,210,122,0.35); font-size: 25px; line-height: 1.38; font-weight: 600; color: var(--gold-light); }
+/* kinh-nghiem: ba trường hợp immersive, khoảng trống và nguồn thu */
+.im { position: absolute; left: 128px; top: 280px; width: 1664px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.im-c { box-sizing: border-box; height: 430px; padding: 22px 28px; background: rgba(243,210,122,0.07); border: 1.5px solid rgba(243,210,122,0.38); border-radius: 18px; }
+.im-p { font-size: 24px; line-height: 1.35; color: var(--on-dark-2); }
+.im-c h3 { font-family: var(--serif); font-size: 32px; line-height: 1.2; font-weight: 600; color: var(--paper); margin-top: 2px; white-space: nowrap; }
+.im-n { font-family: var(--serif); font-size: 60px; line-height: 1.1; font-weight: 600; color: var(--champagne); margin-top: 10px; white-space: nowrap; }
+.im-n span { font-size: 28px; }
+.im-k { font-size: 24px; line-height: 1.35; font-weight: 700; color: var(--gold-light); margin-top: 10px; }
+.im-d { font-size: 24px; line-height: 1.35; color: var(--on-dark); }
+.im-v { position: absolute; left: 128px; top: 734px; width: 1664px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.im-g { box-sizing: border-box; height: 200px; padding: 20px 28px; border-radius: 18px; border: 1.5px solid rgba(243,210,122,0.38); color: var(--on-dark); }
+.im-g h3 { font-family: var(--serif); font-size: 32px; line-height: 1.2; font-weight: 600; color: var(--champagne); margin-bottom: 8px; }
+.im-g p { font-size: 25px; line-height: 1.38; color: inherit; }
+.im-g.me { background: var(--champagne); border-color: var(--champagne); color: var(--ink); }
+.im-g.me h3 { color: var(--ink); }
+.im-g.me b { font-weight: 700; color: var(--red); }
 
 /* dich-vu: danh mục bên trái, sân khấu bên phải */
 .dv-l { position: absolute; left: 128px; top: 268px; width: 700px; }
