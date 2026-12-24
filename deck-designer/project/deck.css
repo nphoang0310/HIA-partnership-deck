@@ -703,3 +703,12 @@ section.dark .back a, section.night .back a { color: var(--champagne); }
 .stair.top .qk { color: var(--deep); opacity: 0.75; }
 .stair.qh3 p.d b { font-weight: 800; }
 .qh-cap { left: 128px; top: 300px; width: 1000px; text-align: left; }
+/* Invitation art: Lac birds being drawn */
+.lm-art { position: absolute; left: 0; top: 0; pointer-events: none; color: #F3D27A; }
+.lm-fly { opacity: var(--o); animation: lmFly var(--d) linear var(--dl) infinite; }
+.lm-fly use { transform-box: fill-box; transform-origin: center; animation: lmFlap 2.8s ease-in-out infinite; }
+@keyframes lmFly { from { transform: translate(1980px, var(--y)) scale(var(--s)); } to { transform: translate(-320px, calc(var(--y) - 60px)) scale(var(--s)); } }
+@keyframes lmFlap { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.86) translateY(3px); } }
+.lm-draw path { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0.55; animation: lmDraw 9s ease-in-out 0.8s infinite; }
+@keyframes lmDraw { 0% { stroke-dashoffset: 1; } 45%, 80% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -1; } }
+.lm-steps, .lm-card { z-index: 1; }
