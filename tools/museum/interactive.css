@@ -36,3 +36,9 @@
 .pa{transition:background-color .25s ease-out,border-color .25s ease-out}
 .vg-card.lit{border-color:#9E3412;box-shadow:0 0 0 4px rgba(158,52,18,.18)}
 .hv-rg,.hv-sh{pointer-events:none}
+
+/* quy trình: làm mờ phần việc của bên khác */
+.qt-s .ic,.qt-s p{transition:opacity .25s ease-out,background-color .25s ease-out}
+.qt-s.dim p{opacity:.3}
+.qt-s.dim .ic{background-color:#D9CCB4;border-color:#D9CCB4}
+#quy-trinh svg{pointer-events:none}

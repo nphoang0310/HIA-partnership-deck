@@ -79,5 +79,8 @@ const calc=()=>{const o=+ip.value*+iq.value*.05/1e6;N('out').textContent=o.toLoc
 const ip=mk('p','Giá bán một sản phẩm',50000,1000000,10000,250000),iq=mk('q','Số lượng bán trong năm',500,20000,500,5000);calc();
 
 /* phương án */
+/* quy trình: làm nổi phần việc của một bên */
+let qw='';const qb=$$('[data-qt]');qb.forEach(e=>{e.setAttribute('aria-pressed',false);btn(e,()=>{qw=qw===e.dataset.qt?'':e.dataset.qt;qb.forEach(x=>{const o=x.dataset.qt===qw;x.classList.toggle('on',o);x.setAttribute('aria-pressed',o)});$$('[data-who]').forEach(x=>x.classList.toggle('dim',!!qw&&x.dataset.who!==qw))})});
+$('#quy-trinh .foot img')?.insertAdjacentHTML('afterend','<p class="hint">Bấm tên từng bên để xem phần việc tương ứng</p>');
 const pq=$$('[data-pa]'),pc=$$('[data-pac]');const sel=new Set();pq.forEach((e,i)=>{e.setAttribute('aria-pressed',false);btn(e,()=>{sel.has(i)?sel.delete(i):sel.add(i);e.classList.toggle('on',sel.has(i));e.setAttribute('aria-pressed',sel.has(i));pc.forEach((c,n)=>c.classList.toggle('on',sel.has(n)))})});
 })();

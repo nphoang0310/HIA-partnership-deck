@@ -70,6 +70,9 @@ section.cover { background: linear-gradient(100deg, #1E0A04 0%, #1E0A04 46%, #3A
 .cv-col h1 { font-family: var(--serif); font-size: 112px; line-height: 1.02; font-weight: 600; letter-spacing: -1.5px; color: var(--paper); margin-top: 22px; }
 .cv-col h1 i { font-style: italic; font-weight: 500; color: var(--champagne); }
 .cv-sub { font-size: 30px; line-height: 1.42; color: var(--on-dark); margin-top: 30px; width: 700px; }
+.sw { width: 128px; display: flex; flex-direction: column; gap: 8px; animation: rise 0.7s cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(1.2s + var(--i, 0) * 120ms); }
+.sw div { width: 128px; height: 72px; border-radius: 6px; border: 1px solid rgba(243,210,122,0.35); }
+.sw p { font-size: 24px; color: var(--on-dark); font-variant-numeric: tabular-nums; letter-spacing: 0; white-space: nowrap; }
 .gt-logo { width: 300px; height: 118px; object-fit: contain; }
 .gt-def { font-size: 28px; line-height: 1.45; color: var(--body); margin-top: 24px; }
 .spec { margin-top: 28px; display: flex; flex-direction: column; }
@@ -382,3 +385,17 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .kt .pl { font-size: 24px; line-height: 1.3; color: var(--on-dark-2); }
 .kt .num { font-family: var(--serif); font-size: 38px; line-height: 1.2; font-weight: 600; color: var(--champagne); white-space: nowrap; }
 .kt .s { font-size: 24px; line-height: 1.32; color: var(--on-dark); }
+/* quy-trinh: ba hàng nối thành một đường; hình dạng và màu cho biết bên thực hiện */
+.qt-l .ht-w { display: flex; align-items: center; gap: 14px; padding: 7px 24px 7px 14px; }
+.qt-l .sw { width: 32px; height: 32px; box-sizing: border-box; border-radius: 50%; background: var(--deep); }
+.qt-l .b .sw { border-radius: 8px; background: var(--gold-light); }
+.qt-l .h .sw { background: #3F6B5C; border: 5px solid #B9CDBF; }
+.qt-ph { position: absolute; width: 170px; height: 72px; box-sizing: border-box; padding: 0 12px; border-radius: 12px; background: var(--brown); display: flex; align-items: center; gap: 10px; }
+.qt-ph .n { font-family: var(--serif); font-style: italic; font-size: 36px; line-height: 1; color: var(--champagne); }
+.qt-ph h3 { font-size: 24px; line-height: 1.2; font-weight: 700; color: var(--paper); white-space: nowrap; }
+.qt-s { position: absolute; }
+.qt-s .ic { width: 72px; height: 72px; margin: 0 auto; box-sizing: border-box; border-radius: 50%; background: var(--deep); display: flex; align-items: center; justify-content: center; }
+.qt-s.b .ic { border-radius: 16px; background: var(--gold-light); }
+.qt-s.h .ic { background: #3F6B5C; border: 6px solid #B9CDBF; }
+.qt-s p { font-size: 24px; line-height: 1.24; color: var(--body); text-align: center; margin-top: 8px; }
+.qt-s.out p { font-weight: 700; color: var(--ink); }

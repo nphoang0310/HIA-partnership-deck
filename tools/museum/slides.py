@@ -41,7 +41,7 @@ SLIDES.append(('muc-luc', f'''<section id="muc-luc" class="alt" lang="vi" data-t
 <div class="ml" style="top:360px">
 <div class="ml-row rise" style="--i:2" data-go="gioi-thieu"><p class="n">01</p><p class="t">{P1}</p><p class="r">Trang 3–5</p></div>
 <div class="ml-row rise" style="--i:3" data-go="doi-tuong"><p class="n">02</p><p class="t">{P2}</p><p class="r">Trang 6–11</p></div>
-<div class="ml-row on rise" style="--i:4" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 12–21</p></div>
+<div class="ml-row on rise" style="--i:4" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 12–22</p></div>
 </div>
 {MK}
 <div class="foot"><img src="{{{{logo-red}}}}" alt="Logo HIA"><p class="pg"></p></div>
@@ -235,7 +235,51 @@ S('trien-khai', '', 3, 'Cách triển khai', 'Năm bước, <i>bảo tàng phê 
 <div class="op-so rise" style="--i:12;top:756px"><p class="k">Bắt đầu nhỏ</p><p class="v">HIA đề xuất thí điểm với một nhóm hiện vật hoặc một phòng, thống nhất trước tiêu chí đánh giá, sau đó mới mở rộng. Thời gian và kinh phí được lập riêng cho từng dự án sau bước khảo sát.</p></div>''',
   'Quy trình năm bước. Hàng trên là việc HIA làm, hàng dưới là điểm bảo tàng quyết định. Không bước nào đi tiếp khi chưa có phê duyệt của bảo tàng. Bước năm quan trọng ngang các bước trước: hợp đồng cần ghi rõ phạm vi bảo trì, thời gian khắc phục sự cố và lịch làm mới nội dung. Đề xuất bắt đầu bằng thí điểm.', grid=True)
 
-# ---------- 16. Quyền ----------
+# ---------- 18. Quy trình làm việc với bảo tàng ----------
+# v = VTC, b = bảo tàng, h = cả hai bên (theo sơ đồ quy trình số hoá của VTC)
+IC = {'tay': '<path d="M6 30 L24 24 L46 34 L70 24 L90 30 M6 62 L20 62 L44 82 L56 76 L66 70 L74 62 L90 62 M46 34 L34 50 L44 54 L56 46 L74 62 M44 68 L56 76 M54 60 L66 70"/>',
+  'bang': '<path d="M22 18 H74 V86 H22 Z M38 10 H58 V24 H38 Z M32 42 L37 47 L45 37 M52 42 H64 M32 64 L37 69 L45 59 M52 64 H64"/>',
+  'soi': '<path d="M66 40 V12 H18 V84 H42 M30 28 H54 M30 42 H44"/><circle cx="62" cy="62" r="15"/><path d="M73 73 L86 86"/>',
+  'ds': '<path d="M70 48 V12 H20 V84 H48 M32 28 H58 M32 44 H58 M32 60 H46 M56 72 L66 82 L86 60"/>',
+  'cot': '<path d="M12 84 H84 M22 84 V60 M40 84 V46 M58 84 V32 M54 14 L64 24 L82 6"/>',
+  'khung': '<path d="M10 30 V10 H30 M66 10 H86 V30 M86 66 V86 H66 M30 86 H10 V66 M26 30 H70 M26 48 H70 M26 66 H54"/>',
+  'rang': '<path d="M62 34 V10 H18 V84 H42 M30 28 H50 M30 44 H42"/><circle cx="64" cy="66" r="11"/><path d="M64 46 V55 M64 77 V86 M44 66 H53 M75 66 H84"/>',
+  'may': '<path d="M10 28 H30 L38 16 H58 L66 28 H86 V78 H10 Z"/><circle cx="48" cy="52" r="15"/>',
+  'lich': '<path d="M12 20 H84 V84 H12 Z M12 40 H84 M30 10 V28 M66 10 V28 M28 54 H36 M46 54 H54 M64 54 H70 M28 70 H36 M46 70 H54"/>',
+  'duyet': '<path d="M20 12 H76 V84 H20 Z M32 28 H64 M34 56 L44 66 L64 44"/>',
+  'nha': '<path d="M12 36 L48 12 L84 36 Z M22 36 V72 M39 36 V72 M57 36 V72 M74 36 V72 M12 84 H84 M16 72 H80"/>',
+  'binh': '<path d="M36 12 H60 M40 12 V24 C22 34 20 60 36 84 H60 C76 60 74 34 56 24 V12 M26 46 H70 M29 60 H67"/>',
+  'nhan': '<path d="M38 8 H58 M42 8 V16 C30 24 30 40 40 50 H56 C66 40 66 24 54 16 V8 M8 64 H26 L44 70 H60 L84 60 M8 84 H56 L88 68"/>',
+  'dat': '<path d="M38 12 H58 M42 12 V20 C28 30 28 50 40 64 H56 C68 50 68 30 54 20 V12 M20 64 H76 V76 H20 Z M12 86 H84 M8 30 L20 40 M88 30 L76 40"/>',
+  'quet': '<path d="M10 28 V10 H28 M68 10 H86 V28 M86 68 V86 H68 M28 86 H10 V68 M6 48 H90 M40 24 H56 M42 24 V30 C32 38 32 58 42 72 H54 C64 58 64 38 54 30 V24"/>',
+  'man': '<path d="M42 66 H10 V14 H86 V38 M34 82 H50"/><circle cx="62" cy="56" r="13"/><path d="M72 66 L86 80"/>',
+  'nt': '<path d="M10 14 H86 V66 H10 Z M34 84 H62 M48 66 V84 M34 40 L44 50 L64 28"/>',
+  'ky': '<path d="M62 30 V10 H16 V84 H70 V66 M28 26 H50 M28 40 H42 M28 70 H44 M50 58 L80 28 L88 36 L58 66 L48 68 Z"/>',
+  'kho': '<ellipse cx="48" cy="20" rx="32" ry="10"/><path d="M16 20 V76 C16 90 80 90 80 76 V20 M16 39 C16 53 80 53 80 39 M16 58 C16 72 80 72 80 58"/>'}
+QT = [('Chọn lọc', [('h', 'tay', 'Thoả thuận hợp tác'), ('v', 'bang', 'Xây dựng tiêu chí lựa chọn'), ('b', 'soi', 'Rà soát danh sách hiện vật, tư liệu'), ('h', 'ds', 'Danh sách ngắn hiện vật, tư liệu'), ('b', 'cot', 'Xác nhận khả năng khai thác'), ('h', 'khung', 'Danh sách cần số hoá')]),
+  ('Chuẩn bị', [('v', 'rang', 'Yêu cầu kỹ thuật số hoá'), ('h', 'may', 'Khảo sát cụ thể'), ('v', 'lich', 'Xây dựng kế hoạch'), ('v', 'duyet', 'VTC duyệt kế hoạch'), ('b', 'nha', 'Đơn vị quản lý di sản duyệt'), ('b', 'binh', 'Hiện vật, tư liệu')]),
+  ('Số hoá', [('v', 'nhan', 'Tiếp nhận hiện vật, tư liệu'), ('v', 'dat', 'Chuẩn bị quét hiện vật, tư liệu'), ('v', 'quet', 'Quét hiện vật, tư liệu, tiền xử lý dữ liệu'), ('v', 'man', 'Kiểm tra dữ liệu'), ('b', 'nt', 'Nghiệm thu dữ liệu'), ('b', 'ky', 'Ký số hồ sơ'), ('b', 'kho', 'Kho dữ liệu gốc')])]
+WHO = {'v': 'VTC', 'b': 'Bảo tàng', 'h': 'Cả hai bên'}
+def qt():
+    Y, D = 362, 190; o = ''; k = 0; path = f'M292 {Y+36}'; ar = ''
+    for n in range(3):
+        y = Y + 36 + D*n; g = y + 143
+        path += ' H1800' if n < 2 else ' H1640'
+        if n < 2: path += f' Q1812 {y} 1812 {y+12} V{g-12} Q1812 {g} 1800 {g} H122 Q110 {g} 110 {g+12} V{y+D-12} Q110 {y+D} 122 {y+D} H292'
+        ar += f'<path d="M1622 {y-12} L1642 {y} L1622 {y+12} Z" fill="#C98A1F"/>'
+    o += f'<svg style="position:absolute;left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080" data-alt="decorative"><path d="{path}" fill="none" stroke="#C98A1F" stroke-width="4"/>{ar}</svg>'
+    for n, (ph, st) in enumerate(QT):
+        y = Y + D*n; m = len(st) - 1; w = 1290/m
+        o += f'<div class="qt-ph rise" style="--i:{k+2};left:128px;top:{y}px"><p class="n">{n+1}</p><h3>{ph}</h3></div>'
+        for i, (a, c, t) in enumerate(st):
+            k += 1; out = i == m; ww = 190 if out else round(w) - 6; cx = 1697 if out else 302 + w*(i+.5); ink = '#591B0E' if a == 'b' else '#F7F3EA'
+            o += f'<div class="qt-s {a}{" out" if out else ""} rise" data-who="{a}" style="--i:{k+2};left:{round(cx-ww/2)}px;top:{y}px;width:{ww}px"><div class="ic"><svg width="44" height="44" viewBox="0 0 96 96" data-alt="{WHO[a]}"><g fill="none" stroke="{ink}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">{IC[c]}</g></svg></div><p>{t}</p></div>'
+    return o
+S('quy-trinh', '', 3, 'Quy trình làm việc', 'Từ thoả thuận đến kho dữ liệu, <i>ai làm việc gì</i>',
+  '<div class="ht-who qt-l rise" style="--i:2"><p class="ht-lab">Bên thực hiện:</p>' + ''.join(f'<div class="ht-w {a}" data-qt="{a}"><div class="sw"></div><p>{WHO[a]}</p></div>' for a in 'vbh') + '</div>' + qt(),
+  'Quy trình ba giai đoạn, đọc từ trái sang phải, hết hàng thì theo đường nối xuống hàng dưới. Chọn lọc: từ thoả thuận hợp tác đến danh sách cần số hoá. Chuẩn bị: từ yêu cầu kỹ thuật đến khi đơn vị quản lý di sản duyệt và hiện vật sẵn sàng. Số hoá: từ tiếp nhận hiện vật đến kho dữ liệu gốc. Bảo tàng rà soát, duyệt kế hoạch, nghiệm thu và ký số hồ sơ. Trong bản tương tác, bấm tên từng bên để làm nổi phần việc của bên đó. Đây là quy trình chi tiết cho phần chọn hiện vật và số hoá, nằm trong năm bước triển khai ở trang trước.')
+
+# ---------- 19. Quyền ----------
 QH = [('Trưng bày tương tác tại bảo tàng', 'Phòng immersive, bàn chạm, AR', True), ('Giáo dục, nghiên cứu', 'Phi thương mại, ghi nguồn', True), ('Thiết kế sản phẩm', 'Từng mẫu cần bảo tàng duyệt', True), ('Bên thứ ba quảng cáo', 'Xét riêng từng đề nghị', False)]
 S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Bảo tàng giữ quyền quyết định <i>với từng hiện vật</i>',
   '''<div class="qh-win rise" style="--i:2"><div class="qh-bar"><p>Phạm vi sử dụng tư liệu</p><p class="r">Minh hoạ</p></div>
