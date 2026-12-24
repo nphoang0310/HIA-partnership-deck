@@ -1,0 +1,64 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-24T07:00:00Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "HIA – Mời bảo tàng cùng kiến tạo trải nghiệm di sản",
+ "order": [
+  "cover",
+  "muc-luc",
+  "gioi-thieu",
+  "vong-gia-tri",
+  "chuoi-gia-tri",
+  "doi-tuong",
+  "co-hoi",
+  "kinh-nghiem",
+  "thach-thuc",
+  "giai-phap",
+  "dich-vu",
+  "hanh-trinh",
+  "cham-hien-vat",
+  "phong-immersive",
+  "trien-khai",
+  "quyen",
+  "nguon-thu",
+  "phuong-an",
+  "loi-moi",
+  "nguon"
+ ],
+ "sections": {
+  "s1": {
+   "description": "Giới thiệu về HIA",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Cơ hội, thách thức của bảo tàng",
+   "start": "doi-tuong"
+  },
+  "s3": {
+   "description": "Giải pháp của HIA",
+   "start": "giai-phap"
+  }
+ },
+ "faces": {
+  "be-vietnam-pro": {
+   "family": "Be Vietnam Pro",
+   "href": "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+  },
+  "playfair-display": {
+   "family": "Playfair Display",
+   "href": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+  }
+ },
+ "cover": "cover",
+ "designSystems": [],
+ "attachments": {}
+}
