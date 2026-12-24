@@ -236,7 +236,7 @@ S('trien-khai', '', 3, 'Cách triển khai', 'Năm bước, <i>bảo tàng phê 
   'Quy trình năm bước. Hàng trên là việc HIA làm, hàng dưới là điểm bảo tàng quyết định. Không bước nào đi tiếp khi chưa có phê duyệt của bảo tàng. Bước năm quan trọng ngang các bước trước: hợp đồng cần ghi rõ phạm vi bảo trì, thời gian khắc phục sự cố và lịch làm mới nội dung. Đề xuất bắt đầu bằng thí điểm.', grid=True)
 
 # ---------- 18. Quy trình làm việc với bảo tàng ----------
-# v = VTC, b = bảo tàng, h = cả hai bên (theo sơ đồ quy trình số hoá của VTC)
+# v = HIA, b = bảo tàng, h = cả hai bên (sơ đồ gốc ghi VTC)
 IC = {'tay': '<path d="M6 30 L24 24 L46 34 L70 24 L90 30 M6 62 L20 62 L44 82 L56 76 L66 70 L74 62 L90 62 M46 34 L34 50 L44 54 L56 46 L74 62 M44 68 L56 76 M54 60 L66 70"/>',
   'bang': '<path d="M22 18 H74 V86 H22 Z M38 10 H58 V24 H38 Z M32 42 L37 47 L45 37 M52 42 H64 M32 64 L37 69 L45 59 M52 64 H64"/>',
   'soi': '<path d="M66 40 V12 H18 V84 H42 M30 28 H54 M30 42 H44"/><circle cx="62" cy="62" r="15"/><path d="M73 73 L86 86"/>',
@@ -257,9 +257,9 @@ IC = {'tay': '<path d="M6 30 L24 24 L46 34 L70 24 L90 30 M6 62 L20 62 L44 82 L56
   'ky': '<path d="M62 30 V10 H16 V84 H70 V66 M28 26 H50 M28 40 H42 M28 70 H44 M50 58 L80 28 L88 36 L58 66 L48 68 Z"/>',
   'kho': '<ellipse cx="48" cy="20" rx="32" ry="10"/><path d="M16 20 V76 C16 90 80 90 80 76 V20 M16 39 C16 53 80 53 80 39 M16 58 C16 72 80 72 80 58"/>'}
 QT = [('Chọn lọc', [('h', 'tay', 'Thoả thuận hợp tác'), ('v', 'bang', 'Xây dựng tiêu chí lựa chọn'), ('b', 'soi', 'Rà soát danh sách hiện vật, tư liệu'), ('h', 'ds', 'Danh sách ngắn hiện vật, tư liệu'), ('b', 'cot', 'Xác nhận khả năng khai thác'), ('h', 'khung', 'Danh sách cần số hoá')]),
-  ('Chuẩn bị', [('v', 'rang', 'Yêu cầu kỹ thuật số hoá'), ('h', 'may', 'Khảo sát cụ thể'), ('v', 'lich', 'Xây dựng kế hoạch'), ('v', 'duyet', 'VTC duyệt kế hoạch'), ('b', 'nha', 'Đơn vị quản lý di sản duyệt'), ('b', 'binh', 'Hiện vật, tư liệu')]),
+  ('Chuẩn bị', [('v', 'rang', 'Yêu cầu kỹ thuật số hoá'), ('h', 'may', 'Khảo sát cụ thể'), ('v', 'lich', 'Xây dựng kế hoạch'), ('v', 'duyet', 'HIA duyệt kế hoạch'), ('b', 'nha', 'Đơn vị quản lý di sản duyệt'), ('b', 'binh', 'Hiện vật, tư liệu')]),
   ('Số hoá', [('v', 'nhan', 'Tiếp nhận hiện vật, tư liệu'), ('v', 'dat', 'Chuẩn bị quét hiện vật, tư liệu'), ('v', 'quet', 'Quét hiện vật, tư liệu, tiền xử lý dữ liệu'), ('v', 'man', 'Kiểm tra dữ liệu'), ('b', 'nt', 'Nghiệm thu dữ liệu'), ('b', 'ky', 'Ký số hồ sơ'), ('b', 'kho', 'Kho dữ liệu gốc')])]
-WHO = {'v': 'VTC', 'b': 'Bảo tàng', 'h': 'Cả hai bên'}
+WHO = {'v': 'HIA', 'b': 'Bảo tàng', 'h': 'Cả hai bên'}
 def qt():
     Y, D = 362, 190; o = ''; k = 0; path = f'M292 {Y+36}'; ar = ''
     for n in range(3):
