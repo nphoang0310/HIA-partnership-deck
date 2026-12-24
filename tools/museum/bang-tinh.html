@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HIA – Bảng tính phí bản quyền</title>
+<meta name="claude:search" content="Bảng tính phí bản quyền cho bảo tàng, nhúng trong bộ slide của HIA. Người xem kéo thanh giá bán và thanh số lượng, số tiền bảo tàng nhận đổi theo ở mức đề xuất 5% doanh thu thuần. Nền nâu đỏ, chữ vàng.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Playfair+Display:wght@600&display=swap">
+<style>
+/* 1rem = 16px khi khung là 760 x 465; co giãn theo khung nhúng */
+:root{color-scheme:dark;font-size:clamp(6px,min(100vw/47.5,100vh/31),26px)}
+*{box-sizing:border-box;margin:0;min-width:0}
+html,body{height:100%}
+body{background:#591B0E;color:#EAD9C6;font:1.55rem/1.35 'Be Vietnam Pro',Arial,sans-serif;display:grid;align-content:center;justify-content:center}
+main{width:min(47.5rem,100vw);padding:1rem 2.6rem}
+h1{font:inherit}
+.big{font:600 5.6rem/1.08 'Playfair Display',Georgia,serif;color:#F3D27A;white-space:nowrap;font-variant-numeric:lining-nums}
+.big small{font-size:2.4rem}
+.row{margin-top:.9rem}
+label{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:1rem}
+output{font-weight:700;font-size:1.85rem;color:#F7F3EA;font-variant-numeric:tabular-nums;white-space:nowrap}
+input{-webkit-appearance:none;appearance:none;display:block;width:100%;height:3rem;margin:0;background:none;cursor:grab;touch-action:none;outline:0}
+input:active{cursor:grabbing}
+input::-webkit-slider-runnable-track{height:.55rem;border-radius:1rem;background:linear-gradient(90deg,#E8BC42 var(--p),rgba(243,210,122,.28) var(--p))}
+input::-webkit-slider-thumb{-webkit-appearance:none;width:2.3rem;height:2.3rem;margin-top:-.875rem;border-radius:50%;background:#F3D27A}
+input::-moz-range-track{height:.55rem;border-radius:1rem;background:linear-gradient(90deg,#E8BC42 var(--p),rgba(243,210,122,.28) var(--p))}
+input::-moz-range-thumb{width:2.3rem;height:2.3rem;border:0;border-radius:50%;background:#F3D27A}
+input:focus-visible{outline:2px solid #F3D27A;outline-offset:2px;border-radius:8px}
+.note{margin-top:.6rem;padding-top:.8rem;border-top:1px solid rgba(243,210,122,.35);font-size:1.5rem;color:#D9B79A}
+@media(max-aspect-ratio:1/1){:root{font-size:clamp(9px,100vw/30,20px)}main{width:100%;padding:1rem 1.6rem}body{justify-content:stretch}}
+</style></head><body>
+<main>
+<h1>Phí bản quyền bảo tàng nhận (ước tính)</h1>
+<p class="big" aria-live="polite"><span id="tien">62,5</span> <small>triệu đồng</small></p>
+<div class="row"><label for="gia">Giá bán một sản phẩm <output id="gia-v" for="gia">250.000 đ</output></label><input id="gia" type="range" min="50000" max="1000000" step="10000" value="250000"></div>
+<div class="row"><label for="sl">Số lượng bán trong năm <output id="sl-v" for="sl">5.000 sản phẩm</output></label><input id="sl" type="range" min="500" max="20000" step="500" value="5000"></div>
+<p class="note">Minh hoạ theo mức đề xuất 5% doanh thu thuần, tạm tính bằng giá bán nhân số lượng. Không phải cam kết doanh thu. Tỷ lệ chính thức chốt trong hợp đồng.</p>
+</main>
+<script>{
+const $=i=>document.getElementById(i),vn=n=>n.toLocaleString('vi-VN');
+const tinh=()=>{const g=$('gia'),s=$('sl'),t=g.value*s.value*.05/1e6;
+$('tien').textContent=t.toLocaleString('vi-VN',{maximumFractionDigits:t<100?1:0});
+$('gia-v').textContent=vn(+g.value)+' đ';$('sl-v').textContent=vn(+s.value)+' sản phẩm';
+for(const [i,v] of [[g,$('gia-v')],[s,$('sl-v')]]){i.style.setProperty('--p',(i.value-i.min)/(i.max-i.min)*100+'%');i.setAttribute('aria-valuetext',v.textContent)}};
+$('gia').addEventListener('input',tinh);$('sl').addEventListener('input',tinh);tinh();
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>

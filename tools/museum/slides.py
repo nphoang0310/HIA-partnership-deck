@@ -304,7 +304,7 @@ S('nguon-thu', '', 3, 'Nguồn thu của bảo tàng', 'Giá trị hiện vật 
   ('Vé và gói trải nghiệm', 'Phòng immersive, chương trình học đường, sự kiện riêng.', 'Theo phương án hợp tác'),
   ('Cửa hàng tại bảo tàng', 'Sản phẩm từ chính sưu tập, thêm kênh HIA Store.', 'Biên lợi nhuận bán lẻ, thoả thuận riêng'),
   ('Đối soát bằng tem truy xuất', 'Mỗi sản phẩm một mã QR/NFC. Bảo tàng xem số bán và phần được hưởng.', 'Báo cáo định kỳ')])) + '</div>',
-  'Trải nghiệm tại chỗ tạo quan tâm, sản phẩm từ hiện vật biến quan tâm đó thành nguồn thu. Mức 5 phần trăm doanh thu thuần là mức đề xuất đã dùng thống nhất trong tài liệu gửi doanh nghiệp; để tham chiếu, IP bảo tàng tại Mỹ bình quân 6,11 phần trăm theo The Licensing Letter 2018, Bảo tàng Cố cung Đài Bắc 4 đến 10 phần trăm. Bảng tính là minh hoạ: 250 nghìn đồng nhân 5.000 sản phẩm nhân 5 phần trăm bằng 62,5 triệu đồng. Trong bản tương tác kéo hai thanh để thử con số khác.', w=True)
+  'Trải nghiệm tại chỗ tạo quan tâm, sản phẩm từ hiện vật biến quan tâm đó thành nguồn thu. Mức 5 phần trăm doanh thu thuần là mức đề xuất đã dùng thống nhất trong tài liệu gửi doanh nghiệp; để tham chiếu, IP bảo tàng tại Mỹ bình quân 6,11 phần trăm theo The Licensing Letter 2018, Bảo tàng Cố cung Đài Bắc 4 đến 10 phần trăm. Bảng tính là minh hoạ: 250 nghìn đồng nhân 5.000 sản phẩm nhân 5 phần trăm bằng 62,5 triệu đồng. Kéo hai thanh để thử con số khác.', w=True)
 
 # ---------- 18. Phương án ----------
 PA = [('A', 'Đặt hàng dịch vụ', 'Bảo tàng đặt hàng một hoặc nhiều dịch vụ. HIA thiết kế, sản xuất, lắp đặt và bàn giao.', 'Chi trả theo dự án', 'Thiết kế, sản xuất, bảo trì', 'Bảo tàng hưởng toàn bộ doanh thu vé'),

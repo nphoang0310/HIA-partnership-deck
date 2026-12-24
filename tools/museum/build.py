@@ -25,10 +25,21 @@ names = set(re.findall(r'\{\{([\w-]+)\}\}', html)); assert names <= set(IMG), na
 blobs = json.load(open(H + '/blobs.json')) if os.path.exists(H + '/blobs.json') else {}
 put = lambda t, f: re.sub(r'\{\{([\w-]+)\}\}', lambda m: f(m[1]), t)
 
+# Slides không chạy script: khung tính ở nguon-thu nhúng sống artifact bảng tính (nguồn: bang-tinh.html); nội dung cũ thành ảnh bìa khi xuất file
+CALC = 'https://claude.ai/artifact/3zoeKQJjSug9jz4MDpJWq5'
+def live(i, h):
+    if i != 'nguon-thu': return h
+    h, a = re.subn(r'<div class="nt-calc rise" style="--i:2"><p class="k">(.*?)</p>', rf'<div class="nt-calc nt-live" data-artifact="{CALC}" data-live><p class="k"><a href="{CALC}">\1</a></p>', h)
+    h, b = re.subn(r'<div class="nt-tr" data-nt="\w"><div class="t"></div><div class="f" style="width:(\d+)px"></div><div class="b" style="left:\d+px"></div></div>',
+      lambda m: f'<div class="nt-cv"><div class="nt-cf" style="width:{int(m[1])-16}px"></div><div class="nt-cb"></div><div class="nt-ct"></div></div>', h)
+    assert (a, b) == (1, 2); return h
+SV = [(i, live(i, h)) for i, h in SLIDES]; sh = '\n'.join(h for _, h in SV)
+scss = used(open(H + '/base.css').read(), sh) + used(open(H + '/extra.css').read(), sh)
+
 os.makedirs(P + '/slides', exist_ok=True)
 for f in glob.glob(P + '/slides/*.html'): os.remove(f)
-for i, h in SLIDES: open(f'{P}/slides/{i}.html', 'w').write(put(h, lambda n: '/_blob/' + blobs.get(n, n)))
-open(P + '/deck.css', 'w').write(css)
+for i, h in SV: open(f'{P}/slides/{i}.html', 'w').write(put(h, lambda n: '/_blob/' + blobs.get(n, n)))
+open(P + '/deck.css', 'w').write(scss)
 gf = 'https://fonts.googleapis.com/css2?family='
 json.dump({'v': 5, 'createdOnFiles': {'v': 1, 'at': '2026-12-24T07:00:00Z'}, 'lists': 'css', 'format': {'v': 1, 'shared': ['project/deck.css']},
   'title': TITLE, 'order': [i for i, _ in SLIDES], 'sections': SECTIONS,

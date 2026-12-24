@@ -332,11 +332,6 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .nt-rh { display: flex; justify-content: space-between; align-items: baseline; }
 .nt-rh p { font-size: 26px; color: var(--on-dark); }
 .nt-rh .v { font-size: 30px; font-weight: 700; color: var(--paper); font-variant-numeric: tabular-nums; }
-.nt-tr { position: relative; height: 44px; margin-top: 4px; }
-.nt-tr .t { position: absolute; left: 0; top: 18px; width: 672px; height: 8px; border-radius: 4px; background: rgba(243,210,122,0.28); }
-.nt-tr .f { position: absolute; left: 0; top: 18px; height: 8px; border-radius: 4px; background: var(--gold-light); }
-.nt-tr .b { position: absolute; top: 6px; width: 32px; height: 32px; margin-left: -16px; border-radius: 50%; background: var(--champagne); }
-.nt-tr input { position: absolute; left: 0; top: 0; width: 672px; height: 44px; margin: 0; opacity: 0; cursor: pointer; }
 .nt-nt { margin-top: 26px; padding-top: 18px; border-top: 1px solid rgba(243,210,122,0.35); font-size: 24px; line-height: 1.38; color: var(--on-dark-2); }
 .nt-l { position: absolute; left: 948px; top: 300px; width: 844px; }
 .nt-i { display: grid; grid-template-columns: 1fr 250px; column-gap: 28px; padding: 19px 0 20px; border-top: 1px solid var(--line); }
@@ -399,3 +394,10 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .qt-s.h .ic { background: #3F6B5C; border: 6px solid #B9CDBF; }
 .qt-s p { font-size: 24px; line-height: 1.24; color: var(--body); text-align: center; margin-top: 8px; }
 .qt-s.out p { font-weight: 700; color: var(--ink); }
+/* nguon-thu bản Slides: khung nhúng bảng tính sống và ảnh bìa dạng dòng chảy */
+.nt-live { height: 652px; }
+.nt-live a { color: var(--on-dark); }
+.nt-cv { display: flex; align-items: center; height: 44px; margin-top: 4px; }
+.nt-cf { height: 8px; border-radius: 4px; background: var(--gold-light); }
+.nt-cb { width: 32px; height: 32px; border-radius: 50%; background: var(--champagne); }
+.nt-ct { flex: 1; height: 8px; border-radius: 4px; background: rgba(243,210,122,0.28); }

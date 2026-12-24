@@ -206,3 +206,11 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .qt-s.h .ic { background: #3F6B5C; border: 6px solid #B9CDBF; }
 .qt-s p { font-size: 24px; line-height: 1.24; color: var(--body); text-align: center; margin-top: 8px; }
 .qt-s.out p { font-weight: 700; color: var(--ink); }
+
+/* nguon-thu bản Slides: khung nhúng bảng tính sống và ảnh bìa dạng dòng chảy */
+.nt-live { height: 652px; }
+.nt-live a { color: var(--on-dark); }
+.nt-cv { display: flex; align-items: center; height: 44px; margin-top: 4px; }
+.nt-cf { height: 8px; border-radius: 4px; background: var(--gold-light); }
+.nt-cb { width: 32px; height: 32px; border-radius: 50%; background: var(--champagne); }
+.nt-ct { flex: 1; height: 8px; border-radius: 4px; background: rgba(243,210,122,0.28); }
