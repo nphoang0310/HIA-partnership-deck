@@ -117,10 +117,10 @@ S('doi-tuong', '', 2, 'Đơn vị quản lý di sản', 'Ba nhóm đơn vị <i>
   'HIA hướng tới ba nhóm. Bảo tàng công lập có sưu tập và chuyên gia nhưng phải tính theo ngân sách. Ban quản lý di tích cần giải pháp không xâm lấn. Bảo tàng ngoài công lập và nhà sưu tập cần đưa sưu tập ra công chúng rộng hơn. Khi trình bày, hỏi người nghe thuộc nhóm nào để chọn ví dụ phù hợp ở các trang sau.', grid=True)
 
 # ---------- 7. Cơ hội ----------
-S('co-hoi', '', 2, 'Cơ hội', 'Chính sách mới đang <i>mở đường cho trải nghiệm số</i>',
+S('co-hoi', '', 2, 'Cơ hội', 'Chính sách mới trong thời kỳ <i>công nghiệp Văn hoá</i>',
   '''<div class="op3 op4">
-<div class="op rise" style="--i:2"><p class="big">31/12/2027</p><p class="what">Hạn số hoá di sản và chia sẻ dữ liệu với Kho dữ liệu văn hoá số quốc gia</p><p class="so">Mỗi hiện vật được số hoá có thể dùng tiếp cho trưng bày tương tác, giáo dục và thiết kế sản phẩm.</p></div>
-<div class="op rise" style="--i:3"><p class="big">100%</p><p class="what">Người học tham gia hoạt động văn hoá, nghệ thuật, giáo dục di sản ít nhất một lần mỗi năm học, đến năm 2030</p><p class="so">Bảo tàng có nhu cầu trực tiếp về chương trình tương tác dành cho nhà trường.</p></div>
+<div class="op rise" style="--i:2"><p class="big">31/12/2027</p><p class="what">Thời hạn phải số hoá di sản và chia sẻ dữ liệu với Kho dữ liệu văn hoá số quốc gia</p><p class="so">Mỗi hiện vật được số hoá có thể dùng tiếp cho trưng bày tương tác, giáo dục và thiết kế sản phẩm.</p></div>
+<div class="op rise" style="--i:3"><p class="big">100%</p><p class="what">Học sinh tham gia hoạt động văn hoá, nghệ thuật, giáo dục di sản ít nhất một lần mỗi năm học, đến năm 2030</p><p class="so">Bảo tàng có nhu cầu trực tiếp về chương trình tương tác dành cho nhà trường.</p></div>
 <div class="op rise" style="--i:4"><p class="big">3/2027</p><p class="what">Thời điểm dự kiến ban hành bộ tiêu chí hiệu quả hoạt động bảo tàng</p><p class="so">Số liệu về khách và mức độ tham gia sẽ cần được ghi nhận thường xuyên.</p></div>
 <div class="op rise" style="--i:5"><p class="big">7% GDP</p><p class="what">Mục tiêu đóng góp của công nghiệp văn hoá vào năm 2030</p><p class="so">Hiện vật trong kho là tài nguyên sẵn có. Số hoá và cấp quyền khai thác giúp bảo tàng tăng nguồn thu.</p></div>
 </div>
