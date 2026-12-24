@@ -118,13 +118,14 @@ S('doi-tuong', '', 2, 'Đơn vị quản lý di sản', 'Ba nhóm đơn vị <i>
 
 # ---------- 7. Cơ hội ----------
 S('co-hoi', '', 2, 'Cơ hội', 'Chính sách mới đang <i>mở đường cho trải nghiệm số</i>',
-  '''<div class="op3">
+  '''<div class="op3 op4">
 <div class="op rise" style="--i:2"><p class="big">31/12/2027</p><p class="what">Hạn số hoá di sản và chia sẻ dữ liệu với Kho dữ liệu văn hoá số quốc gia</p><p class="so">Mỗi hiện vật được số hoá có thể dùng tiếp cho trưng bày tương tác, giáo dục và thiết kế sản phẩm.</p></div>
 <div class="op rise" style="--i:3"><p class="big">100%</p><p class="what">Người học tham gia hoạt động văn hoá, nghệ thuật, giáo dục di sản ít nhất một lần mỗi năm học, đến năm 2030</p><p class="so">Bảo tàng có nhu cầu trực tiếp về chương trình tương tác dành cho nhà trường.</p></div>
 <div class="op rise" style="--i:4"><p class="big">3/2027</p><p class="what">Thời điểm dự kiến ban hành bộ tiêu chí hiệu quả hoạt động bảo tàng</p><p class="so">Số liệu về khách và mức độ tham gia sẽ cần được ghi nhận thường xuyên.</p></div>
+<div class="op rise" style="--i:5"><p class="big">7% GDP</p><p class="what">Mục tiêu đóng góp của công nghiệp văn hoá vào năm 2030</p><p class="so">Hiện vật trong kho là tài nguyên sẵn có. Số hoá và cấp quyền khai thác giúp bảo tàng tăng nguồn thu.</p></div>
 </div>
 <div class="op-so rise" style="--i:6"><p class="k">Luật Di sản văn hoá</p><p class="v">Hoạt động trưng bày của bảo tàng bao gồm trưng bày điện tử. Luật cũng ghi nhận hoạt động trải nghiệm tại bảo tàng và cho phép bảo tàng công lập sử dụng tài sản công để cung cấp dịch vụ theo quy định.</p></div>''',
-  'Ba mốc này lấy từ văn bản của Chính phủ. Quyết định 1956 năm 2026 đặt hạn cuối năm 2027 cho việc số hoá và chia sẻ dữ liệu di sản, và dự kiến ban hành bộ tiêu chí hiệu quả hoạt động bảo tàng vào tháng 3 năm 2027. Nghị quyết 299 năm 2026 đặt mục tiêu 80 phần trăm người học vào năm 2028 và 100 phần trăm vào năm 2030; đây là chỉ tiêu chung về hoạt động văn hoá và giáo dục di sản, không phải chỉ tiêu riêng về thăm bảo tàng. Luật Di sản văn hoá 2024 có hiệu lực từ 1/7/2025, các điều 74, 75 và 77.', 'Nguồn: QĐ 1956/QĐ-TTg, NQ 299/NQ-CP (2026), Luật 45/2024/QH15', grid=True, w=True)
+  'Bốn mốc này lấy từ văn bản của Đảng và Chính phủ. Quyết định 1956 năm 2026 đặt hạn cuối năm 2027 cho việc số hoá và chia sẻ dữ liệu di sản, và dự kiến ban hành bộ tiêu chí hiệu quả hoạt động bảo tàng vào tháng 3 năm 2027. Nghị quyết 299 năm 2026 đặt mục tiêu 80 phần trăm người học vào năm 2028 và 100 phần trăm vào năm 2030; đây là chỉ tiêu chung về hoạt động văn hoá và giáo dục di sản, không phải chỉ tiêu riêng về thăm bảo tàng. Luật Di sản văn hoá 2024 có hiệu lực từ 1/7/2025, các điều 74, 75 và 77. Mục tiêu công nghiệp văn hoá đóng góp 7 phần trăm GDP vào năm 2030 nằm trong Nghị quyết 80 của Bộ Chính trị năm 2026 và Quyết định 2486 năm 2025 của Thủ tướng; đây là mục tiêu của cả ngành, không phải của riêng bảo tàng. Phần của bảo tàng là đưa hiện vật đang lưu kho vào khai thác: số hoá một lần, sau đó cấp quyền cho trưng bày, trải nghiệm và sản phẩm.', grid=True, w=True)
 
 # ---------- 8. Kinh nghiệm quốc tế ----------
 S('kinh-nghiem', 'dark', 2, 'Kinh nghiệm quốc tế', 'Trải nghiệm số có ích khi <i>phục vụ hiện vật gốc</i>',
@@ -341,7 +342,7 @@ SLIDES.append(('loi-moi', f'''<section id="loi-moi" class="dark" lang="vi" data-
 '''))
 
 # ---------- 20. Nguồn ----------
-NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg ngày 9/10/2026, phụ lục mục 13, 14, 16. NQ 299/NQ-CP ngày 29/9/2026, Điều 1 khoản 4đ. Luật Di sản văn hoá 45/2024/QH15, Điều 74, 75, 77 (datafiles.chinhphu.vn).'),
+NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14, 16. NQ 299/NQ-CP (29/9/2026), Điều 1 khoản 4đ. Luật 45/2024/QH15, Điều 74, 75, 77. 7% GDP: NQ 80-NQ/TW (7/1/2026), QĐ 2486/QĐ-TTg (14/11/2025).'),
   ('Mạc Cao, ArtLens', 'Xinhua, 1/8/2017, theo cán bộ khu di tích, cùng thời gian áp dụng đặt vé trước. Cleveland Museum of Art, đánh giá tác động ArtLens Gallery, 2019 (438 phiếu); Artnet News.'),
   ('MU:DS, Hàn Quốc', 'Herald Business, Segye, 1/2026: doanh thu 2025. Korea.net, Supple, 12/2026: doanh thu 2026. Dong-A Ilbo, 10/2025: số mẫu. ZDNet Korea, 11/2026: vi phạm quyền. ICOM ASPAC: phòng số.'),
   ('Cố Cung, Bắc Kinh', 'Xinhua, 5/2018: số loại sản phẩm, doanh thu. People.com.cn, 1/2019: hai cửa hàng bán son. Cố Cung (dpm.org.cn): hợp tác với Tencent.'),

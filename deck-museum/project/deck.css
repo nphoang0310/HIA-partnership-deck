@@ -401,3 +401,8 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .nt-cf { height: 8px; border-radius: 4px; background: var(--gold-light); }
 .nt-cb { width: 32px; height: 32px; border-radius: 50%; background: var(--champagne); }
 .nt-ct { flex: 1; height: 8px; border-radius: 4px; background: rgba(243,210,122,0.28); }
+/* co-hoi: bốn cột */
+.op4 { grid-template-columns: repeat(4, 1fr); column-gap: 40px; }
+.op4 .op .big { font-size: 78px; }
+.op4 .op .what { font-size: 26px; min-height: 140px; }
+.op4 .op .so { font-size: 25px; line-height: 1.4; }
