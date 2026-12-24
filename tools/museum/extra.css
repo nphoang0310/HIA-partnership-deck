@@ -239,3 +239,20 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .op4 .op .big { font-size: 78px; }
 .op4 .op .what { font-size: 26px; min-height: 140px; }
 .op4 .op .so { font-size: 25px; line-height: 1.4; }
+
+/* thach-thuc: hai nhóm, hai màu */
+.tt { position: absolute; left: 128px; top: 288px; width: 1664px; display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.tt-g { box-sizing: border-box; height: 646px; padding: 22px 34px 14px; border-radius: 18px; background: var(--card); border: 1.5px solid var(--line); }
+.tt-g.b { background: var(--deep); border-color: var(--deep); }
+.tt-h { display: flex; align-items: center; gap: 20px; height: 76px; }
+.tt-h svg { width: 60px; height: 60px; flex: none; }
+.tt-h h3 { font-family: var(--serif); font-size: 38px; line-height: 1.15; font-weight: 600; color: var(--red); }
+.tt-g.b .tt-h h3 { color: var(--champagne); }
+.tt-r { box-sizing: border-box; height: 128px; display: grid; grid-template-columns: 52px 1fr; align-items: center; border-top: 1px solid var(--line); }
+.tt-g.b .tt-r { border-top-color: rgba(243,210,122,0.35); }
+.tt-r .n { font-family: var(--serif); font-style: italic; font-size: 44px; line-height: 1; color: var(--red); }
+.tt-g.b .tt-r .n { color: var(--champagne); }
+.tt-r .t { font-size: 29px; line-height: 1.25; font-weight: 700; color: var(--ink); }
+.tt-g.b .tt-r .t { color: var(--paper); }
+.tt-r .d { font-size: 24px; line-height: 1.32; color: var(--body); margin-top: 3px; }
+.tt-g.b .tt-r .d { color: var(--on-dark); }

@@ -7,9 +7,9 @@ const vn=n=>n.toLocaleString('vi-VN');
 $$('[data-go]').forEach(e=>btn(e,()=>deckGo(e.dataset.go)));
 
 /* thách thức -> hướng xử lý */
-const AN=['Bàn chạm, AR và thẻ kể chuyện đưa bối cảnh, công dụng và người làm ra hiện vật đến ngay trước tủ kính.','Trò chơi khám phá và nhiệm vụ theo lứa tuổi, bám nội dung giáo dục của bảo tàng.','Dữ liệu đã số hoá được dùng lại cho trưng bày, truyền thông và thiết kế sản phẩm.','Bảo trì, đào tạo và lịch làm mới nội dung được ghi trong phạm vi hợp đồng ngay từ đầu.','Bảo tàng duyệt nội dung và cấp quyền theo từng mục đích; có quyền dừng khi có sai lệch.','Phí bản quyền từ sản phẩm, cửa hàng tại bảo tàng và gói trải nghiệm bổ sung cho nguồn thu từ vé.'];
+const AN=["Bàn chạm, AR và thẻ kể chuyện đưa bối cảnh, công dụng của hiện vật đến ngay trước tủ kính.", "Dùng lại dữ liệu đã số hoá cho trưng bày, truyền thông và thiết kế sản phẩm.", "Phát triển sản phẩm từ hiện vật, bán tại cửa hàng bảo tàng và HIA Store.", "Bảo tàng duyệt nội dung, cấp quyền theo từng mục đích và có quyền dừng khi có sai lệch.", "Không gian immersive, trò chơi và nhiệm vụ theo lứa tuổi để khách tham gia trực tiếp.", "Bắt đầu từ một hiện vật, một căn phòng, mở rộng khi đã có số liệu về khách.", "Vé trải nghiệm riêng và phí bản quyền sản phẩm bổ sung cho tiền vé tham quan.", "HIA đảm nhận thiết kế, sản xuất, đào tạo và bảo trì, ghi rõ trong phạm vi hợp đồng."];
 $$('[data-ch]').forEach(e=>{e.insertAdjacentHTML('beforeend',`<div class="an"><p class="k">Hướng xử lý của HIA</p><p class="v">${AN[e.dataset.ch]}</p></div>`);e.setAttribute('aria-expanded',false);btn(e,()=>e.setAttribute('aria-expanded',e.getAttribute('aria-expanded')!=='true'))});
-$('#thach-thuc .foot img')?.insertAdjacentHTML('afterend','<p class="hint">Bấm vào từng ô để xem hướng xử lý</p>');
+$('#thach-thuc .foot img')?.insertAdjacentHTML('afterend','<p class="hint">Bấm vào từng dòng để xem hướng xử lý</p>');
 
 /* dịch vụ */
 const DV=[['Bước vào không gian hoa văn chuyển động theo mạch chuyện, có âm thanh và ánh sáng.','Bảo tàng có một phòng trống hoặc cần điểm nhấn cho trưng bày chuyên đề.'],

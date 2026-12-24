@@ -150,13 +150,6 @@ section#loi-moi h2.title { font-size: 112px; line-height: 1.02; letter-spacing: 
 .lm-f .k { font-size: 24px; color: var(--muted); }
 .lm-f .v { font-size: 30px; font-weight: 700; color: var(--ink); margin-top: 2px; }
 .lm-card img { position: absolute; left: 48px; bottom: 36px; height: 52px; width: auto; }
-/* ---------- noi-lo: six pains ---------- */
-.nl6 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px 24px; margin-top: 48px; }
-.nlc { box-sizing: border-box; height: 280px; padding: 26px 30px; background: var(--card); border: 1px solid var(--line); border-top: 4px solid #9E3412; border-radius: 4px 4px 14px 14px; }
-.nl-top { display: flex; align-items: center; justify-content: space-between; }
-.nlc .n { font-family: var(--serif); font-style: italic; font-size: 44px; line-height: 1; color: var(--gold); }
-.nlc h3 { font-size: 30px; line-height: 1.2; font-weight: 700; color: var(--ink); margin-top: 14px; }
-.nlc .d { font-size: 24px; line-height: 1.4; color: var(--body); margin-top: 8px; }
 .lm-k { font-size: 24px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 12px; }
 /* ---------- gioi-thieu v2: mission + platforms ---------- */
 .gt-left { position: absolute; left: 128px; top: 380px; width: 800px; }
@@ -468,17 +461,35 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .op4 .op .big { font-size: 78px; }
 .op4 .op .what { font-size: 26px; min-height: 140px; }
 .op4 .op .so { font-size: 25px; line-height: 1.4; }
+/* thach-thuc: hai nhóm, hai màu */
+.tt { position: absolute; left: 128px; top: 288px; width: 1664px; display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.tt-g { box-sizing: border-box; height: 646px; padding: 22px 34px 14px; border-radius: 18px; background: var(--card); border: 1.5px solid var(--line); }
+.tt-g.b { background: var(--deep); border-color: var(--deep); }
+.tt-h { display: flex; align-items: center; gap: 20px; height: 76px; }
+.tt-h svg { width: 60px; height: 60px; flex: none; }
+.tt-h h3 { font-family: var(--serif); font-size: 38px; line-height: 1.15; font-weight: 600; color: var(--red); }
+.tt-g.b .tt-h h3 { color: var(--champagne); }
+.tt-r { box-sizing: border-box; height: 128px; display: grid; grid-template-columns: 52px 1fr; align-items: center; border-top: 1px solid var(--line); }
+.tt-g.b .tt-r { border-top-color: rgba(243,210,122,0.35); }
+.tt-r .n { font-family: var(--serif); font-style: italic; font-size: 44px; line-height: 1; color: var(--red); }
+.tt-g.b .tt-r .n { color: var(--champagne); }
+.tt-r .t { font-size: 29px; line-height: 1.25; font-weight: 700; color: var(--ink); }
+.tt-g.b .tt-r .t { color: var(--paper); }
+.tt-r .d { font-size: 24px; line-height: 1.32; color: var(--body); margin-top: 3px; }
+.tt-g.b .tt-r .d { color: var(--on-dark); }
 </style><style>/* Chỉ có ở bản HTML: trạng thái bấm, kéo, chơi */
 [role=button],[role=tab],[role=switch]{cursor:pointer;user-select:none;-webkit-user-select:none;transition:background-color .2s ease-out,border-color .2s ease-out,box-shadow .2s ease-out}
 .ml-row:hover{box-shadow:inset 6px 0 0 #C98A1F}
 .dv-i:not(.on):hover,.pi-i:not(.on):hover,.hv-i:not(.on):hover{background:rgba(201,138,31,.16)}
 .ht-w:not(.on):hover,.px:hover{border-color:#8A4A12}
 .vg-card[role=button]:not(.me):hover{border-left-color:#9E3412}
-.nlc[role=button]{position:relative;overflow:hidden}
-.nlc[role=button]:hover{box-shadow:0 14px 28px rgba(89,27,14,.16)}
-.nlc .an{position:absolute;inset:0;box-sizing:border-box;padding:26px 30px;background:#591B0E;transform:translateY(101%);transition:transform .32s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column;justify-content:center}
-.nlc[aria-expanded=true] .an{transform:none}
-.nlc .an .k{font-size:24px;font-weight:600;color:#E8BC42}.nlc .an .v{font-size:27px;line-height:1.38;color:#F7F3EA;margin-top:8px}
+.tt-r[role=button]{position:relative;overflow:hidden}
+.tt-r[role=button]:hover{background:rgba(201,138,31,.12)}
+.tt-r .an{position:absolute;inset:0;box-sizing:border-box;padding:0 20px;border-radius:10px;background:#9E3412;transform:translateY(102%);transition:transform .32s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column;justify-content:center}
+.tt-g.b .tt-r .an{background:#F3D27A}
+.tt-r[aria-expanded=true] .an{transform:none}
+.tt-r .an .k{font-size:24px;line-height:1.25;font-weight:700;color:#F3D27A}.tt-r .an .v{font-size:24px;line-height:1.32;color:#F7F3EA}
+.tt-g.b .an .k{color:#9E3412}.tt-g.b .an .v{color:#591B0E}
 .ix-hint{position:absolute;margin:0;font-family:var(--serif);font-style:italic;font-size:26px;color:var(--gold-ink)}
 /* sân khấu dịch vụ */
 .dv-p{transition:opacity .3s ease-out}.dv-p.off{opacity:0}
@@ -634,7 +645,7 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 
 <div class="eyebrow rise"><div class="rule"></div><p class="kicker">Tiềm năng của immersive</p></div>
 <h2 class="title rise" style="--i:1">Immersive lan toả di sản, <i>tạo nguồn thu</i></h2>
-<div class="im"><div class="im-c rise" style="--i:2"><p class="im-p">Indianapolis, Hoa Kỳ</p><h3>THE LUME, Bảo tàng Newfields</h3><p class="im-n">235.000 <span>lượt khách</span></p><p class="im-k">Thương mại</p><p class="im-d">Hơn 8.600 lượt mua, gia hạn thẻ hội viên trong bốn tháng đầu</p><p class="im-k">Lan toả</p><p class="im-d">Triển lãm đông khách nhất trong 140 năm của bảo tàng</p></div><div class="im-c rise" style="--i:3"><p class="im-p">Paris, Pháp</p><h3>Chuyến đi VR, Bảo tàng Orsay</h3><p class="im-n">Gần 80.000 <span>lượt khách</span></p><p class="im-k">Thương mại</p><p class="im-d">Nội dung làm một lần, sau đó bán vé tiếp tại Atlanta, Hoa Kỳ</p><p class="im-k">Lan toả</p><p class="im-d">96% khách được hỏi muốn tìm hiểu thêm về hội hoạ Ấn tượng</p></div><div class="im-c rise" style="--i:4"><p class="im-p">Tokyo, Nhật Bản</p><h3>teamLab Planets</h3><p class="im-n">2,5 triệu <span>lượt khách một năm</span></p><p class="im-k">Thương mại</p><p class="im-d">Kỷ lục Guinness: bảo tàng của một nhóm nghệ sĩ đông khách nhất</p><p class="im-k">Lan toả</p><p class="im-d">Khoảng 70% khách đến từ nước ngoài</p></div></div><div class="im-v"><div class="im-g rise" style="--i:5"><h3>Khoảng trống tại Việt Nam</h3><p>Nhiều bảo tàng có không gian rộng, nhiều chỗ cho trải nghiệm tương tác. Đã có 3D mapping, VR, nhưng triển khai còn sơ sài, vận hành chưa mượt mà và thiếu yếu tố sáng tạo.</p></div><div class="im-g me rise" style="--i:6"><h3>Nguồn thu mới cho bảo tàng</h3><p>Tour đêm 3D mapping ở Bảo tàng Chứng tích Chiến tranh: vé <b>150.000 đ</b>, vé tham quan thường <b>40.000 đ</b>. Gần <b>2.000 vé</b> được đặt trong chưa đầy hai tuần.</p></div></div>
+<div class="im"><div class="im-c rise" style="--i:2"><p class="im-p">Indianapolis, Hoa Kỳ</p><h3>THE LUME, Bảo tàng Newfields</h3><p class="im-n">235.000 <span>lượt khách</span></p><p class="im-k">Thương mại</p><p class="im-d">Hơn 8.600 lượt mua, gia hạn thẻ hội viên trong bốn tháng đầu</p><p class="im-k">Lan toả</p><p class="im-d">Triển lãm đông khách nhất trong 140 năm của bảo tàng</p></div><div class="im-c rise" style="--i:3"><p class="im-p">Paris, Pháp</p><h3>Chuyến đi VR, Bảo tàng Orsay</h3><p class="im-n">Gần 80.000 <span>lượt khách</span></p><p class="im-k">Thương mại</p><p class="im-d">Nội dung làm một lần, sau đó bán vé tiếp tại Atlanta, Hoa Kỳ</p><p class="im-k">Lan toả</p><p class="im-d">96% khách được hỏi muốn tìm hiểu thêm về hội hoạ Ấn tượng</p></div><div class="im-c rise" style="--i:4"><p class="im-p">Tokyo, Nhật Bản</p><h3>teamLab Planets</h3><p class="im-n">2,5 triệu <span>lượt khách một năm</span></p><p class="im-k">Thương mại</p><p class="im-d">Kỷ lục Guinness: bảo tàng của một nhóm nghệ sĩ đông khách nhất</p><p class="im-k">Lan toả</p><p class="im-d">Khoảng 70% khách đến từ nước ngoài</p></div></div><div class="im-v"><div class="im-g rise" style="--i:5;min-width:0;width:821px;height:223px;box-sizing:border-box"><h3>Khoảng trống tại Việt Nam</h3><p>Nhiều bảo tàng, khu di tích có không gian rộng, nhiều chỗ cho trải nghiệm tương tác. Một số nơi đã có 3D mapping, VR, nhưng triển khai còn sơ sài, vận hành công nghệ chưa mượt mà và thiếu yếu tố sáng tạo.</p></div><div class="im-g me rise" style="--i:6;min-width:0;width:821px;height:219px;box-sizing:border-box"><h3>Nguồn thu mới cho thiết chế văn hoá</h3><p>Tour đêm 3D mapping ở Bảo tàng Chứng tích Chiến tranh: vé <b>150.000 đ</b>, vé tham quan thường <b>40.000 đ</b>. Gần <b>2.000 vé</b> được đặt trong chưa đầy hai tuần.</p></div></div>
 <div class="sn" aria-label="Phần 2: Cơ hội, thách thức của bảo tàng"><p class="">1</p><p class="on">2</p><p class="">3</p></div>
 <div class="mk tl"></div><div class="mk tr"></div><div class="mk bl"></div><div class="mk br"></div>
 <div class="foot"><img data-i="logo-ivory" alt="Logo HIA"><p>Nguồn đầy đủ ở trang cuối</p><p class="pg"></p></div>
@@ -644,8 +655,8 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 <section id="thach-thuc" class="alt" lang="vi" data-transition="fade">
 <div class="grid12"></div>
 <div class="eyebrow rise"><div class="rule"></div><p class="kicker">Thách thức</p></div>
-<h2 class="title rise" style="--i:1">06 thách thức <i>khi bảo tàng làm mới trải nghiệm</i></h2>
-<div class="nl6"><div class="nlc rise" style="--i:2" data-ch="0"><div class="nl-top"><svg width="72" height="72" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#9E3412" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 12 H78 V84 H18 Z M18 66 H78 M48 24 C38 34 38 44 48 54 C58 44 58 34 48 24"/></g></svg><p class="n">01</p></div><h3>Hiện vật khó tự kể chuyện</h3><p class="d">Khách đọc nhãn ngắn, xem lướt qua tủ kính. Bối cảnh, công dụng và người làm ra hiện vật ít được nhìn thấy.</p></div><div class="nlc rise" style="--i:3" data-ch="1"><div class="nl-top"><svg width="72" height="72" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#9E3412" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M34 52 V22 C34 14 46 14 46 22 V44 L68 50 C74 52 76 56 74 62 L70 84 H42 L26 62 C22 56 30 50 34 56"/></g></svg><p class="n">02</p></div><h3>Khách trẻ cần được tham gia</h3><p class="d">Học sinh và gia đình muốn chạm, thử, chơi. Phần lớn trưng bày vẫn dừng ở việc xem.</p></div><div class="nlc rise" style="--i:4" data-ch="2"><div class="nl-top"><svg width="72" height="72" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#9E3412" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="48" cy="22" rx="30" ry="10"/><path d="M18 22 V72 C18 86 78 86 78 72 V22 M18 47 C18 61 78 61 78 47"/></g></svg><p class="n">03</p></div><h3>Dữ liệu số hoá nằm yên</h3><p class="d">Ảnh, bản quét 3D và hồ sơ hiện vật đã có nhưng chưa thành nội dung cho công chúng.</p></div><div class="nlc rise" style="--i:5" data-ch="3"><div class="nl-top"><svg width="72" height="72" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#9E3412" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20 H84 V66 H12 Z M34 82 H62 M48 66 V82 M34 34 L62 54 M62 34 L34 54"/></g></svg><p class="n">04</p></div><h3>Đầu tư xong, khó duy trì</h3><p class="d">Thiết bị cần bảo trì, nội dung cần làm mới, trong khi dự án thường kết thúc ở ngày khánh thành.</p></div><div class="nlc rise" style="--i:6" data-ch="4"><div class="nl-top"><svg width="72" height="72" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#9E3412" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M48 10 L80 22 V46 C80 66 66 80 48 88 C30 80 16 66 16 46 V22 Z M48 32 V52 M48 64 V66"/></g></svg><p class="n">05</p></div><h3>Lo ngại sai lệch và mất quyền</h3><p class="d">Nội dung phóng tác quá mức, hình ảnh hiện vật bị dùng ngoài phạm vi cho phép.</p></div><div class="nlc rise" style="--i:7" data-ch="5"><div class="nl-top"><svg width="72" height="72" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#9E3412" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 32 H84 V44 C76 44 76 56 84 56 V68 H12 V56 C20 56 20 44 12 44 Z M58 34 V66"/></g></svg><p class="n">06</p></div><h3>Nguồn thu chủ yếu từ vé</h3><p class="d">Cửa hàng lưu niệm thiếu sản phẩm riêng từ sưu tập, giá trị hiện vật chưa quay lại nuôi hoạt động chuyên môn.</p></div></div>
+<h2 class="title rise" style="--i:1">Hai nhóm thách thức <i>của bảo tàng</i></h2>
+<div class="tt"><div class="tt-g rise" style="--i:2"><div class="tt-h"><svg width="72" height="72" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#9E3412" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 12 H78 V84 H18 Z M18 66 H78 M48 24 C38 34 38 44 48 54 C58 44 58 34 48 24"/></g></svg><h3>Hiện vật và thương mại hoá</h3></div><div class="tt-r" data-ch="0"><p class="n">1</p><div><p class="t">Hiện vật khó tự kể chuyện</p><p class="d">Khách đọc nhãn ngắn, xem lướt qua tủ kính, ít thấy bối cảnh và công dụng.</p></div></div><div class="tt-r" data-ch="1"><p class="n">2</p><div><p class="t">Dữ liệu số hoá nằm yên</p><p class="d">Ảnh, bản quét 3D đã có nhưng chưa thành nội dung và thiết kế sản phẩm.</p></div></div><div class="tt-r" data-ch="2"><p class="n">3</p><div><p class="t">Thiếu sản phẩm riêng từ sưu tập</p><p class="d">Cửa hàng lưu niệm chưa khai thác câu chuyện và hoa văn của hiện vật.</p></div></div><div class="tt-r" data-ch="3"><p class="n">4</p><div><p class="t">Lo ngại sai lệch và mất quyền</p><p class="d">Hình ảnh bị phóng tác quá mức hoặc bị dùng ngoài phạm vi cho phép.</p></div></div></div><div class="tt-g b rise" style="--i:3"><div class="tt-h"><svg width="72" height="72" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#F3D27A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20 H84 V66 H12 Z M34 82 H62 M48 66 V82 M40 32 L60 43 L40 54 Z"/></g></svg><h3>Khai thác trải nghiệm tương tác</h3></div><div class="tt-r" data-ch="4"><p class="n">1</p><div><p class="t">Du khách chưa thực sự đắm chìm</p><p class="d">Phần lớn trưng bày vẫn dừng ở việc xem, khách chưa hoà vào không gian.</p></div></div><div class="tt-r" data-ch="5"><p class="n">2</p><div><p class="t">Chi phí đầu tư cao</p><p class="d">Thiết bị, nội dung và lắp đặt đều cần vốn lớn ngay từ đầu.</p></div></div><div class="tt-r" data-ch="6"><p class="n">3</p><div><p class="t">Nguồn thu từ vé không đủ</p><p class="d">Tiền vé khó bù cho đầu tư thêm và duy trì sau khi khánh thành.</p></div></div><div class="tt-r" data-ch="7"><p class="n">4</p><div><p class="t">Thiếu nguồn lực triển khai</p><p class="d">Chưa đủ tài nguyên, con người, công cụ để nghiên cứu và đầu tư.</p></div></div></div></div>
 <div class="sn" aria-label="Phần 2: Cơ hội, thách thức của bảo tàng"><p class="">1</p><p class="on">2</p><p class="">3</p></div>
 <div class="mk tl"></div><div class="mk tr"></div><div class="mk bl"></div><div class="mk br"></div>
 <div class="foot"><img data-i="logo-red" alt="Logo HIA"><p class="pg"></p></div>
@@ -859,9 +870,9 @@ const vn=n=>n.toLocaleString('vi-VN');
 $$('[data-go]').forEach(e=>btn(e,()=>deckGo(e.dataset.go)));
 
 /* thách thức -> hướng xử lý */
-const AN=['Bàn chạm, AR và thẻ kể chuyện đưa bối cảnh, công dụng và người làm ra hiện vật đến ngay trước tủ kính.','Trò chơi khám phá và nhiệm vụ theo lứa tuổi, bám nội dung giáo dục của bảo tàng.','Dữ liệu đã số hoá được dùng lại cho trưng bày, truyền thông và thiết kế sản phẩm.','Bảo trì, đào tạo và lịch làm mới nội dung được ghi trong phạm vi hợp đồng ngay từ đầu.','Bảo tàng duyệt nội dung và cấp quyền theo từng mục đích; có quyền dừng khi có sai lệch.','Phí bản quyền từ sản phẩm, cửa hàng tại bảo tàng và gói trải nghiệm bổ sung cho nguồn thu từ vé.'];
+const AN=["Bàn chạm, AR và thẻ kể chuyện đưa bối cảnh, công dụng của hiện vật đến ngay trước tủ kính.", "Dùng lại dữ liệu đã số hoá cho trưng bày, truyền thông và thiết kế sản phẩm.", "Phát triển sản phẩm từ hiện vật, bán tại cửa hàng bảo tàng và HIA Store.", "Bảo tàng duyệt nội dung, cấp quyền theo từng mục đích và có quyền dừng khi có sai lệch.", "Không gian immersive, trò chơi và nhiệm vụ theo lứa tuổi để khách tham gia trực tiếp.", "Bắt đầu từ một hiện vật, một căn phòng, mở rộng khi đã có số liệu về khách.", "Vé trải nghiệm riêng và phí bản quyền sản phẩm bổ sung cho tiền vé tham quan.", "HIA đảm nhận thiết kế, sản xuất, đào tạo và bảo trì, ghi rõ trong phạm vi hợp đồng."];
 $$('[data-ch]').forEach(e=>{e.insertAdjacentHTML('beforeend',`<div class="an"><p class="k">Hướng xử lý của HIA</p><p class="v">${AN[e.dataset.ch]}</p></div>`);e.setAttribute('aria-expanded',false);btn(e,()=>e.setAttribute('aria-expanded',e.getAttribute('aria-expanded')!=='true'))});
-$('#thach-thuc .foot img')?.insertAdjacentHTML('afterend','<p class="hint">Bấm vào từng ô để xem hướng xử lý</p>');
+$('#thach-thuc .foot img')?.insertAdjacentHTML('afterend','<p class="hint">Bấm vào từng dòng để xem hướng xử lý</p>');
 
 /* dịch vụ */
 const DV=[['Bước vào không gian hoa văn chuyển động theo mạch chuyện, có âm thanh và ánh sáng.','Bảo tàng có một phòng trống hoặc cần điểm nhấn cho trưng bày chuyên đề.'],
