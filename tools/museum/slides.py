@@ -40,8 +40,8 @@ SLIDES.append(('muc-luc', f'''<section id="muc-luc" class="alt" lang="vi" data-t
 <h2 class="title rise" style="--i:1;margin-top:60px">Mục lục</h2>
 <div class="ml" style="top:360px">
 <div class="ml-row rise" style="--i:2" data-go="gioi-thieu"><p class="n">01</p><p class="t">{P1}</p><p class="r">Trang 3–5</p></div>
-<div class="ml-row rise" style="--i:3" data-go="doi-tuong"><p class="n">02</p><p class="t">{P2}</p><p class="r">Trang 6–9</p></div>
-<div class="ml-row on rise" style="--i:4" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 10–19</p></div>
+<div class="ml-row rise" style="--i:3" data-go="doi-tuong"><p class="n">02</p><p class="t">{P2}</p><p class="r">Trang 6–11</p></div>
+<div class="ml-row on rise" style="--i:4" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 12–21</p></div>
 </div>
 {MK}
 <div class="foot"><img src="{{{{logo-red}}}}" alt="Logo HIA"><p class="pg"></p></div>
@@ -113,7 +113,7 @@ def sg(no, bg, i, h, p, fit): return f'<div class="segc rise" style="--i:{int(no
 S('doi-tuong', '', 2, 'Đơn vị quản lý di sản', 'Ba nhóm đơn vị <i>HIA mong muốn đồng hành</i>',
   '<div class="seg4 seg3">' + sg('01','#591B0E','bt','Bảo tàng công lập','Giữ sưu tập lớn và đội ngũ chuyên môn. Cần làm mới cách kể chuyện, phục vụ học sinh và khách quốc tế trong khuôn khổ ngân sách.','Phù hợp: phòng trải nghiệm, trưng bày tương tác, chương trình học đường.')
   + sg('02','#7F3D11','dt','Ban quản lý di tích, di sản','Không gian gốc là hiện vật lớn nhất và cũng dễ tổn thương nhất. Cần thêm nội dung mà không can thiệp vào kết cấu di tích.','Phù hợp: AR tại điểm, trình chiếu không chạm, thuyết minh số đa ngữ.')
-  + sg('03','#9E3412','st','Bảo tàng ngoài công lập, nhà sưu tập','Sưu tập riêng, câu chuyện riêng, quyết định nhanh. Cần đưa sưu tập ra công chúng rộng hơn và có nguồn thu để duy trì.','Phù hợp: triển lãm số, trải nghiệm lưu động, cấp quyền thiết kế sản phẩm.') + '</div>',
+  + sg('03','#9E3412','st','Bảo tàng tư nhân, nhà sưu tập','Sưu tập riêng, câu chuyện riêng, quyết định nhanh. Cần đưa sưu tập ra công chúng rộng hơn và có nguồn thu để duy trì.','Phù hợp: triển lãm số, trải nghiệm lưu động, cấp quyền thiết kế sản phẩm.') + '</div>',
   'HIA hướng tới ba nhóm. Bảo tàng công lập có sưu tập và chuyên gia nhưng phải tính theo ngân sách. Ban quản lý di tích cần giải pháp không xâm lấn. Bảo tàng ngoài công lập và nhà sưu tập cần đưa sưu tập ra công chúng rộng hơn. Khi trình bày, hỏi người nghe thuộc nhóm nào để chọn ví dụ phù hợp ở các trang sau.', grid=True)
 
 # ---------- 7. Cơ hội ----------
@@ -135,7 +135,28 @@ S('kinh-nghiem', 'dark', 2, 'Kinh nghiệm quốc tế', 'Trải nghiệm số c
 </div>''',
   'Ba bài học, mỗi bài có giới hạn riêng nên cần nói đúng mức. Mạc Cao: số liệu do cán bộ khu di tích cung cấp cho Tân Hoa Xã năm 2017, cùng thời gian khu di tích còn áp dụng đặt vé trước. Cleveland: khảo sát của bảo tàng, công bố năm 2019. Seoul: hai việc diễn ra song song; không có nghiên cứu nào cho thấy phòng số nhập vai trực tiếp tạo ra doanh thu sản phẩm hay lượng khách. Nếu được hỏi vì sao cần kịch bản và vận hành dài hạn: đơn vị tổ chức Immersive Van Gogh tại Bắc Mỹ đã xin bảo hộ phá sản năm 2023.', 'Nguồn đầy đủ ở trang cuối')
 
-# ---------- 9. Thách thức ----------
+# ---------- 9. So sánh MU:DS và Cố Cung ----------
+SS = [('Đầu mối', 'Quỹ Văn hoá Bảo tàng Quốc gia điều hành toàn bộ', 'Nhiều đơn vị trực thuộc và đối tác cùng khai thác', 'Một đầu mối cấp quyền cho từng hiện vật'),
+  ('Sản phẩm', '2.288 mẫu (8/2025), gồm hàng tự làm và ký gửi, tuyển chọn hằng năm', 'Hơn 9.600 loại (2018): tự làm, hợp tác, cấp quyền thương hiệu', 'Tuyển chọn hằng năm, bảo tàng duyệt mẫu thật'),
+  ('Doanh thu', '<b>44,2 tỷ won</b>, tính đến 7/12/2026', '<b>Trên 1 tỷ tệ</b>, năm 2017', 'Đối soát từng sản phẩm bằng tem truy xuất'),
+  ('Nội dung số', 'Phòng trưng bày số nhập vai từ năm 2020', 'Hợp tác với Tencent từ năm 2016, có ứng dụng “Cố Cung số”', 'Trải nghiệm và sản phẩm cùng kể về một hiện vật'),
+  ('Lưu ý', '324 trường hợp xâm phạm quyền được xác nhận trong năm 2026', 'Năm 2018, hai cửa hàng cùng bán son, gây nhầm lẫn về nguồn chính thức', 'Đăng ký quyền, công bố kênh chính thức trước khi bán')]
+S('so-sanh', '', 2, 'Sản phẩm từ hiện vật', 'MU:DS và Cố Cung: <i>hai mô hình để tham khảo</i>',
+  '<div class="ss-hl"></div><div class="ss"><p></p><h3 class="rise" style="--i:2">MU:DS, Hàn Quốc</h3><h3 class="rise" style="--i:3">Cố Cung, Bắc Kinh</h3><h3 class="me rise" style="--i:4">HIA đề xuất</h3>' + ''.join(f'<p class="k">{k}</p><p class="c">{a}</p><p class="c">{b}</p><p class="c me">{c}</p>' for k, a, b, c in SS) + '</div>',
+  'Trang này so cách tổ chức, không xếp hạng doanh thu: số của MU:DS là doanh số của một quỹ, số của Cố Cung là hàng hoá mang thương hiệu, khác năm và khác phạm vi. MU:DS tăng nhanh từ năm 2025, một phần nhờ làn sóng văn hoá Hàn. Nếu bảo tàng hỏi về mức phí: quỹ của MU:DS thu 15–50% trên hàng ký gửi, đó là phí bán hàng thu từ nhà sản xuất; mức 5% trong tài liệu này là phí bản quyền trả cho bảo tàng, hai con số không so trực tiếp được. Phần lớn số liệu lấy qua trích đoạn báo chí, cần mở lại nguồn gốc trước khi in ấn.',
+  foot='Doanh thu khác năm và khác phạm vi, không dùng để xếp hạng')
+
+# ---------- 10. Mô hình khả thi ----------
+KT = [('Làm trước', 'Một hiện vật, một căn phòng', 'Bản sao độ nét cao, trình chiếu, bàn chạm. Không đụng đến hiện vật gốc.', 'Nhật Bản', '732.690 lượt khách', '20 hoạt động trải nghiệm di sản, 2018–2022'),
+  ('Bước hai', 'Tour đêm 3D mapping', 'Dùng sân và kiến trúc sẵn có, bán vé riêng.', 'TP. Hồ Chí Minh', 'Gần 2.000 vé', 'đặt trong chưa đầy hai tuần, Bảo tàng Chứng tích Chiến tranh'),
+  ('Bước ba', 'Bộ trải nghiệm lưu động', 'Làm một lần, luân chuyển qua nhiều bảo tàng để chia chi phí.', 'Paris, REVIVRE', 'Từ 150 m²', 'trải nghiệm AR 15 phút, có bản lưu động'),
+  ('Dài hạn', 'Phòng immersive cố định', 'Đầu tư khi thí điểm đã có số liệu về khách.', 'Singapore Odyssea', 'Mở từ 8/2025', 'vòng tay RFID cá nhân hoá hành trình')]
+S('kha-thi', 'dark', 2, 'Khả thi tại Việt Nam', 'Bốn mô hình immersive, <i>bắt đầu từ quy mô nhỏ</i>',
+  '<div class="kt4">' + ''.join(f'<div class="kt rise" style="--i:{i+2};margin-top:{(3-i)*42}px"><p class="b">{b}</p><h3>{h}</h3><p class="d">{d}</p><div class="rf"><p class="pl">{pl}</p><p class="num">{n}</p><p class="s">{x}</p></div></div>' for i, (b, h, d, pl, n, x) in enumerate(KT)) + '</div>',
+  'Bốn mô hình xếp theo thứ tự nên làm. Đọc từ trái sang phải: quy mô và mức đầu tư tăng dần. Nhật Bản: số liệu của Trung tâm Khai thác Di sản Văn hoá, cộng 20 hoạt động có đếm khách. TP. Hồ Chí Minh: tour đêm của Bảo tàng Chứng tích Chiến tranh, vé người lớn 150.000 đồng, không phải dự án của HIA. Không tìm thấy số khách công bố của Singapore Odyssea. Thứ tự ưu tiên là đánh giá sơ bộ, chưa có báo giá kỹ thuật; cần khảo sát từng bảo tàng.',
+  foot='Thứ tự ưu tiên là đánh giá sơ bộ, sẽ xác nhận sau khảo sát')
+
+# ---------- 11. Thách thức ----------
 svg = lambda p: f'<svg width="72" height="72" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#9E3412" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">{p}</g></svg>'
 CH = [('Hiện vật khó tự kể chuyện', 'Khách đọc nhãn ngắn, xem lướt qua tủ kính. Bối cảnh, công dụng và người làm ra hiện vật ít được nhìn thấy.', '<path d="M18 12 H78 V84 H18 Z M18 66 H78 M48 24 C38 34 38 44 48 54 C58 44 58 34 48 24"/>'),
   ('Khách trẻ cần được tham gia', 'Học sinh và gia đình muốn chạm, thử, chơi. Phần lớn trưng bày vẫn dừng ở việc xem.', '<path d="M34 52 V22 C34 14 46 14 46 22 V44 L68 50 C74 52 76 56 74 62 L70 84 H42 L26 62 C22 56 30 50 34 56"/>'),
@@ -277,12 +298,13 @@ SLIDES.append(('loi-moi', f'''<section id="loi-moi" class="dark" lang="vi" data-
 
 # ---------- 20. Nguồn ----------
 NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg ngày 9/10/2026, phụ lục mục 13, 14, 16. NQ 299/NQ-CP ngày 29/9/2026, Điều 1 khoản 4đ. Luật Di sản văn hoá 45/2024/QH15, Điều 74, 75, 77 (datafiles.chinhphu.vn).'),
-  ('Hang Mạc Cao', 'Xinhua, 1/8/2017: lượng khách giờ cao điểm, theo cán bộ khu di tích. Thời gian này cũng áp dụng đặt vé trước.'),
-  ('ArtLens, Cleveland', 'Cleveland Museum of Art, đánh giá tác động ArtLens Gallery, công bố 2019 (438 phiếu); Artnet News.'),
-  ('Bảo tàng Quốc gia Hàn Quốc', 'Herald Business và Segye, 1/2026: doanh thu MU:DS 2025. ICOM ASPAC: phòng trưng bày số nhập vai mở 5/2020.'),
+  ('Mạc Cao, ArtLens', 'Xinhua, 1/8/2017, theo cán bộ khu di tích, cùng thời gian áp dụng đặt vé trước. Cleveland Museum of Art, đánh giá tác động ArtLens Gallery, 2019 (438 phiếu); Artnet News.'),
+  ('MU:DS, Hàn Quốc', 'Herald Business, Segye, 1/2026: doanh thu 2025. Korea.net, Supple, 12/2026: doanh thu 2026. Dong-A Ilbo, 10/2025: số mẫu. ZDNet Korea, 11/2026: vi phạm quyền. ICOM ASPAC: phòng số.'),
+  ('Cố Cung, Bắc Kinh', 'Xinhua, 5/2018: số loại sản phẩm, doanh thu. People.com.cn, 1/2019: hai cửa hàng bán son. Cố Cung (dpm.org.cn): hợp tác với Tencent.'),
+  ('Mô hình immersive', 'Trung tâm Khai thác Di sản Văn hoá Nhật Bản, 8/2023. MNHN Paris: REVIVRE. Bảo tàng Quốc gia Singapore. Báo chí trong nước, 12/2026: tour đêm.'),
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
-  ('Trống Ngọc Lũ, đèn người quỳ', 'Hiện vật của Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
+  ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
   ('Hình ảnh', 'Không gian immersive là phối cảnh. Màn hình dịch vụ, bảng phạm vi sử dụng và bảng tính nguồn thu là minh hoạ.')]
-S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Doanh thu MU:DS, khảo sát ArtLens và mốc mở phòng số ở Seoul lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
+S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Doanh thu MU:DS, khảo sát ArtLens và mốc mở phòng số ở Seoul, phần lớn số liệu ở trang 9 và 10 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
 
 SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'doi-tuong'}, 's3': {'description': P3, 'start': 'giai-phap'}}
