@@ -141,17 +141,20 @@ TN = [('21,55 triệu', 'khách quốc tế trong 11 tháng năm 2026, cao nhấ
   ('162 USD', 'mỗi khách chi mua sắm một chuyến, Thái Lan khoảng 300 USD'),
   ('77,3%', 'Gen Z được khảo sát sẵn sàng mua sản phẩm mang bản sắc Việt'),
   ('2,5 lần', 'giá hàng chính hãng tại di tích so với hàng trôi nổi')]
+TR = [('Đã có khách', '4,47 triệu lượt', 'các bảo tàng TP. Hồ Chí Minh, 2025'),
+  ('Đã có tư liệu', '1.550 hiện vật 3D', 'đã số hoá tại Bảo tàng Hà Nội'),
+  ('Đã có luật', 'Điều 76, 77', 'Luật Di sản văn hoá: bảo tàng được phát triển và bán sản phẩm lưu niệm'),
+  ('Đã có tiền lệ', '5% doanh thu', 'Di tích Cố đô Huế được hưởng, từ sản phẩm lấy cảm hứng từ cổ vật')]
 TB = [('2024', '21,3', 72), ('2025', '41,3', 140), ('2026*', '44,2', 150)]
 S('so-sanh', '', 2, 'Tiềm năng thương mại', 'Hiện vật là tài sản <i>có thể tạo nguồn thu</i>',
   '<div class="tn"><div class="tn-c rise" style="--i:2"><h3>Thế giới đã làm được</h3><p class="tn-n">MU:DS, Bảo tàng Quốc gia Hàn Quốc</p><div class="tn-bars">'
   + ''.join(f'<div class="tn-col"><p class="tn-bv">{v}</p><div class="tn-b" style="height:{h}px"></div><p class="tn-by">{y}</p></div>' for y, v, h in TB)
   + '</div><p class="tn-s">Tỷ won một năm. *Tính đến 7/12</p><div class="tn-cc"><p class="tn-n">Cố Cung, Bắc Kinh</p><p class="tn-big">1,5 tỷ tệ</p><p class="tn-s">doanh thu sản phẩm văn hoá năm 2017, tăng khoảng 50% so với năm trước</p></div></div>'
   + '<div class="tn-c rise" style="--i:3"><h3>Việt Nam đang có nhu cầu</h3>' + ''.join(f'<div class="tn-r"><p class="tn-rv">{v}</p><p class="tn-rd">{d}</p></div>' for v, d in TN) + '</div>'
-  + '<div class="tn-c me rise" style="--i:4"><h3>Tiềm năng cho bảo tàng Việt Nam</h3><p class="tn-big">112 tỷ đồng</p><p class="tn-l">doanh thu sản phẩm mỗi năm, ước tính cho các bảo tàng tại TP. Hồ Chí Minh</p>'
-  + ''.join(f'<div class="tn-m"><p>{k}</p><p class="tn-mv">{v}</p></div>' for k, v in [('Lượt khách năm 2025', '4,47 triệu'), ('Khách mua hàng (giả định)', '10%'), ('Giá một sản phẩm (giả định)', '250.000 đ')])
-  + '<div class="tn-e"><p class="tn-ev">5,6 tỷ đồng</p><p class="tn-l">phí bản quyền mỗi năm ở mức đề xuất 5%, chưa gồm lãi bán lẻ tại cửa hàng bảo tàng</p></div></div></div>',
-  'Trang này đi theo ba bước. Một: hiện vật đã tạo ra doanh thu lớn ở nước ngoài. MU:DS tăng từ 21,3 lên 41,3 tỷ won trong năm 2025, một phần nhờ làn sóng văn hoá Hàn. Cố Cung đạt khoảng 1,5 tỷ tệ năm 2017 theo lời giám đốc khi đó; có nguồn khác nêu trên 1 tỷ tệ do khác phạm vi tính. Hai số khác năm và khác phạm vi, không dùng để xếp hạng. Hai: Việt Nam có khách và có nhu cầu, nhưng thiếu sản phẩm chính hãng. Số Gen Z và mức chênh giá lấy từ khảo sát của HIA. Ba: ước tính cho các bảo tàng tại TP. Hồ Chí Minh là 4,47 triệu lượt khách nhân 10% nhân 250.000 đồng, khoảng 112 tỷ đồng; phí bản quyền 5% là khoảng 5,6 tỷ. Tỷ lệ 10% và giá 250.000 đồng là giả định để minh hoạ. Tại buổi gặp, nên thay bằng lượt khách của chính bảo tàng đó và dùng bảng tính ở trang 20. Khi được hỏi về cách tổ chức: MU:DS do một quỹ điều hành toàn bộ, Cố Cung để nhiều đơn vị cùng khai thác và năm 2018 từng gây nhầm lẫn về nguồn chính thức, vì vậy HIA đề xuất một đầu mối cấp quyền.',
-  foot='Ước tính minh hoạ, không phải cam kết doanh thu. Nguồn ở trang cuối')
+  + '<div class="tn-c me rise" style="--i:4"><h3>Bảo tàng có thể bắt đầu ngay</h3>' + ''.join(f'<div class="tn-g"><p class="tn-gk">{k}</p><p class="tn-gv">{v}</p><p class="tn-gd">{d}</p></div>' for k, v, d in TR)
+  + '<p class="tn-go">Nên bắt đầu từ những hiện vật nổi tiếng, đã số hoá, tại nơi đã có đông khách.</p></div></div>',
+  'Trang này đi theo ba bước. Một: hiện vật đã tạo ra doanh thu lớn ở nước ngoài. MU:DS tăng từ 21,3 lên 41,3 tỷ won trong năm 2025, một phần nhờ làn sóng văn hoá Hàn. Cố Cung đạt khoảng 1,5 tỷ tệ năm 2017 theo lời giám đốc khi đó; có nguồn khác nêu trên 1 tỷ tệ do khác phạm vi tính. Hai số khác năm và khác phạm vi, không dùng để xếp hạng. Hai: Việt Nam có khách và có nhu cầu, nhưng thiếu sản phẩm chính hãng. Số Gen Z và mức chênh giá lấy từ khảo sát của HIA. Ba: bốn điều kiện để bắt đầu đã có sẵn tại Việt Nam: khách, tư liệu số, cơ sở pháp lý và tiền lệ. Tại Huế, Trung tâm Bảo tồn Di tích Cố đô hợp tác làm sản phẩm sưu tầm từ bảo vật triều Nguyễn và hưởng 5% doanh thu, bằng mức HIA đề xuất. Bảo tàng Hà Nội cũng vừa giới thiệu bộ quà lưu niệm 2027. Bảo tàng chưa số hoá vẫn có thể bắt đầu với một nhóm nhỏ hiện vật. Lưu ý pháp lý: sản phẩm nên là thiết kế lấy cảm hứng; bản sao di vật, cổ vật, bảo vật chịu quy định riêng tại Điều 52. Khi được hỏi về cách tổ chức: MU:DS do một quỹ điều hành toàn bộ, Cố Cung để nhiều đơn vị cùng khai thác và năm 2018 từng gây nhầm lẫn về nguồn chính thức, vì vậy HIA đề xuất một đầu mối cấp quyền.',
+  foot='Nguồn đầy đủ ở trang cuối')
 
 # ---------- 10. Mô hình khả thi ----------
 KT = [('Làm trước', 'Một hiện vật, một căn phòng', 'Bản sao độ nét cao, trình chiếu, bàn chạm. Không đụng đến hiện vật gốc.', 'Nhật Bản', '732.690 lượt khách', '20 hoạt động trải nghiệm di sản, 2018–2022'),
@@ -348,14 +351,14 @@ SLIDES.append(('loi-moi', f'''<section id="loi-moi" class="dark" lang="vi" data-
 '''))
 
 # ---------- 20. Nguồn ----------
-NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14, 16. NQ 299/NQ-CP (29/9/2026), Điều 1 khoản 4đ. Luật 45/2024/QH15, Điều 74, 75, 77. 7% GDP: NQ 80-NQ/TW (7/1/2026), QĐ 2486/QĐ-TTg (14/11/2025).'),
+NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14, 16. NQ 299/NQ-CP (29/9/2026), Điều 1 khoản 4đ. Luật 45/2024/QH15, Điều 74–77. 7% GDP: NQ 80-NQ/TW (7/1/2026), QĐ 2486/QĐ-TTg (14/11/2025).'),
   ('Mạc Cao, ArtLens', 'Xinhua, 1/8/2017, theo cán bộ khu di tích, cùng thời gian áp dụng đặt vé trước. Cleveland Museum of Art, đánh giá tác động ArtLens Gallery, 2019 (438 phiếu); Artnet News.'),
   ('MU:DS, Cố Cung', 'MU:DS: Herald Business, Segye, 1/2026; Korea.net, 12/2026. Phòng số: ICOM ASPAC. Cố Cung: phát biểu của giám đốc Shan Jixiang, 2/2019 (Xinhua, 36Kr).'),
-  ('Thị trường Việt Nam', 'Cục Thống kê, 12/2026: khách quốc tế. BCG, dẫn trên CafeF, 10/2026: chi mua sắm. Khảo sát của HIA: Gen Z, giá quà lưu niệm. Nhân Dân: khách bảo tàng TP. Hồ Chí Minh 2025.'),
+  ('Thị trường Việt Nam', 'Cục Thống kê, 12/2026: khách quốc tế. BCG, dẫn trên CafeF, 10/2026: chi mua sắm. Khảo sát của HIA: Gen Z, giá quà lưu niệm.'),
+  ('Bảo tàng Việt Nam', 'Nhân Dân, 2026: khách bảo tàng TP. Hồ Chí Minh; Bảo tàng Hà Nội số hoá. Đại biểu Nhân dân, 2026: Trung tâm Bảo tồn Di tích Cố đô Huế hưởng 5% doanh thu sản phẩm.'),
   ('Mô hình immersive', 'Trung tâm Khai thác Di sản Văn hoá Nhật Bản, 8/2023. MNHN Paris: REVIVRE. Bảo tàng Quốc gia Singapore. Báo chí trong nước, 12/2026: tour đêm.'),
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
-  ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
-  ('Hình ảnh', 'Không gian immersive là phối cảnh. Màn hình dịch vụ, bảng phạm vi sử dụng và bảng tính nguồn thu là minh hoạ.')]
+  ('Hiện vật, hình ảnh', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia; hoa văn cần chuyên môn duyệt. Không gian immersive, màn hình dịch vụ, bảng tính: minh hoạ.')]
 S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Doanh thu MU:DS, khảo sát ArtLens và mốc mở phòng số ở Seoul, phần lớn số liệu ở trang 9 và 10 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
 
 SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'doi-tuong'}, 's3': {'description': P3, 'start': 'giai-phap'}}
