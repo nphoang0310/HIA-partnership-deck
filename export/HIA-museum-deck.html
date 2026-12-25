@@ -754,13 +754,13 @@ section.night .tag-mh, section.dark .tag-mh { color: var(--on-dark-2); border-co
 <div class="nt-row"><div class="nt-rh"><p>Giá bán một sản phẩm</p><p class="v" data-nt="pv">250.000 đ</p></div><div class="nt-tr" data-nt="p"><div class="t"></div><div class="f" style="width:142px"></div><div class="b" style="left:142px"></div></div></div>
 <div class="nt-row"><div class="nt-rh"><p>Số lượng bán trong năm</p><p class="v" data-nt="qv">5.000 sản phẩm</p></div><div class="nt-tr" data-nt="q"><div class="t"></div><div class="f" style="width:155px"></div><div class="b" style="left:155px"></div></div></div>
 <p class="nt-nt">Tính theo mức đề xuất 5% doanh thu thuần, giả định doanh thu thuần bằng giá bán nhân số lượng. Ví dụ minh hoạ, không phải cam kết doanh thu. Tỷ lệ chính thức chốt trong hợp đồng.</p></div>
-<div class="nt-ve rise" style="--i:3" data-artifact="https://claude.ai/artifact/GZCQgjy5qS4QQWf4siegMp" data-live><p class="k"><a href="https://claude.ai/artifact/GZCQgjy5qS4QQWf4siegMp">Bảo tàng nhận trong năm (giả định)</a></p><p class="nt-big">900 <span>triệu đồng</span></p>
+<div class="nt-ve rise" style="--i:3" data-artifact="https://claude.ai/artifact/GZCQgjy5qS4QQWf4siegMp" data-live><p class="k"><a href="https://claude.ai/artifact/GZCQgjy5qS4QQWf4siegMp">Bảo tàng nhận 50% lợi nhuận (giả định)</a></p><p class="nt-big">600 <span>triệu đồng</span></p>
 <div class="nt-rh"><p>Giá vé một lượt</p><p class="v">150.000 đ</p></div>
 <div class="nt-rh"><p>Lượt khách trong năm</p><p class="v">20.000 lượt</p></div>
-<div class="nt-rh"><p>Tổng doanh thu vé</p><p class="v">3 tỷ đồng</p></div>
-<div class="nt-rh"><p>Tỷ lệ chia</p><p class="v">Bảo tàng 30%, HIA 70%</p></div>
-<div class="nt-rh"><p>Phần của HIA</p><p class="v">2,1 tỷ đồng</p></div>
-<p class="nt-nt">Phần của HIA dùng cho nội dung, thiết bị và vận hành. Giá vé tham chiếu tour đêm ở Bảo tàng Chứng tích Chiến tranh; lượt khách, tỷ lệ chia là giả định, không phải cam kết.</p></div>
+<div class="nt-rh"><p>Doanh thu vé</p><p class="v">3 tỷ đồng</p></div>
+<div class="nt-rh"><p>Chi phí nội dung, thiết bị, vận hành</p><p class="v">60% doanh thu</p></div>
+<div class="nt-rh"><p>Lợi nhuận chia đôi</p><p class="v">1,2 tỷ đồng</p></div>
+<p class="nt-nt">Lợi nhuận là doanh thu vé trừ chi phí, hai bên chia đều 50/50. Giá vé tham chiếu tour đêm ở Bảo tàng Chứng tích Chiến tranh; lượt khách, chi phí là giả định, chưa trừ thuế, không phải cam kết.</p></div>
 <p class="nt-b rise" style="--i:4;left:128px"><b>Cửa hàng tại bảo tàng:</b> lợi nhuận bán lẻ, thoả thuận riêng</p>
 <p class="nt-b rise" style="--i:5;left:928px"><b>Đối soát:</b> mỗi sản phẩm một mã QR/NFC, báo cáo định kỳ</p>
 <div class="sn" aria-label="Phần 3: Giải pháp của HIA"><p class="">1</p><p class="">2</p><p class="on">3</p></div>
@@ -922,10 +922,10 @@ const pz=$('.pz');let ang,first=true;[480,324,194].forEach((d,i)=>{const b=docum
 const turn=()=>{[...pz.children].forEach((b,i)=>b.style.transform=`rotate(${ang[i]}deg)`);$('#pz-t').innerHTML=ang.every(a=>(a-ang[0])%360===0)?'<b>Hoa văn đã khớp!</b>Câu hỏi tiếp theo: vành nào có nhà sàn và người giã gạo?':'<b>Ghép hoa văn</b>Bấm từng vòng để xoay cho tới khi hoa văn thẳng hàng.'};
 const mix=()=>{const r=()=>45*(1+Math.floor(Math.random()*7));ang=first?[0,135,225]:[0,r(),r()];first=false;turn()};$('#pz-n').onclick=mix;mix();
 R.addEventListener('dragstart',e=>e.preventDefault());go(0);return{go}}
-/* Bảng tính doanh thu và chia doanh thu của trải nghiệm tương tác. Khung 864 x 572 trở lên, dùng chung cho bản tương tác và bản nhúng. */
+/* Bảng tính doanh thu và chia đều lợi nhuận 50/50 của trải nghiệm tương tác. Khung 864 x 572 trở lên, dùng chung cho bản tương tác và bản nhúng. */
 function tinhVe(root){
 const R=root.attachShadow({mode:'open'}),$=q=>R.querySelector(q),F=[
-['gia','Giá vé một lượt',50000,500000,10000,150000],['kh','Lượt khách trong năm',2000,100000,1000,20000],['tl','Tỷ lệ chia doanh thu',10,70,5,30]];
+['gia','Giá vé một lượt',50000,500000,10000,150000],['kh','Lượt khách trong năm',2000,100000,1000,20000],['cp','Chi phí nội dung, thiết bị, vận hành',30,90,5,60]];
 R.innerHTML=`<style>
 *{box-sizing:border-box;margin:0}
 .w{width:864px;height:100%;display:grid;align-content:center;padding:0 44px;color:#EAD9C6;font:400 24px/1.35 'Be Vietnam Pro',Arial,sans-serif}
@@ -941,12 +941,12 @@ input::-moz-range-track{height:8px;border-radius:9px;background:linear-gradient(
 input::-moz-range-thumb{width:32px;height:32px;border:0;border-radius:50%;background:#F3D27A}
 input:focus-visible{outline:2px solid #F3D27A;outline-offset:2px;border-radius:8px}
 .n{margin-top:12px;padding-top:12px;border-top:1px solid rgba(243,210,122,.35);font-size:24px;line-height:1.34;color:#D9B79A}
-</style><div class="w"><div class="f"><div><p>Bảo tàng nhận trong năm (giả định)</p><p class="big" id="bt" aria-live="polite"></p></div><div class="s"><p>Tổng doanh thu vé<b id="dt"></b></p><p>Phần của HIA<b id="ha"></b></p></div></div>
+</style><div class="w"><div class="f"><div><p>Bảo tàng nhận 50% lợi nhuận (giả định)</p><p class="big" id="bt" aria-live="polite"></p></div><div class="s"><p>Doanh thu vé<b id="dt"></b></p><p>Lợi nhuận chia đôi<b id="ln"></b></p></div></div>
 ${F.map(([i,l,a,b,s,v])=>`<div class="r"><label for="${i}">${l}<output id="${i}-v" for="${i}"></output></label><input id="${i}" type="range" min="${a}" max="${b}" step="${s}" value="${v}"></div>`).join('')}
-<p class="n">Phần của HIA dùng cho nội dung, thiết bị và vận hành. Giá vé tham chiếu tour đêm ở Bảo tàng Chứng tích Chiến tranh; lượt khách, tỷ lệ chia là giả định, chưa trừ thuế, không phải cam kết.</p></div>`;
+<p class="n">Lợi nhuận là doanh thu vé trừ chi phí, hai bên chia đều 50/50. Giá vé tham chiếu tour đêm ở Bảo tàng Chứng tích Chiến tranh; lượt khách, chi phí là giả định, chưa trừ thuế, không phải cam kết.</p></div>`;
 const vn=n=>n.toLocaleString('vi-VN'),tien=t=>t>=1e9?[(t/1e9).toLocaleString('vi-VN',{maximumFractionDigits:2}),'tỷ đồng']:[(t/1e6).toLocaleString('vi-VN',{maximumFractionDigits:t<1e8?1:0}),'triệu đồng'];
-const tinh=()=>{const [g,k,l]=F.map(f=>+$('#'+f[0]).value),t=g*k,b=tien(t*l/100);$('#bt').innerHTML=`${b[0]} <small>${b[1]}</small>`;$('#dt').textContent=tien(t).join(' ');$('#ha').textContent=tien(t*(100-l)/100).join(' ');
-$('#gia-v').textContent=vn(g)+' đ';$('#kh-v').textContent=vn(k)+' lượt';$('#tl-v').textContent=`Bảo tàng ${l}%, HIA ${100-l}%`;
+const tinh=()=>{const [g,k,c]=F.map(f=>+$('#'+f[0]).value),t=g*k,l=t*(100-c)/100,b=tien(l/2);$('#bt').innerHTML=`${b[0]} <small>${b[1]}</small>`;$('#dt').textContent=tien(t).join(' ');$('#ln').textContent=tien(l).join(' ');
+$('#gia-v').textContent=vn(g)+' đ';$('#kh-v').textContent=vn(k)+' lượt';$('#cp-v').textContent=`${c}% doanh thu`;
 for(const [i] of F){const e=$('#'+i);e.style.setProperty('--p',(e.value-e.min)/(e.max-e.min)*100+'%');e.setAttribute('aria-valuetext',$(`#${i}-v`).textContent)}};
 R.addEventListener('input',tinh);
 /* phím mũi tên chỉ kéo thanh, không chuyển slide */
