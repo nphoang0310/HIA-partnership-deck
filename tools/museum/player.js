@@ -5,7 +5,7 @@ $('b-toc').textContent=`${i+1} / ${S.length}`;$('b-prev').disabled=i===0;$('b-ne
 document.dispatchEvent(new CustomEvent('slide',{detail:S[i].id}))};
 const go=n=>{n=typeof n==='string'?S.findIndex(s=>s.id===n):n;if(n<0||n>=S.length||n===i)return;i=n;show()};
 window.deckGo=go;
-S.forEach((s,n)=>{const b=document.createElement('button');b.type='button';const h=s.querySelector('h1,h2');b.innerHTML=`<span>${n+1}</span>${h.innerText.replace(/\s+/g,' ')}`;b.onclick=()=>{toc.close();go(n)};toc.append(b)});
+S.forEach((s,n)=>{const b=document.createElement('button');b.type='button';const h=s.querySelector('h1,h2')||s.querySelector('.kicker');b.innerHTML=`<span>${n+1}</span>${h.textContent.replace(/\s+/g,' ')}`;b.onclick=()=>{toc.close();go(n)};toc.append(b)});
 $('b-prev').onclick=()=>go(i-1);$('b-next').onclick=()=>go(i+1);
 $('b-toc').onclick=()=>{[...toc.children].forEach((b,n)=>b.setAttribute('aria-current',n===i));toc.showModal();toc.children[i].focus()};
 toc.addEventListener('click',e=>{if(e.target===toc)toc.close()});

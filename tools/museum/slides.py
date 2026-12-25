@@ -41,13 +41,13 @@ SLIDES.append(('muc-luc', f'''<section id="muc-luc" class="alt" lang="vi" data-t
 <div class="ml" style="top:360px">
 <div class="ml-row rise" style="--i:2" data-go="gioi-thieu"><p class="n">01</p><p class="t">{P1}</p><p class="r">Trang 3–5</p></div>
 <div class="ml-row rise" style="--i:3" data-go="doi-tuong"><p class="n">02</p><p class="t">{P2}</p><p class="r">Trang 6–10</p></div>
-<div class="ml-on rise" style="--i:4"><div class="ml-row on" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 11–22</p></div>
+<div class="ml-on rise" style="--i:4"><div class="ml-row on" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 11–23</p></div>
 <div class="ml-sub" data-go="quy-trinh"><p class="t">Số hoá &amp; khai thác hiện vật</p><p class="r">Trang 12–15</p></div>
-<div class="ml-sub" data-go="cham-hien-vat"><p class="t">Trải nghiệm immersive</p><p class="r">Trang 16–20</p></div></div>
+<div class="ml-sub" data-go="kha-thi"><p class="t">Trải nghiệm immersive</p><p class="r">Trang 16–21</p></div></div>
 </div>
 {MK}
 <div class="foot"><img src="{{{{logo-red}}}}" alt="Logo HIA"><p class="pg"></p></div>
-<aside>Tài liệu có ba phần. Một, giới thiệu HIA. Hai, cơ hội và thách thức của bảo tàng khi đổi mới trải nghiệm. Ba, phần chính: giải pháp của HIA, gồm hai mảng. Mảng thứ nhất là số hoá và khai thác hiện vật: quy trình, quyền của bảo tàng và nguồn thu. Mảng thứ hai là trải nghiệm immersive: trình diễn trên hiện vật, dịch vụ, hành trình tham quan và cách triển khai. Phần này khép lại bằng phương án hợp tác và lời mời. Trang cuối là nguồn số liệu.</aside>
+<aside>Tài liệu có ba phần. Một, giới thiệu HIA. Hai, cơ hội và thách thức của bảo tàng khi đổi mới trải nghiệm. Ba, phần chính: giải pháp của HIA, gồm hai mảng. Mảng thứ nhất là số hoá và khai thác hiện vật: quy trình, IP Hub, quyền của bảo tàng và nguồn thu. Mảng thứ hai là trải nghiệm immersive: các mô hình khả thi, trình diễn trên hiện vật, dịch vụ, hành trình tham quan và cách triển khai. Phần này khép lại bằng phương án hợp tác và lời mời. Trang cuối là nguồn số liệu.</aside>
 </section>
 '''))
 
@@ -284,9 +284,26 @@ def qt():
             k += 1; out = i == m; ww = 190 if out else round(w) - 6; cx = 1697 if out else 302 + w*(i+.5); ink = '#591B0E' if a == 'b' else '#F7F3EA'
             o += f'<div class="qt-s {a}{" out" if out else ""} rise" data-who="{a}" style="--i:{k+2};left:{round(cx-ww/2)}px;top:{y}px;width:{ww}px"><div class="ic"><svg width="44" height="44" viewBox="0 0 96 96" data-alt="{WHO[a]}"><g fill="none" stroke="{ink}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">{IC[c]}</g></svg></div><p>{t}</p></div>'
     return o
-S('quy-trinh', '', 3, 'Quy trình làm việc', 'Từ thoả thuận đến kho dữ liệu, <i>ai làm việc gì</i>',
-  '<div class="ht-who qt-l rise" style="--i:2"><p class="ht-lab">Bên thực hiện:</p>' + ''.join(f'<div class="ht-w {a}" data-qt="{a}"><div class="sw"></div><p>{WHO[a]}</p></div>' for a in 'vbh') + '</div>' + qt(),
-  'Quy trình ba giai đoạn, đọc từ trái sang phải, hết hàng thì theo đường nối xuống hàng dưới. Chọn lọc: từ thoả thuận hợp tác đến danh sách cần số hoá. Chuẩn bị: từ yêu cầu kỹ thuật đến khi đơn vị quản lý di sản duyệt và hiện vật sẵn sàng. Số hoá: từ tiếp nhận hiện vật đến kho dữ liệu gốc. Bảo tàng rà soát, duyệt kế hoạch, nghiệm thu và ký số hồ sơ. Trong bản tương tác, bấm tên từng bên để làm nổi phần việc của bên đó. Đây là quy trình chi tiết cho phần chọn hiện vật và số hoá, nằm trong năm bước triển khai ở trang trước.')
+S('quy-trinh', '', 3, 'Quy trình số hoá hiện vật', '@@',
+  '<div class="ht-who qt-l rise" style="--i:2;top:218px"><p class="ht-lab">Bên thực hiện:</p>' + ''.join(f'<div class="ht-w {a}" data-qt="{a}"><div class="sw"></div><p>{WHO[a]}</p></div>' for a in 'vbh') + '</div>' + qt(),
+  'Quy trình ba giai đoạn, đọc từ trái sang phải, hết hàng thì theo đường nối xuống hàng dưới. Chọn lọc: từ thoả thuận hợp tác đến danh sách cần số hoá. Chuẩn bị: từ yêu cầu kỹ thuật đến khi đơn vị quản lý di sản duyệt và hiện vật sẵn sàng. Số hoá: từ tiếp nhận hiện vật đến kho dữ liệu gốc. Bảo tàng rà soát, duyệt kế hoạch, nghiệm thu và ký số hồ sơ. Trong bản tương tác, bấm tên từng bên để làm nổi phần việc của bên đó. Đây là quy trình chi tiết cho phần chọn hiện vật và số hoá, nằm trong năm bước triển khai ở trang 21.')
+
+# người dùng bỏ tiêu đề lớn của trang này trong Slides
+SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<h2 class="title rise" style="--i:1">@@</h2>\n', ''))
+assert '@@' not in SLIDES[-1][1]
+
+# ---------- 18b. IP Hub ----------
+def ihi(d, c='#F3D27A'): return f'<svg width="44" height="44" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="{c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">{d}</g></svg>'
+S('ip-hub', 'dark', 3, 'HIA IP Hub', 'Sau số hoá, dữ liệu <i>được đưa lên IP Hub</i>',
+  '''<svg style="position:absolute;left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080" data-alt="decorative"><g fill="none" stroke="#C98A1F" stroke-width="3"><path d="M448 535 H512"/><path d="M1260 535 H1300 M1300 410 V660 M1300 410 H1324 M1300 660 H1324"/><path d="M1567 772 V806"/><path d="M288 806 V790"/></g><g fill="#C98A1F"><path d="M508 523 L528 535 L508 547 Z"/><path d="M1320 398 L1340 410 L1320 422 Z"/><path d="M1320 648 L1340 660 L1320 672 Z"/><path d="M276 792 L288 772 L300 792 Z"/></g></svg>
+<div class="iu-a rise" style="--i:2"><p class="k">Từ bảo tàng</p><h3>Kho dữ liệu gốc</h3><div class="iu-ls">''' + ''.join(f'<p>{t}</p>' for t in ['Mô hình 3D', 'Ảnh độ nét cao', 'Hoạ tiết vector', 'Video tư liệu', 'Hồ sơ hiện vật']) + '''</div><p class="nt">Bảo tàng chọn phần được đưa lên Hub.</p></div>
+<div class="iu-h rise" style="--i:3"><div class="iu-w"><div class="iu-bar"><div></div><div></div><div></div><p>merch.vtc.vn/ip-hub</p></div><div class="iu-im"><img src="{{hub}}" alt="Trang chủ HIA IP Hub với ô tìm kiếm dữ liệu di sản"></div></div>
+<div class="iu-f">''' + ''.join(f'<div>{ihi(d)}<p>{t}</p></div>' for d, t in [(IC['soi'], 'Tra cứu theo hiện vật, chủ đề'), (IC['duyet'], 'Mỗi tệp ghi rõ phạm vi sử dụng'), (IC['nt'], 'Hồ sơ nguồn gốc đã thẩm định')]) + '''</div></div>
+''' + ''.join(f'<div class="iu-u rise" style="--i:{i+4};top:{300+i*247}px"><h3>{h}</h3><p class="d">{d}</p><p class="o">{o}</p></div>' for i, (h, d, o) in enumerate([
+  ('Nhà thiết kế', 'Tìm hiện vật, đọc hồ sơ, tải dữ liệu đúng phạm vi cho phép.', 'Đăng thiết kế đã thẩm định'),
+  ('Đơn vị sản xuất', 'Tìm thiết kế đã thẩm định, gửi đề nghị hợp tác và cấp phép.', 'Làm sản phẩm có tem truy xuất')])) + '''
+<div class="iu-b rise" style="--i:6"><p class="k">Trở lại bảo tàng</p><p>Duyệt mẫu trước sản xuất</p><p>Phí bản quyền từ sản phẩm</p><p>Báo cáo đối soát định kỳ</p></div>''',
+  'Trang này trả lời câu hỏi: sau khi số hoá, dữ liệu đi về đâu. Đọc từ trái sang phải. Kho dữ liệu gốc là điểm cuối của quy trình ở trang trước; bảo tàng chọn phần dữ liệu được đưa lên HIA IP Hub. Trên Hub, mỗi tệp ghi rõ phạm vi sử dụng và đi kèm hồ sơ nguồn gốc. Nhà thiết kế tìm hiện vật, đọc hồ sơ, tải dữ liệu trong phạm vi được cấp quyền, rồi đưa thiết kế đã thẩm định lên Hub. Đơn vị sản xuất tìm thiết kế ở đó, gửi đề nghị hợp tác và cấp phép, sau đó làm sản phẩm có tem truy xuất. Hàng dưới là phần quay về bảo tàng: duyệt mẫu, phí bản quyền, báo cáo đối soát. Ảnh giữa là giao diện bản demo. Nguyên tắc về quyền ở trang sau.', 'Giao diện IP Hub trong ảnh là bản demo')
 
 # ---------- 19. Quyền ----------
 QH = [('Trưng bày tương tác tại bảo tàng', 'Phòng immersive, bàn chạm, AR', True), ('Giáo dục, nghiên cứu', 'Phi thương mại, ghi nguồn', True), ('Thiết kế sản phẩm', 'Từng mẫu cần bảo tàng duyệt', True), ('Bên thứ ba quảng cáo', 'Xét riêng từng đề nghị', False)]
@@ -358,10 +375,10 @@ NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
   ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
   ('Hình ảnh', 'Không gian immersive là phối cảnh. Màn hình dịch vụ, bảng phạm vi sử dụng và bảng tính nguồn thu là minh hoạ.')]
-S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Phần lớn số liệu ở trang 8, 9 và 14 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
+S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Phần lớn số liệu ở trang 8, 9 và 16 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
 
 # thứ tự trang theo bản người dùng đã xếp trong Slides
-ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh quyen kha-thi nguon-thu cham-hien-vat dich-vu hanh-trinh phong-immersive trien-khai phuong-an loi-moi nguon'.split()
+ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh ip-hub quyen nguon-thu kha-thi cham-hien-vat dich-vu hanh-trinh phong-immersive trien-khai phuong-an loi-moi nguon'.split()
 assert sorted(ORDER) == sorted(i for i, _ in SLIDES)
 SLIDES.sort(key=lambda x: ORDER.index(x[0]))
 SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'doi-tuong'}, 's3': {'description': P3, 'start': 'giai-phap'}}

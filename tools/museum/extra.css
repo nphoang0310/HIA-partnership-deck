@@ -263,3 +263,28 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .ml-sub { display: grid; grid-template-columns: 1fr 260px; align-items: center; height: 72px; margin: 0 36px 0 256px; border-top: 1px solid rgba(243,210,122,0.35); }
 .ml-sub .t { font-size: 32px; line-height: 1.2; font-weight: 600; color: var(--champagne); }
 .ml-sub .r { font-size: 26px; font-weight: 600; text-align: right; color: var(--on-dark); }
+
+/* ip-hub: dữ liệu đi từ bảo tàng qua Hub đến nhà thiết kế, đơn vị sản xuất rồi trở lại */
+.iu-a { position: absolute; left: 128px; top: 300px; width: 320px; height: 470px; box-sizing: border-box; padding: 26px 28px; border-radius: 16px; background: var(--gold-light); display: flex; flex-direction: column; }
+.iu-a .k { font-size: 24px; font-weight: 600; color: #591B0E; }
+.iu-a h3 { font-size: 32px; line-height: 1.2; font-weight: 700; color: #3A1208; margin-top: 2px; }
+.iu-ls { margin-top: 14px; }
+.iu-ls p { font-size: 25px; line-height: 1.2; padding: 8px 0; color: #3A1208; border-top: 1px solid rgba(89,27,14,0.3); }
+.iu-a .nt { margin-top: auto; font-size: 24px; line-height: 1.3; font-weight: 600; color: #591B0E; }
+.iu-h { position: absolute; left: 530px; top: 300px; width: 730px; height: 470px; }
+.iu-w { border-radius: 14px; overflow: hidden; border: 2px solid var(--gold-light); box-sizing: border-box; }
+.iu-bar { height: 44px; padding: 0 18px; display: flex; align-items: center; gap: 9px; background: #3A1208; }
+.iu-bar div { width: 12px; height: 12px; border-radius: 50%; background: var(--gold); }
+.iu-bar p { margin-left: 12px; font-size: 24px; line-height: 1.2; color: var(--on-dark); }
+.iu-im { height: 277px; overflow: hidden; }
+.iu-im img { width: 726px; height: 454px; display: block; }
+.iu-f { display: grid; grid-template-columns: 1fr 1fr 1fr; column-gap: 20px; margin-top: 20px; }
+.iu-f div { display: grid; grid-template-columns: 44px 1fr; column-gap: 12px; align-items: start; }
+.iu-f p { font-size: 24px; line-height: 1.28; font-weight: 600; color: var(--paper); }
+.iu-u { position: absolute; left: 1342px; width: 450px; height: 223px; box-sizing: border-box; padding: 20px 26px; border-radius: 16px; background: rgba(243,210,122,0.1); border: 1px solid rgba(243,210,122,0.45); display: flex; flex-direction: column; }
+.iu-u h3 { font-size: 32px; line-height: 1.2; font-weight: 700; color: var(--champagne); }
+.iu-u .d { font-size: 24px; line-height: 1.34; color: var(--on-dark); margin-top: 6px; }
+.iu-u .o { margin-top: auto; padding-top: 10px; border-top: 1px solid rgba(243,210,122,0.35); font-size: 24px; line-height: 1.25; font-weight: 700; color: var(--paper); }
+.iu-b { position: absolute; left: 128px; top: 806px; width: 1664px; height: 92px; box-sizing: border-box; padding: 0 30px; border-radius: 14px; border: 2px solid var(--gold); display: grid; grid-template-columns: 300px 1fr 1fr 1fr; column-gap: 24px; align-items: center; }
+.iu-b p { font-size: 25px; line-height: 1.28; color: var(--paper); }
+.iu-b .k { font-size: 28px; font-weight: 700; color: var(--champagne); }
