@@ -311,10 +311,10 @@ S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Quyền của mỗi bên đối
 HS = [('cot', 'Tiết kiệm chi phí', 'Không phải tự xây và vận hành một website bán hàng riêng.'),
   ('bang', 'Sẵn công cụ', 'Có gian hàng, giỏ hàng, trang sản phẩm kèm câu chuyện hiện vật.'),
   ('duyet', 'Đối soát minh bạch', 'Mỗi sản phẩm một mã QR/NFC, báo cáo doanh thu hằng quý.')]
-S('hia-store', '', 3, 'HIA Store', 'Chưa có shop online, <i>bán ngay trên HIA Store</i>',
-  '''<div class="hs-w rise" style="--i:2"><div class="hs-bar"><div></div><div></div><div></div><p>HIA Store: nền tảng merch di sản</p></div><div class="hs-im"><img src="{{store}}" alt="Trang chủ HIA Store, bản demo"></div></div>
+S('hia-store', '', 3, 'HIA Store', 'Nền tảng shop online tích hợp cho Bảo tàng&nbsp;',
+  '''<div class="hs-w rise" style="--i:2"><div class="hs-bar"><div></div><div></div><div></div><p>HIA Store: nền tảng merch di sản</p></div><div class="hs-im"><img src="{{store2}}" alt="Trang chủ HIA Store, bản demo"></div></div>
 <div class="hs-l">''' + ''.join(f'<div class="hs-p rise" style="--i:{i+3}"><div class="ic">{ihi(IC[k], "#F7F3EA")}</div><div><h3>{h}</h3><p class="d">{d}</p></div></div>' for i, (k, h, d) in enumerate(HS)) + '</div>',
-  'Trang này dành cho bảo tàng chưa có kênh bán hàng trực tuyến. Thay vì tự xây website, bảo tàng đưa sản phẩm lên HIA Store, nền tảng bán sản phẩm di sản của HIA. Ba lợi ích: tiết kiệm chi phí, dùng ngay công cụ có sẵn, đối soát minh bạch qua mã trên từng sản phẩm và báo cáo hằng quý. Ảnh là giao diện bản demo. Nếu được hỏi về phí mở gian hàng hoặc tỷ lệ chia, trả lời rằng hai bên thống nhất trong hợp đồng.', 'Giao diện HIA Store trong ảnh là bản demo')
+  'Trang này dành cho bảo tàng chưa có kênh bán hàng trực tuyến. Thay vì tự xây website, bảo tàng đưa sản phẩm lên HIA Store, nền tảng bán sản phẩm di sản của HIA. Ba lợi ích: tiết kiệm chi phí, dùng ngay công cụ có sẵn, đối soát minh bạch qua mã trên từng sản phẩm và báo cáo hằng quý. Ảnh là giao diện bản demo. Nếu được hỏi về phí mở gian hàng hoặc tỷ lệ chia, trả lời rằng hai bên thống nhất trong hợp đồng.')
 
 # ---------- 17. Nguồn thu ----------
 TINHVE = 'https://claude.ai/artifact/GZCQgjy5qS4QQWf4siegMp'  # tools/museum/tinh-ve.html, nhúng trong trang
