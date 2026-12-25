@@ -42,8 +42,8 @@ SLIDES.append(('muc-luc', f'''<section id="muc-luc" class="alt" lang="vi" data-t
 <div class="ml-row rise" style="--i:2" data-go="gioi-thieu"><p class="n">01</p><p class="t">{P1}</p><p class="r">Trang 3–5</p></div>
 <div class="ml-row rise" style="--i:3" data-go="doi-tuong"><p class="n">02</p><p class="t">{P2}</p><p class="r">Trang 6–10</p></div>
 <div class="ml-on rise" style="--i:4"><div class="ml-row on" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 11–23</p></div>
-<div class="ml-sub" data-go="quy-trinh"><p class="t">Số hoá &amp; khai thác hiện vật</p><p class="r">Trang 12–15</p></div>
-<div class="ml-sub" data-go="kha-thi"><p class="t">Trải nghiệm immersive</p><p class="r">Trang 16–21</p></div></div>
+<div class="ml-sub" data-go="quy-trinh"><p class="t">Số hoá &amp; khai thác hiện vật</p><p class="r">Trang 12–14</p></div>
+<div class="ml-sub" data-go="kha-thi"><p class="t">Trải nghiệm immersive</p><p class="r">Trang 15–20</p></div></div>
 </div>
 {MK}
 <div class="foot"><img src="{{{{logo-red}}}}" alt="Logo HIA"><p class="pg"></p></div>
@@ -286,7 +286,7 @@ def qt():
     return o
 S('quy-trinh', '', 3, 'Quy trình số hoá hiện vật', '@@',
   '<div class="ht-who qt-l rise" style="--i:2;top:218px"><p class="ht-lab">Bên thực hiện:</p>' + ''.join(f'<div class="ht-w {a}" data-qt="{a}"><div class="sw"></div><p>{WHO[a]}</p></div>' for a in 'vbh') + '</div>' + qt(),
-  'Quy trình ba giai đoạn, đọc từ trái sang phải, hết hàng thì theo đường nối xuống hàng dưới. Chọn lọc: từ thoả thuận hợp tác đến danh sách cần số hoá. Chuẩn bị: từ yêu cầu kỹ thuật đến khi đơn vị quản lý di sản duyệt và hiện vật sẵn sàng. Số hoá: từ tiếp nhận hiện vật đến kho dữ liệu gốc. Bảo tàng rà soát, duyệt kế hoạch, nghiệm thu và ký số hồ sơ. Trong bản tương tác, bấm tên từng bên để làm nổi phần việc của bên đó. Đây là quy trình chi tiết cho phần chọn hiện vật và số hoá, nằm trong năm bước triển khai ở trang 21.')
+  'Quy trình ba giai đoạn, đọc từ trái sang phải, hết hàng thì theo đường nối xuống hàng dưới. Chọn lọc: từ thoả thuận hợp tác đến danh sách cần số hoá. Chuẩn bị: từ yêu cầu kỹ thuật đến khi đơn vị quản lý di sản duyệt và hiện vật sẵn sàng. Số hoá: từ tiếp nhận hiện vật đến kho dữ liệu gốc. Bảo tàng rà soát, duyệt kế hoạch, nghiệm thu và ký số hồ sơ. Trong bản tương tác, bấm tên từng bên để làm nổi phần việc của bên đó. Đây là quy trình chi tiết cho phần chọn hiện vật và số hoá, nằm trong năm bước triển khai ở trang 20.')
 
 # người dùng bỏ tiêu đề lớn của trang này trong Slides
 SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<h2 class="title rise" style="--i:1">@@</h2>\n', ''))
@@ -310,16 +310,14 @@ QH = [('Tài liệu gốc', 'Hiện vật và hồ sơ gắn với hiện vật'
   ('Dữ liệu số hoá', 'Ảnh chụp, file quét 3D nguyên bản', 'Đồng sở hữu', 'Bảo tàng là chủ quản'),
   ('Dữ liệu chuẩn hoá', 'Đã làm sạch, phân loại, bổ sung', 'Đồng sở hữu', 'Bảo tàng và HIA'),
   ('Dữ liệu sáng tạo', 'Thiết kế lấy cảm hứng từ dữ liệu gốc', 'Đơn vị thiết kế', 'Với phần tự sáng tạo')]
-S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Quyền với dữ liệu <i>được phân định theo từng lớp</i>',
+S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Quyền của mỗi bên đối với từng lớp dữ liệu',
   '''<div class="qh-win rise" style="--i:2"><div class="qh-bar"><p>Bốn lớp dữ liệu</p><p class="r">Quyền sở hữu, quản lý</p></div>
-<div class="qh-r">''' + ''.join(f'<div class="qh-t{" on" if i == 0 else ""}" data-qh="{i}"><div><h3>{h}</h3><p class="d">{d}</p></div><div class="w"><p class="o">{o}</p><p class="d">{m}</p></div></div>' for i, (h, d, o, m) in enumerate(QH)) + '''</div>
+<div class="qh-r">''' + ''.join(f'<div class="qh-t{" on" if i == 0 else ""}" data-qh="{i}"><h3>{h}</h3><p class="d">{d}</p><p class="o">{o}</p><p class="d">{m}</p></div>' for i, (h, d, o, m) in enumerate(QH)) + '''</div>
 <p class="qh-out" data-qh-out="1">Quyền sở hữu và quản lý hiện vật không thay đổi trong suốt quá trình hợp tác.</p></div>
 <div class="qh-l">''' + ''.join(f'<div class="qh-p rise" style="--i:{i+3}"><p class="n">{i+1}</p><div><h3>{h}</h3><p class="d">{d}</p></div></div>' for i, (h, d) in enumerate([
   ('Thống nhất danh mục trước khi khai thác', 'Biên bản đồng thuận ghi rõ từng hiện vật, loại dữ liệu, mục đích, phạm vi và thời hạn.'),
-  ('Bảo tàng duyệt bên nhận dữ liệu', 'HIA chỉ chia sẻ dữ liệu khi có văn bản đồng ý, hoặc theo biên bản đồng thuận.'),
-  ('Thẩm định trước khi công bố', 'Lãnh đạo bảo tàng làm Chủ tịch Hội đồng thẩm định nội dung lịch sử, văn hoá.'),
   ('HIA chi trả kinh phí xây dựng dữ liệu', 'Bảo tàng không phải hoàn trả kinh phí này. Doanh thu sản phẩm được đối soát hằng quý.')])) + '</div>',
-  'Trang này trả lời câu hỏi bảo tàng thường đặt ra đầu tiên: dữ liệu số hoá thuộc về ai. Bảng bên trái chia dữ liệu thành bốn lớp. Tài liệu gốc thuộc sở hữu toàn dân, do bảo tàng quản lý, và không thay đổi khi hợp tác. Dữ liệu số hoá là ảnh và file 3D nguyên bản: hai bên đồng sở hữu, bảo tàng là chủ quản, HIA bàn giao đầy đủ và được giữ bản sao để phát triển sản phẩm trong danh mục đã thống nhất. Dữ liệu chuẩn hoá do hai bên đồng sở hữu; bảo tàng nhận bản sao để lưu trữ, nghiên cứu, quản lý. Dữ liệu sáng tạo thuộc đơn vị thiết kế, chỉ với phần do đơn vị đó sáng tạo. Bên phải là bốn nguyên tắc vận hành. Hai bên cùng thống nhất danh mục hiện vật trước khi khai thác. HIA không tự chuyển dữ liệu cho bên thứ ba. Đối tác thiết kế, sản xuất được nhận dữ liệu khi biên bản đồng thuận đã ghi rõ việc cho phép. Với các bên khác, HIA gửi hồ sơ đề nghị; bảo tàng trả lời bằng văn bản trong 10 ngày làm việc kể từ ngày nhận đủ hồ sơ, hết hạn mà chưa có văn bản thì coi là không đồng ý. Sản phẩm làm giống hiện vật phải có ít nhất một đặc điểm khác so với hiện vật, không dùng bản sao di vật, cổ vật, bảo vật quốc gia vì mục đích lợi nhuận. Đây là khung nguyên tắc đề xuất; điều khoản áp dụng theo thoả thuận ký với từng bảo tàng.', 'Khung nguyên tắc đề xuất, điều khoản cụ thể theo thoả thuận với từng bảo tàng', w=True)
+  'Trang này trả lời câu hỏi bảo tàng thường đặt ra đầu tiên: dữ liệu số hoá thuộc về ai. Bảng chia dữ liệu thành bốn lớp. Tài liệu gốc thuộc sở hữu toàn dân, do bảo tàng quản lý, và không thay đổi khi hợp tác. Dữ liệu số hoá là ảnh và file 3D nguyên bản: hai bên đồng sở hữu, bảo tàng là chủ quản, HIA bàn giao đầy đủ và được giữ bản sao để phát triển sản phẩm trong danh mục đã thống nhất. Dữ liệu chuẩn hoá do hai bên đồng sở hữu; bảo tàng nhận bản sao để lưu trữ, nghiên cứu, quản lý. Dữ liệu sáng tạo thuộc đơn vị thiết kế, chỉ với phần do đơn vị đó sáng tạo. Bên dưới là hai nguyên tắc vận hành. Hai bên cùng thống nhất danh mục hiện vật trước khi khai thác. HIA không tự chuyển dữ liệu cho bên thứ ba. Đối tác thiết kế, sản xuất được nhận dữ liệu khi biên bản đồng thuận đã ghi rõ việc cho phép. Với các bên khác, HIA gửi hồ sơ đề nghị; bảo tàng trả lời bằng văn bản trong 10 ngày làm việc kể từ ngày nhận đủ hồ sơ, hết hạn mà chưa có văn bản thì coi là không đồng ý. Sản phẩm làm giống hiện vật phải có ít nhất một đặc điểm khác so với hiện vật, không dùng bản sao di vật, cổ vật, bảo vật quốc gia vì mục đích lợi nhuận. Đây là khung nguyên tắc đề xuất; điều khoản áp dụng theo thoả thuận ký với từng bảo tàng.', 'Khung nguyên tắc đề xuất, điều khoản cụ thể theo thoả thuận với từng bảo tàng', w=True)
 
 # ---------- 17. Nguồn thu ----------
 S('nguon-thu', '', 3, 'Nguồn thu của bảo tàng', 'Giá trị hiện vật <i>quay về nuôi hoạt động bảo tàng</i>',
@@ -377,10 +375,10 @@ NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
   ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
   ('Hình ảnh', 'Không gian immersive là phối cảnh. Màn hình dịch vụ và bảng tính nguồn thu là minh hoạ.')]
-S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Phần lớn số liệu ở trang 8, 9 và 16 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
+S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Phần lớn số liệu ở trang 8, 9 và 15 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
 
 # thứ tự trang theo bản người dùng đã xếp trong Slides
-ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh ip-hub quyen nguon-thu kha-thi cham-hien-vat dich-vu hanh-trinh phong-immersive trien-khai phuong-an loi-moi nguon'.split()
+ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh ip-hub quyen kha-thi dich-vu cham-hien-vat hanh-trinh phong-immersive trien-khai nguon-thu phuong-an loi-moi nguon'.split()
 assert sorted(ORDER) == sorted(i for i, _ in SLIDES)
 SLIDES.sort(key=lambda x: ORDER.index(x[0]))
 SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'doi-tuong'}, 's3': {'description': P3, 'start': 'giai-phap'}}
