@@ -167,14 +167,14 @@ S('thach-thuc', 'alt', 2, 'Thách thức', 'Hai nhóm thách thức <i>của b�
   '', grid=True)
 
 # ---------- 10. Giải pháp ----------
-GP = [('Trải nghiệm tương tác và immersive', 'Thiết kế, sản xuất và lắp đặt phòng chiếu immersive, bàn chạm, AR, trò chơi khám phá, xây dựng từ chính hiện vật và hồ sơ khoa học của bảo tàng.'),
+GP = [('Trải nghiệm tương tác và immersive', 'Phòng chiếu, bàn chạm, AR và trò chơi xây dựng từ chính hiện vật. Vé trải nghiệm tạo thêm nguồn thu, thu hút công chúng đến với bảo tàng.'),
   ('Số hoá một lần, dùng nhiều lần', 'Bản quét 3D, ảnh và hoa văn vector dùng chung cho trưng bày, giáo dục, truyền thông và thiết kế sản phẩm.'),
   ('Nội dung được bảo tàng thẩm định', 'Kịch bản, hình ảnh phục dựng và lời thuyết minh chỉ công bố sau khi cán bộ chuyên môn của bảo tàng phê duyệt.'),
   ('Vận hành, bảo trì và đo lường', 'Đào tạo nhân sự tại chỗ, bảo trì thiết bị, làm mới nội dung theo mùa trưng bày, báo cáo mức độ tham gia của khách.'),
   ('Nguồn thu từ tài sản trí tuệ', 'Cấp quyền thiết kế sản phẩm qua HIA IP Hub, bán tại cửa hàng bảo tàng và HIA Store, đối soát bằng tem truy xuất.')]
 S('giai-phap', 'alt', 3, 'Giải pháp', '05 giải pháp của HIA&nbsp;',
-  '<div class="g5" style="top:300px;width:1580px">' + ''.join(f'<div class="g5-row rise" style="--i:{i+2};padding:16px 0 17px"><p class="n">0{i+1}</p><div class="g5-h"><h3>{h}</h3></div><p class="g5-d">{d}</p></div>' for i, (h, d) in enumerate(GP[k] for k in (1, 2, 4, 0, 3))) + '</div>',
-  'Năm giải pháp. Ba giải pháp đầu thuộc mảng số hoá và khai thác hiện vật, được trình bày ở các trang ngay sau đây. Giải pháp 4 là trọng tâm của lời mời này, trình bày kỹ ở mảng trải nghiệm immersive, từ trang 16. Giải pháp 5 bảo đảm trải nghiệm vận hành bền sau khi bàn giao.')
+  '<div class="g5" style="top:300px;width:1580px">' + ''.join(f'<div class="g5-row rise" style="--i:{i+2};padding:16px 0 17px;align-items:center"><p class="n">0{i+1}</p><div class="g5-h"><h3>{h}</h3></div><p class="g5-d">{d}</p></div>' for i, (h, d) in enumerate(GP[k] for k in (1, 4, 0, 2, 3))) + '</div>',
+  'Năm giải pháp. Hai giải pháp đầu thuộc mảng số hoá và khai thác hiện vật, được trình bày ở các trang ngay sau đây. Giải pháp 3 là trọng tâm của lời mời này, trình bày kỹ ở mảng trải nghiệm tương tác, từ trang 16. Giải pháp 4 áp dụng cho mọi nội dung trước khi công bố. Giải pháp 5 bảo đảm trải nghiệm vận hành bền sau khi bàn giao.')
 
 # ---------- 11. Dịch vụ ----------
 PHONG = 'https://claude.ai/artifact/AEEQ1r3WyFFMorQZnGFByS'  # tools/museum/phong-canh.html, nhúng trong trang
