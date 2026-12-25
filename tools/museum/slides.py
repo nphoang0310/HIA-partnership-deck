@@ -284,7 +284,7 @@ def ihi(d, c='#F3D27A'): return f'<svg width="44" height="44" viewBox="0 0 96 96
 S('ip-hub', 'dark', 3, 'HIA IP Hub', 'Sau số hoá, dữ liệu <i>được đưa lên IP Hub</i>',
   '''<svg style="position:absolute;left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080" data-alt="decorative"><g fill="none" stroke="#C98A1F" stroke-width="3"><path d="M448 535 H512"/><path d="M1260 535 H1300 M1300 410 V660 M1300 410 H1324 M1300 660 H1324"/><path d="M1567 772 V806"/><path d="M288 806 V790"/></g><g fill="#C98A1F"><path d="M508 523 L528 535 L508 547 Z"/><path d="M1320 398 L1340 410 L1320 422 Z"/><path d="M1320 648 L1340 660 L1320 672 Z"/><path d="M276 792 L288 772 L300 792 Z"/></g></svg>
 <div class="iu-a rise" style="--i:2"><p class="k">Từ bảo tàng</p><h3>Kho dữ liệu gốc</h3><div class="iu-ls">''' + ''.join(f'<p>{t}</p>' for t in ['Mô hình 3D', 'Ảnh độ nét cao', 'Hoạ tiết vector', 'Video tư liệu', 'Hồ sơ hiện vật']) + '''</div><p class="nt">Bảo tàng chọn phần được đưa lên Hub.</p></div>
-<div class="iu-h rise" style="--i:3"><div class="iu-w"><div class="iu-bar"><div></div><div></div><div></div><p>merch.vtc.vn/ip-hub</p></div><div class="iu-im"><img src="{{hub}}" alt="Trang chủ HIA IP Hub với ô tìm kiếm dữ liệu di sản"></div></div>
+<div class="iu-h rise" style="--i:3"><div class="iu-w"><div class="iu-bar"><div></div><div></div><div></div><p>merch.vtc.vn/ip-hub</p></div><div class="iu-im"><img src="{{hub2}}" alt="Trang chủ HIA IP Hub với ô tìm kiếm dữ liệu di sản"></div></div>
 <div class="iu-f">''' + ''.join(f'<div>{ihi(d)}<p>{t}</p></div>' for d, t in [(IC['soi'], 'Tra cứu theo hiện vật, chủ đề'), (IC['duyet'], 'Mỗi tệp ghi rõ phạm vi sử dụng'), (IC['nt'], 'Hồ sơ nguồn gốc đã thẩm định')]) + '''</div></div>
 ''' + ''.join(f'<div class="iu-u rise" style="--i:{i+4};top:{300+i*247}px"><h3>{h}</h3><p class="d">{d}</p><p class="o">{o}</p></div>' for i, (h, d, o) in enumerate([
   ('Nhà thiết kế', 'Tìm hiện vật, đọc hồ sơ, tải dữ liệu đúng phạm vi cho phép.', 'Đăng thiết kế đã thẩm định'),
@@ -391,7 +391,7 @@ NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14
   ('Thị trường Việt Nam', 'Cục Thống kê, 12/2026: khách quốc tế. BCG, dẫn trên CafeF, 10/2026: chi mua sắm. Khảo sát của HIA: Gen Z, giá quà lưu niệm.'),
   ('Mô hình immersive', 'Bảo tàng Nghệ thuật Cleveland, 5/2019. Euronews, 10/2022: game Father and Son. Newsis, 7/2022: phòng chiếu số Hàn Quốc. Việt Nam: Báo Văn hóa, 8/2026 (177 bảo tàng), 12/2026 (tour đêm); SGGP (giá vé).'),
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
-  ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
+  ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Tượng Ganesha: Bảo tàng Điêu khắc Chăm Đà Nẵng. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
   ('Hình ảnh', 'Phối cảnh, màn hình, bảng tính là minh hoạ. Trang 17 (Wikimedia Commons, đã cắt): Cleveland Museum of Art, CC BY 4.0; Prenn, CC BY-SA 3.0; Lalupa, CC BY-SA 4.0; Richard Mortel, CC BY 2.0.')]
 S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', '')
 
