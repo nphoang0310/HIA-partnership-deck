@@ -309,13 +309,13 @@ S('ip-hub', 'dark', 3, 'HIA IP Hub', 'Sau số hoá, dữ liệu <i>được đ�
   'Trang này trả lời câu hỏi: sau khi số hoá, dữ liệu đi về đâu. Đọc từ trái sang phải. Kho dữ liệu gốc là điểm cuối của quy trình ở trang trước; bảo tàng chọn phần dữ liệu được đưa lên HIA IP Hub. Trên Hub, mỗi tệp ghi rõ phạm vi sử dụng và đi kèm hồ sơ nguồn gốc. Nhà thiết kế tìm hiện vật, đọc hồ sơ, tải dữ liệu trong phạm vi được cấp quyền, rồi đưa thiết kế đã thẩm định lên Hub. Đơn vị sản xuất tìm thiết kế ở đó, gửi đề nghị hợp tác và cấp phép, sau đó làm sản phẩm có tem truy xuất. Hàng dưới là phần quay về bảo tàng: duyệt mẫu, phí bản quyền, báo cáo đối soát. Ảnh giữa là giao diện bản demo. Nguyên tắc về quyền ở trang sau.', 'Giao diện IP Hub trong ảnh là bản demo')
 
 # ---------- 19. Quyền ----------
-QH = [('Tài liệu gốc', 'Hiện vật và hồ sơ gắn với hiện vật', 'Sở hữu toàn dân', 'Bảo tàng quản lý'),
-  ('Dữ liệu số hoá', 'Ảnh chụp, file quét 3D nguyên bản', 'Đồng sở hữu', 'Bảo tàng là chủ quản'),
-  ('Dữ liệu chuẩn hoá', 'Đã làm sạch, phân loại, bổ sung', 'Đồng sở hữu', 'Bảo tàng và HIA'),
-  ('Dữ liệu sáng tạo', 'Thiết kế lấy cảm hứng từ dữ liệu gốc', 'Đơn vị thiết kế', 'Với phần tự sáng tạo')]
+QH = [('Tài liệu gốc', 'Hiện vật và hồ sơ gắn với hiện vật', 'Sở hữu toàn dân'),
+  ('Dữ liệu số hoá', 'Ảnh chụp, file quét 3D nguyên bản', 'Đồng sở hữu'),
+  ('Dữ liệu chuẩn hoá', 'Đã làm sạch, phân loại, bổ sung', 'Đồng sở hữu'),
+  ('Dữ liệu sáng tạo', 'Thiết kế lấy cảm hứng từ dữ liệu gốc', 'Đơn vị thiết kế')]
 S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Quyền của mỗi bên đối với từng lớp dữ liệu',
-  '''<div class="qh-win rise" style="--i:2"><div class="qh-bar"><p>Bốn lớp dữ liệu</p><p class="r">Quyền sở hữu, quản lý</p></div>
-<div class="qh-r">''' + ''.join(f'<div class="qh-t{" on" if i == 0 else ""}" data-qh="{i}"><h3>{h}</h3><p class="d">{d}</p><p class="o">{o}</p><p class="d">{m}</p></div>' for i, (h, d, o, m) in enumerate(QH)) + '''</div>
+  '''<div class="qh-win rise" style="--i:2"><div class="qh-bar"><p>Bốn lớp dữ liệu</p><p class="r">Quyền sở hữu</p></div>
+<div class="qh-r">''' + ''.join(f'<div class="qh-t{" on" if i == 0 else ""}" data-qh="{i}"><h3>{h}</h3><p class="d">{d}</p><p class="o">{o}</p></div>' for i, (h, d, o) in enumerate(QH)) + '''</div>
 <p class="qh-out" data-qh-out="1">Quyền sở hữu và quản lý hiện vật không thay đổi trong suốt quá trình hợp tác.</p></div>
 <div class="qh-l">''' + ''.join(f'<div class="qh-p rise" style="--i:{i+3}"><p class="n">{i+1}</p><div><h3>{h}</h3><p class="d">{d}</p></div></div>' for i, (h, d) in enumerate([
   ('Thống nhất danh mục trước khi khai thác', 'Biên bản đồng thuận ghi rõ từng hiện vật, loại dữ liệu, mục đích, phạm vi và thời hạn.'),
