@@ -17,9 +17,9 @@ input::-moz-range-track{height:8px;border-radius:9px;background:linear-gradient(
 input::-moz-range-thumb{width:32px;height:32px;border:0;border-radius:50%;background:#F3D27A}
 input:focus-visible{outline:2px solid #F3D27A;outline-offset:2px;border-radius:8px}
 .n{margin-top:12px;padding-top:12px;border-top:1px solid rgba(243,210,122,.35);font-size:24px;line-height:1.34;color:#D9B79A}
-</style><div class="w"><div class="f"><div><p>Bảo tàng nhận 50% lợi nhuận (giả định)</p><p class="big" id="bt" aria-live="polite"></p></div><div class="s"><p>Doanh thu vé<b id="dt"></b></p><p>Lợi nhuận chia đôi<b id="ln"></b></p></div></div>
+</style><div class="w"><div class="f"><div><p>Quý đơn vị nhận 50% lợi nhuận (giả định)</p><p class="big" id="bt" aria-live="polite"></p></div><div class="s"><p>Doanh thu vé<b id="dt"></b></p><p>Lợi nhuận chia đôi<b id="ln"></b></p></div></div>
 ${F.map(([i,l,a,b,s,v])=>`<div class="r"><label for="${i}">${l}<output id="${i}-v" for="${i}"></output></label><input id="${i}" type="range" min="${a}" max="${b}" step="${s}" value="${v}"></div>`).join('')}
-<p class="n">Lợi nhuận là doanh thu vé trừ chi phí, hai bên chia đều 50/50. Giá vé tham chiếu tour đêm ở Bảo tàng Chứng tích Chiến tranh; lượt khách, chi phí là giả định, chưa trừ thuế, không phải cam kết.</p></div>`;
+<p class="n">Lợi nhuận là doanh thu trừ hết các chi phí. Tỷ lệ chia sẻ 50/50, lượt khách và mức chi phí là giả định. Giá vé tham chiếu tour đêm ở Bảo tàng Chứng tích Chiến tranh.</p></div>`;
 const vn=n=>n.toLocaleString('vi-VN'),tien=t=>t>=1e9?[(t/1e9).toLocaleString('vi-VN',{maximumFractionDigits:2}),'tỷ đồng']:[(t/1e6).toLocaleString('vi-VN',{maximumFractionDigits:t<1e8?1:0}),'triệu đồng'];
 const tinh=()=>{const [g,k,c]=F.map(f=>+$('#'+f[0]).value),t=g*k,l=t*(100-c)/100,b=tien(l/2);$('#bt').innerHTML=`${b[0]} <small>${b[1]}</small>`;$('#dt').textContent=tien(t).join(' ');$('#ln').textContent=tien(l).join(' ');
 $('#gia-v').textContent=vn(g)+' đ';$('#kh-v').textContent=vn(k)+' lượt';$('#cp-v').textContent=`${c}% doanh thu`;
