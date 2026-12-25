@@ -41,9 +41,9 @@ SLIDES.append(('muc-luc', f'''<section id="muc-luc" class="alt" lang="vi" data-t
 <div class="ml" style="top:360px">
 <div class="ml-row rise" style="--i:2" data-go="gioi-thieu"><p class="n">01</p><p class="t">{P1}</p><p class="r">Trang 3–5</p></div>
 <div class="ml-row rise" style="--i:3" data-go="doi-tuong"><p class="n">02</p><p class="t">{P2}</p><p class="r">Trang 6–10</p></div>
-<div class="ml-on rise" style="--i:4"><div class="ml-row on" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 11–21</p></div>
-<div class="ml-sub" data-go="quy-trinh"><p class="t">Số hoá &amp; khai thác hiện vật</p><p class="r">Trang 12–14</p></div>
-<div class="ml-sub" data-go="dich-vu"><p class="t">Trải nghiệm immersive</p><p class="r">Trang 15–18</p></div></div>
+<div class="ml-on rise" style="--i:4"><div class="ml-row on" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 11–22</p></div>
+<div class="ml-sub" data-go="quy-trinh"><p class="t">Số hoá &amp; khai thác hiện vật</p><p class="r">Trang 12–15</p></div>
+<div class="ml-sub" data-go="dich-vu"><p class="t">Trải nghiệm immersive</p><p class="r">Trang 16–19</p></div></div>
 </div>
 {MK}
 <div class="foot"><img src="{{{{logo-red}}}}" alt="Logo HIA"><p class="pg"></p></div>
@@ -175,7 +175,7 @@ GP = [('Trải nghiệm tương tác và immersive', 'Thiết kế, sản xuất
   ('Nguồn thu từ tài sản trí tuệ', 'Cấp quyền thiết kế sản phẩm qua HIA IP Hub, bán tại cửa hàng bảo tàng và HIA Store, đối soát bằng tem truy xuất.')]
 S('giai-phap', 'alt', 3, 'Giải pháp', '05 giải pháp của HIA&nbsp;',
   '<div class="g5" style="top:300px;width:1580px">' + ''.join(f'<div class="g5-row rise" style="--i:{i+2};padding:16px 0 17px"><p class="n">0{i+1}</p><div class="g5-h"><h3>{h}</h3></div><p class="g5-d">{d}</p></div>' for i, (h, d) in enumerate(GP[k] for k in (1, 2, 4, 0, 3))) + '</div>',
-  'Năm giải pháp. Ba giải pháp đầu thuộc mảng số hoá và khai thác hiện vật, được trình bày ở các trang ngay sau đây. Giải pháp 4 là trọng tâm của lời mời này, trình bày kỹ ở mảng trải nghiệm immersive, từ trang 15. Giải pháp 5 bảo đảm trải nghiệm vận hành bền sau khi bàn giao.')
+  'Năm giải pháp. Ba giải pháp đầu thuộc mảng số hoá và khai thác hiện vật, được trình bày ở các trang ngay sau đây. Giải pháp 4 là trọng tâm của lời mời này, trình bày kỹ ở mảng trải nghiệm immersive, từ trang 16. Giải pháp 5 bảo đảm trải nghiệm vận hành bền sau khi bàn giao.')
 
 # ---------- 11. Dịch vụ ----------
 PHONG = 'https://claude.ai/artifact/AEEQ1r3WyFFMorQZnGFByS'  # tools/museum/phong-canh.html, nhúng trong trang
@@ -205,15 +205,15 @@ S('hanh-trinh', '', 3, 'Demo Một hành trình tham quan', 'Trải nghiệm n�
   'Các dịch vụ có giá trị nhất khi nối thành một hành trình. Trang này đi theo khách quốc tế từ trước chuyến đi đến sau khi về nhà. Trong bản tương tác, đổi nhóm khách để xem cùng sáu điểm chạm nhưng nội dung khác cho đoàn học sinh và gia đình. Dữ liệu chỉ thu ở dạng tổng hợp, không định danh; cách thu cụ thể do hai bên thống nhất theo quy định về bảo vệ dữ liệu cá nhân.', w=True)
 
 # ---------- 14. Mô hình khả thi ----------
-KT = [('Làm trước', 'Showcase BST/hiện vật đặc sắc', 'Bản 3D độ nét cao, trình chiếu, bàn chạm. Không đụng đến hiện vật gốc.', 'Nhật Bản', '732.690 lượt khách', '20 hoạt động trải nghiệm di sản, 2018–2022'),
-  ('Bước hai', 'Tour đêm 3D mapping', 'Dùng không gian và kiến trúc sẵn có để tạo tour trải nghiệm khác biệt. Hạng vé riêng.', 'TP. Hồ Chí Minh', 'Gần 2.000 vé', 'đặt trong chưa đầy hai tuần, Bảo tàng Chứng tích Chiến tranh'),
-  ('Bước ba', 'Trò chơi tương tác', 'Nhiệm vụ, giải đố theo hiện vật, chơi tại bảo tàng hoặc trên điện thoại.', 'Bảo tàng Khảo cổ Napoli, Ý', 'Gần 5 triệu', 'lượt tải game Father and Son, đến bảo tàng để mở thêm nội dung'),
-  ('Dài hạn', 'Phòng immersive cố định', 'Đầu tư khi thí điểm đã có số liệu về khách hàng.', 'Singapore Odyssea', 'Mở từ 8/2025', 'vòng tay RFID cá nhân hoá hành trình')]
+KT = [('Bước một', 'Showcase BST/hiện vật đặc sắc', 'Bản 3D, bàn chạm, không đụng đến hiện vật gốc.', 'Bảo tàng Nghệ thuật Cleveland, Mỹ', '76%', 'khách nói phòng ArtLens giúp chuyến thăm hay hơn', 'Khách khám phá hiện vật trên màn hình tương tác ở phòng ArtLens'),
+  ('Bước hai', 'Tour đêm 3D mapping', 'Dùng không gian, kiến trúc sẵn có. Hạng vé riêng.', 'Bảo tàng Chứng tích Chiến tranh, TP.HCM', '853 vé', 'được đặt trong 1,5 ngày đầu mở bán, giá 150.000 đ', 'Mặt trước Bảo tàng Chứng tích Chiến tranh'),
+  ('Bước ba', 'Trò chơi tương tác', 'Nhiệm vụ, giải đố theo hiện vật, chơi trên điện thoại.', 'Bảo tàng Khảo cổ học Quốc gia Napoli, Ý', 'Gần 5 triệu', 'lượt tải Father and Son, game do bảo tàng phát hành', 'Sảnh Meridiana của Bảo tàng Khảo cổ Napoli'),
+  ('Dài hạn', 'Phòng immersive cố định', 'Đầu tư khi thí điểm đã có số liệu về khách.', 'Bảo tàng Quốc gia Hàn Quốc, Seoul', 'Hơn 800.000', 'lượt khách sau hai năm mở phòng chiếu số', 'Tháp đá Gyeongcheonsa trong Bảo tàng Quốc gia Hàn Quốc')]
 S('kha-thi', 'dark', 3, 'Khả thi tại Việt Nam', 'Mô hình trải nghiệm tương tác theo từng giai đoạn',
-  '<div class="kt4">' + ''.join(f'<div class="kt rise" style="--i:{i+2};margin-top:{(3-i)*42}px"><p class="b">{b}</p><h3>{h}</h3><p class="d">{d}</p><div class="rf"><p class="pl">{pl}</p><p class="num">{n}</p><p class="s">{x}</p></div></div>' for i, (b, h, d, pl, n, x) in enumerate(KT)) + '</div>',
-  'Bốn mô hình xếp theo thứ tự nên làm. Đọc từ trái sang phải: quy mô và mức đầu tư tăng dần. Nhật Bản: số liệu của Trung tâm Khai thác Di sản Văn hoá, cộng 20 hoạt động có đếm khách. TP. Hồ Chí Minh: tour đêm của Bảo tàng Chứng tích Chiến tranh, vé người lớn 150.000 đồng, không phải dự án của HIA. Napoli: Father and Son do Bảo tàng Khảo cổ học Quốc gia Napoli phát hành, Euronews tháng 10/2022 ghi hơn 5 triệu lượt tải, báo Ý ghi gần 5 triệu; người chơi mở thêm nội dung khi có mặt tại bảo tàng. Đây là lượt tải, không phải lượt khách. Không tìm thấy số khách công bố của Singapore Odyssea. Thứ tự ưu tiên là đánh giá sơ bộ, chưa có báo giá kỹ thuật; cần khảo sát từng bảo tàng.',
+  '<div class="kt4">' + ''.join(f'<div class="kt rise" style="--i:{i+2}"><img src="{{{{kt{i+1}}}}}" alt="{al}"><div class="kt-t"><p class="b">{b}</p><h3>{h}</h3><p class="d">{d}</p><div class="rf"><p class="pl">{pl}</p><p class="num">{n}</p><p class="s">{x}</p></div></div></div>' for i, (b, h, d, pl, n, x, al) in enumerate(KT)) + '</div>',
+  'Bốn mô hình xếp theo thứ tự nên làm, quy mô và mức đầu tư tăng dần từ trái sang phải. Mỗi bước có một bảo tàng đang làm tương tự; không phải dự án của HIA. Cleveland: khảo sát của bảo tàng, 11/2017 đến 1/2018, công bố 5/2019; 76% tính trên khách có vào phòng ArtLens. Chứng tích Chiến tranh: 853 vé đặt trong gần 1,5 ngày đầu, từ 1/12/2026, theo Báo Văn hóa; 150.000 đồng là giá vé người lớn. Napoli: lượt tải, không phải lượt khách; người chơi mở thêm nội dung khi có mặt tại bảo tàng. Hàn Quốc: phòng chiếu số mở 5/2020, vượt 800.000 lượt khách vào 7/2022 theo Newsis, chưa tìm thấy số mới hơn. Ảnh chụp không gian bảo tàng; ảnh bước hai và bước bốn không phải ảnh tour đêm hay phòng chiếu. Thứ tự ưu tiên là đánh giá sơ bộ, cần khảo sát từng bảo tàng.',
   )
-SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<div class="eyebrow rise"><div class="rule"></div><p class="kicker">Khả thi tại Việt Nam</p></div>\n', ''))
+SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<div class="eyebrow rise"><div class="rule"></div><p class="kicker">Khả thi tại Việt Nam</p></div>\n', '').replace('style="--i:1">Mô hình', 'style="--i:1;translate:0 -1px">Mô hình'))
 
 # ---------- 14. Phòng immersive ----------
 PI = [('Tường chiếu cong', 'Hoa văn chuyển động theo kịch bản bảo tàng đã duyệt.', 330, 520), ('Điểm tương tác', 'Khách đứng đúng vị trí, lớp hoa văn trước mặt được kể.', 560, 790), ('Góc nghệ nhân', 'Trình diễn nghề, workshop theo lịch.', 1130, 560), ('Kệ sản phẩm từ hiện vật', 'Chạm NFC để nghe chuyện, quét tem để xem nguồn gốc.', 1010, 790)]
@@ -274,7 +274,7 @@ def qt():
     return o
 S('quy-trinh', '', 3, 'Quy trình số hoá hiện vật', '@@',
   '<div class="ht-who qt-l rise" style="--i:2;top:218px"><p class="ht-lab">Bên thực hiện:</p>' + ''.join(f'<div class="ht-w {a}" data-qt="{a}"><div class="sw"></div><p>{WHO[a]}</p></div>' for a in 'vbh') + '</div>' + qt(),
-  'Quy trình ba giai đoạn, đọc từ trái sang phải, hết hàng thì theo đường nối xuống hàng dưới. Chọn lọc: từ thoả thuận hợp tác đến danh sách cần số hoá. Chuẩn bị: từ yêu cầu kỹ thuật đến khi đơn vị quản lý di sản duyệt và hiện vật sẵn sàng. Số hoá: từ tiếp nhận hiện vật đến kho dữ liệu gốc. Bảo tàng rà soát, duyệt kế hoạch, nghiệm thu và ký số hồ sơ. Trong bản tương tác, bấm tên từng bên để làm nổi phần việc của bên đó. Đây là quy trình chi tiết cho phần chọn hiện vật và số hoá, nằm trong năm bước triển khai ở trang 20.')
+  'Quy trình ba giai đoạn, đọc từ trái sang phải, hết hàng thì theo đường nối xuống hàng dưới. Chọn lọc: từ thoả thuận hợp tác đến danh sách cần số hoá. Chuẩn bị: từ yêu cầu kỹ thuật đến khi đơn vị quản lý di sản duyệt và hiện vật sẵn sàng. Số hoá: từ tiếp nhận hiện vật đến kho dữ liệu gốc. Bảo tàng rà soát, duyệt kế hoạch, nghiệm thu và ký số hồ sơ. Trong bản tương tác, bấm tên từng bên để làm nổi phần việc của bên đó. Đây là quy trình chi tiết cho phần chọn hiện vật và số hoá.')
 
 # người dùng bỏ tiêu đề lớn của trang này trong Slides
 SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<h2 class="title rise" style="--i:1">@@</h2>\n', ''))
@@ -306,6 +306,15 @@ S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Quyền của mỗi bên đối
   ('Thống nhất danh mục trước khi khai thác', 'Biên bản đồng thuận ghi rõ từng hiện vật, loại dữ liệu, mục đích, phạm vi và thời hạn.'),
   ('HIA chi trả kinh phí xây dựng dữ liệu', 'Bảo tàng không phải hoàn trả kinh phí này. Doanh thu sản phẩm được đối soát hằng quý.')])) + '</div>',
   'Trang này trả lời câu hỏi bảo tàng thường đặt ra đầu tiên: dữ liệu số hoá thuộc về ai. Bảng chia dữ liệu thành bốn lớp. Tài liệu gốc thuộc sở hữu toàn dân, do bảo tàng quản lý, và không thay đổi khi hợp tác. Dữ liệu số hoá là ảnh và file 3D nguyên bản: hai bên đồng sở hữu, bảo tàng là chủ quản, HIA bàn giao đầy đủ và được giữ bản sao để phát triển sản phẩm trong danh mục đã thống nhất. Dữ liệu chuẩn hoá do hai bên đồng sở hữu; bảo tàng nhận bản sao để lưu trữ, nghiên cứu, quản lý. Dữ liệu sáng tạo thuộc đơn vị thiết kế, chỉ với phần do đơn vị đó sáng tạo. Bên dưới là hai nguyên tắc vận hành. Hai bên cùng thống nhất danh mục hiện vật trước khi khai thác. HIA không tự chuyển dữ liệu cho bên thứ ba. Đối tác thiết kế, sản xuất được nhận dữ liệu khi biên bản đồng thuận đã ghi rõ việc cho phép. Với các bên khác, HIA gửi hồ sơ đề nghị; bảo tàng trả lời bằng văn bản trong 10 ngày làm việc kể từ ngày nhận đủ hồ sơ, hết hạn mà chưa có văn bản thì coi là không đồng ý. Sản phẩm làm giống hiện vật phải có ít nhất một đặc điểm khác so với hiện vật, không dùng bản sao di vật, cổ vật, bảo vật quốc gia vì mục đích lợi nhuận. Đây là khung nguyên tắc đề xuất; điều khoản áp dụng theo thoả thuận ký với từng bảo tàng.', 'Khung nguyên tắc đề xuất, điều khoản cụ thể theo thoả thuận với từng bảo tàng', w=True)
+
+# ---------- 15. HIA Store ----------
+HS = [('cot', 'Tiết kiệm chi phí', 'Không phải tự xây và vận hành một website bán hàng riêng.'),
+  ('bang', 'Sẵn công cụ', 'Có gian hàng, giỏ hàng, trang sản phẩm kèm câu chuyện hiện vật.'),
+  ('duyet', 'Đối soát minh bạch', 'Mỗi sản phẩm một mã QR/NFC, báo cáo doanh thu hằng quý.')]
+S('hia-store', '', 3, 'HIA Store', 'Chưa có shop online, <i>bán ngay trên HIA Store</i>',
+  '''<div class="hs-w rise" style="--i:2"><div class="hs-bar"><div></div><div></div><div></div><p>HIA Store: nền tảng merch di sản</p></div><div class="hs-im"><img src="{{store}}" alt="Trang chủ HIA Store, bản demo"></div></div>
+<div class="hs-l">''' + ''.join(f'<div class="hs-p rise" style="--i:{i+3}"><div class="ic">{ihi(IC[k], "#F7F3EA")}</div><div><h3>{h}</h3><p class="d">{d}</p></div></div>' for i, (k, h, d) in enumerate(HS)) + '</div>',
+  'Trang này dành cho bảo tàng chưa có kênh bán hàng trực tuyến. Thay vì tự xây website, bảo tàng đưa sản phẩm lên HIA Store, nền tảng bán sản phẩm di sản của HIA. Ba lợi ích: tiết kiệm chi phí, dùng ngay công cụ có sẵn, đối soát minh bạch qua mã trên từng sản phẩm và báo cáo hằng quý. Ảnh là giao diện bản demo. Nếu được hỏi về phí mở gian hàng hoặc tỷ lệ chia, trả lời rằng hai bên thống nhất trong hợp đồng.', 'Giao diện HIA Store trong ảnh là bản demo')
 
 # ---------- 17. Nguồn thu ----------
 TINHVE = 'https://claude.ai/artifact/GZCQgjy5qS4QQWf4siegMp'  # tools/museum/tinh-ve.html, nhúng trong trang
@@ -382,14 +391,14 @@ NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14
   ('Case immersive', 'IBJ, Blooloop, IndyStar: THE LUME, 2021–2022. Musée d’Orsay; Paris Region, 5/2025: VR “Paris 1874”. teamLab, Guinness World Records, 7/2024: teamLab Planets.'),
   ('MU:DS, Cố Cung', 'MU:DS: Herald Business, Segye, 1/2026; Korea.net, 12/2026; Dong-A Ilbo, 10/2025. Cố Cung: Xinhua, 5/2018 và 2/2019; báo cáo Zhiyan, 2/2019.'),
   ('Thị trường Việt Nam', 'Cục Thống kê, 12/2026: khách quốc tế. BCG, dẫn trên CafeF, 10/2026: chi mua sắm. Khảo sát của HIA: Gen Z, giá quà lưu niệm.'),
-  ('Mô hình immersive', 'Trung tâm Khai thác Di sản Văn hoá Nhật Bản, 8/2023. Euronews, 10/2022: game Father and Son. Bảo tàng Quốc gia Singapore. Việt Nam: Báo Văn hóa, 8/2026 (177 bảo tàng), 12/2026 (tour đêm); SGGP (giá vé).'),
+  ('Mô hình immersive', 'Bảo tàng Nghệ thuật Cleveland, 5/2019. Euronews, 10/2022: game Father and Son. Newsis, 7/2022: phòng chiếu số Hàn Quốc. Việt Nam: Báo Văn hóa, 8/2026 (177 bảo tàng), 12/2026 (tour đêm).'),
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
   ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
-  ('Hình ảnh', 'Không gian immersive là phối cảnh. Màn hình dịch vụ và bảng tính nguồn thu là minh hoạ.')]
-S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Phần lớn số liệu ở trang 8, 9 và 16 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
+  ('Hình ảnh', 'Phối cảnh, màn hình, bảng tính là minh hoạ. Trang 17 (Wikimedia Commons, đã cắt): Cleveland Museum of Art, CC BY 4.0; Prenn, CC BY-SA 3.0; Lalupa, CC BY-SA 4.0; Richard Mortel, CC BY 2.0.')]
+S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Phần lớn số liệu ở trang 8, 9 và 17 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
 
 # thứ tự trang theo bản người dùng đã xếp trong Slides
-ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh ip-hub quyen dich-vu kha-thi hanh-trinh phong-immersive nguon-thu phuong-an loi-moi nguon'.split()
+ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh ip-hub quyen hia-store dich-vu kha-thi hanh-trinh phong-immersive nguon-thu phuong-an loi-moi nguon'.split()
 assert sorted(ORDER) == sorted(i for i, _ in SLIDES)
 SLIDES.sort(key=lambda x: ORDER.index(x[0]))
 SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'doi-tuong'}, 's3': {'description': P3, 'start': 'giai-phap'}}
