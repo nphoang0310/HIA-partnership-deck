@@ -391,7 +391,7 @@ NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14
   ('Case immersive', 'IBJ, Blooloop, IndyStar: THE LUME, 2021–2022. Musée d’Orsay; Paris Region, 5/2025: VR “Paris 1874”. teamLab, Guinness World Records, 7/2024: teamLab Planets.'),
   ('MU:DS, Cố Cung', 'MU:DS: Herald Business, Segye, 1/2026; Korea.net, 12/2026; Dong-A Ilbo, 10/2025. Cố Cung: Xinhua, 5/2018 và 2/2019; báo cáo Zhiyan, 2/2019.'),
   ('Thị trường Việt Nam', 'Cục Thống kê, 12/2026: khách quốc tế. BCG, dẫn trên CafeF, 10/2026: chi mua sắm. Khảo sát của HIA: Gen Z, giá quà lưu niệm.'),
-  ('Mô hình immersive', 'Bảo tàng Nghệ thuật Cleveland, 5/2019. Euronews, 10/2022: game Father and Son. Newsis, 7/2022: phòng chiếu số Hàn Quốc. Việt Nam: Báo Văn hóa, 8/2026 (177 bảo tàng), 12/2026 (tour đêm).'),
+  ('Mô hình immersive', 'Bảo tàng Nghệ thuật Cleveland, 5/2019. Euronews, 10/2022: game Father and Son. Newsis, 7/2022: phòng chiếu số Hàn Quốc. Việt Nam: Báo Văn hóa, 8/2026 (177 bảo tàng), 12/2026 (tour đêm); SGGP (giá vé).'),
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
   ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
   ('Hình ảnh', 'Phối cảnh, màn hình, bảng tính là minh hoạ. Trang 17 (Wikimedia Commons, đã cắt): Cleveland Museum of Art, CC BY 4.0; Prenn, CC BY-SA 3.0; Lalupa, CC BY-SA 4.0; Richard Mortel, CC BY 2.0.')]
