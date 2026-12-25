@@ -34,26 +34,20 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .im-g.me b { font-weight: 700; color: var(--red); }
 
 /* dich-vu: danh mục bên trái, sân khấu bên phải */
-.dv-l { position: absolute; left: 128px; top: 268px; width: 700px; }
-.dv-g { font-size: 26px; font-weight: 700; color: var(--red); padding: 0 0 8px; }
-.dv-g.b { padding-top: 22px; }
-.dv-i { box-sizing: border-box; display: grid; grid-template-columns: 52px 1fr; column-gap: 16px; padding: 10px 18px 11px 14px; border-top: 1px solid #D8C49A; border-left: 5px solid transparent; }
-.dv-i .n { font-family: var(--serif); font-style: italic; font-size: 38px; line-height: 1; color: var(--gold); padding-top: 2px; }
-.dv-i h3 { font-size: 28px; line-height: 1.2; font-weight: 700; color: var(--ink); }
-.dv-i .d { font-size: 24px; line-height: 1.3; color: var(--body); margin-top: 3px; }
-.dv-i.on { background: var(--deep); border-left-color: var(--gold-light); border-top-color: transparent; border-radius: 4px 12px 12px 4px; }
-.dv-i.on h3 { color: var(--champagne); }
-.dv-i.on .d { color: var(--on-dark); }
-.dv-i.on .n { color: var(--gold-light); }
-.dv-r { position: absolute; left: 872px; top: 268px; width: 920px; height: 648px; box-sizing: border-box; border-radius: 18px; overflow: hidden; background: var(--night); box-shadow: 0 26px 50px rgba(89,27,14,0.26); }
-.dv-st { position: absolute; left: 0; top: 0; width: 920px; height: 440px; overflow: hidden; background: #150703; }
-.dv-p { position: absolute; left: 0; top: 0; width: 920px; height: 440px; }
-.dv-p.off { visibility: hidden; }
-.dv-cap { position: absolute; left: 24px; top: 20px; margin: 0; }
-.dv-f { position: absolute; left: 0; top: 440px; width: 920px; height: 208px; box-sizing: border-box; padding: 22px 32px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 36px; }
-.dv-f .k { font-size: 24px; color: var(--gold-light); font-weight: 600; }
-.dv-f .v { font-size: 25px; line-height: 1.36; color: var(--on-dark); margin-top: 6px; }
-.dv-room { position: absolute; left: 0; top: 0; width: 920px; height: 440px; object-fit: cover; }
+.dv-l { position: absolute; left: 128px; top: 190px; width: 592px; }
+.dv-g { font-family: var(--serif); font-size: 46px; line-height: 1.1; font-weight: 600; letter-spacing: -0.5px; color: var(--ink); padding: 0 0 14px; }
+.dv-g.b { padding-top: 34px; }
+.dv-i { box-sizing: border-box; display: grid; grid-template-columns: 46px 1fr; column-gap: 14px; padding: 13px 0 14px 12px; border-top: 1px solid #D8C49A; border-left: 5px solid transparent; }
+.dv-i .n { font-family: var(--serif); font-style: italic; font-size: 44px; line-height: 0.95; color: var(--gold); }
+.dv-i h3 { font-size: 29px; line-height: 1.2; font-weight: 700; color: var(--ink); }
+.dv-i .d { font-size: 24px; line-height: 1.32; color: var(--body); margin-top: 3px; }
+.dv-i.on { border-left-color: var(--gold); }
+.dv-i.on h3 { color: var(--red); }
+.dv-r { position: absolute; left: 752px; top: 128px; width: 1040px; height: 784px; box-sizing: border-box; border-radius: 22px; overflow: hidden; background: var(--night); box-shadow: 0 26px 50px rgba(89,27,14,0.28); }
+.dv-room { display: block; width: 1040px; height: 612px; object-fit: cover; object-position: 0 50%; }
+.dv-k { padding: 26px 36px 0; font-size: 26px; font-weight: 600; color: var(--champagne); }
+.dv-k a { color: var(--champagne); }
+.dv-v { padding: 8px 36px 0; font-size: 25px; line-height: 1.36; color: var(--on-dark); }
 
 /* hanh-trinh */
 .ht-who { position: absolute; left: 128px; top: 278px; display: flex; gap: 14px; align-items: center; }

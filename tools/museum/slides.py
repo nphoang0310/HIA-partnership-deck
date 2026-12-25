@@ -43,7 +43,7 @@ SLIDES.append(('muc-luc', f'''<section id="muc-luc" class="alt" lang="vi" data-t
 <div class="ml-row rise" style="--i:3" data-go="doi-tuong"><p class="n">02</p><p class="t">{P2}</p><p class="r">Trang 6–10</p></div>
 <div class="ml-on rise" style="--i:4"><div class="ml-row on" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 11–23</p></div>
 <div class="ml-sub" data-go="quy-trinh"><p class="t">Số hoá &amp; khai thác hiện vật</p><p class="r">Trang 12–14</p></div>
-<div class="ml-sub" data-go="kha-thi"><p class="t">Trải nghiệm immersive</p><p class="r">Trang 15–20</p></div></div>
+<div class="ml-sub" data-go="dich-vu"><p class="t">Trải nghiệm immersive</p><p class="r">Trang 15–20</p></div></div>
 </div>
 {MK}
 <div class="foot"><img src="{{{{logo-red}}}}" alt="Logo HIA"><p class="pg"></p></div>
@@ -175,21 +175,24 @@ GP = [('Trải nghiệm tương tác và immersive', 'Thiết kế, sản xuất
   ('Nguồn thu từ tài sản trí tuệ', 'Cấp quyền thiết kế sản phẩm qua HIA IP Hub, bán tại cửa hàng bảo tàng và HIA Store, đối soát bằng tem truy xuất.')]
 S('giai-phap', 'alt', 3, 'Giải pháp', '05 giải pháp của HIA <i>cho bảo tàng</i>',
   '<div class="g5" style="top:300px;width:1580px">' + ''.join(f'<div class="g5-row rise" style="--i:{i+2};padding:16px 0 17px"><p class="n">0{i+1}</p><div class="g5-h"><h3>{h}</h3></div><p class="g5-d">{d}</p></div>' for i, (h, d) in enumerate(GP)) + '</div>',
-  'Năm giải pháp. Giải pháp đầu tiên là trọng tâm của lời mời này và được trình bày kỹ ở mảng trải nghiệm immersive, từ trang 16. Các trang ngay sau đây nói về số hoá và khai thác hiện vật. Các giải pháp còn lại bảo đảm trải nghiệm chính xác, bền và có nguồn thu quay về bảo tàng.')
+  'Năm giải pháp. Giải pháp đầu tiên là trọng tâm của lời mời này và được trình bày kỹ ở mảng trải nghiệm immersive, từ trang 15. Các trang ngay sau đây nói về số hoá và khai thác hiện vật. Các giải pháp còn lại bảo đảm trải nghiệm chính xác, bền và có nguồn thu quay về bảo tàng.')
 
 # ---------- 11. Dịch vụ ----------
-DV = [('Phòng chiếu immersive', 'Tường, sàn và âm thanh dựng lại bối cảnh hiện vật.'),
-  ('AR tại hiện vật', 'Xem phần đã mất, cách dùng ngay trước tủ kính.'),
+PHONG = 'https://claude.ai/artifact/AEEQ1r3WyFFMorQZnGFByS'  # tools/museum/phong-canh.html, nhúng trong trang
+DV = [('Phòng chiếu immersive', 'Tường, sàn, âm thanh dựng lại bối cảnh.'),
+  ('AR tại hiện vật', 'Xem phần đã mất, cách dùng trước tủ kính.'),
   ('Triển lãm số trên web', 'Xoay hiện vật 3D, xem trưng bày từ xa.'),
-  ('Bàn chạm khám phá sưu tập', 'Phóng to hoa văn, so sánh, tra cứu theo chủ đề.'),
-  ('Thẻ chạm kể chuyện NFC/QR', 'Thuyết minh đa ngữ, không cần cài ứng dụng.'),
-  ('Trò chơi học đường', 'Nhiệm vụ theo tuổi, gắn với giờ học tại bảo tàng.')]
+  ('Bàn chạm khám phá sưu tập', 'Phóng to hoa văn, tra cứu theo chủ đề.'),
+  ('Thẻ chạm kể chuyện NFC/QR', 'Đa ngữ, không cần cài ứng dụng.'),
+  ('Trò chơi học đường', 'Nhiệm vụ theo tuổi, gắn với giờ học.')]
 di = lambda i: f'<div class="dv-i{" on" if i == 0 else ""}" data-dv="{i}"><p class="n">{i+1}</p><div><h3>{DV[i][0]}</h3><p class="d">{DV[i][1]}</p></div></div>'
-S('dich-vu', 'alt', 3, 'Dịch vụ dành cho bảo tàng', 'Sáu dịch vụ <i>interactive media và immersive</i>',
-  f'''<div class="dv-l rise" style="--i:2"><p class="dv-g">Trải nghiệm immersive</p>{di(0)}{di(1)}{di(2)}<p class="dv-g b">Truyền thông tương tác (interactive media)</p>{di(3)}{di(4)}{di(5)}</div>
-<div class="dv-r rise" style="--i:4"><div class="dv-st"><div class="dv-p" data-pane="0"><img class="dv-room" src="{{{{room}}}}" alt="Phối cảnh phòng chiếu immersive với hoa văn trống đồng trên tường cong"></div><p class="tag-mh dv-cap">Phối cảnh minh hoạ</p></div>
-<div class="dv-f"><div><p class="k">Khách tham quan</p><p class="v" data-f="v">Bước vào không gian hoa văn chuyển động theo mạch chuyện, có âm thanh và ánh sáng.</p></div><div><p class="k">Phù hợp khi</p><p class="v" data-f="p">Bảo tàng có một phòng trống hoặc cần điểm nhấn cho trưng bày chuyên đề.</p></div></div></div>''',
-  'Đây là danh mục dịch vụ HIA cung cấp, chia hai nhóm. Nhóm immersive đưa khách vào bên trong câu chuyện: phòng chiếu, AR, triển lãm số. Nhóm truyền thông tương tác để khách chủ động khám phá: bàn chạm, thẻ chạm NFC/QR, trò chơi học đường. Trong bản tương tác, bấm từng dịch vụ để xem mô phỏng; dịch vụ số 6 có trò ghép hoa văn trống đồng chơi được ngay. Hình ảnh là phối cảnh và mô phỏng, chưa phải công trình đã lắp đặt.', w=True)
+S('dich-vu', 'alt', 3, 'Dịch vụ dành cho bảo tàng', '@@',
+  f'''<div class="dv-l rise" style="--i:2"><p class="dv-g">Trải nghiệm immersive</p>{di(0)}{di(1)}{di(2)}<p class="dv-g b">Truyền thông tương tác</p>{di(3)}{di(4)}{di(5)}</div>
+<div class="dv-r rise" style="--i:4" data-artifact="{PHONG}" data-live><img class="dv-room" src="{{{{room}}}}" alt="Phối cảnh phòng chiếu immersive với hoa văn trống đồng trên tường cong"><p class="dv-k"><a href="{PHONG}">Phối cảnh minh hoạ phòng chiếu immersive</a></p><p class="dv-v">Bước vào không gian hoa văn chuyển động theo mạch chuyện, có âm thanh và ánh sáng.</p></div>''',
+  'Đây là danh mục dịch vụ HIA cung cấp, chia hai nhóm. Nhóm immersive đưa khách vào bên trong câu chuyện: phòng chiếu, AR, triển lãm số. Nhóm truyền thông tương tác để khách chủ động khám phá: bàn chạm, thẻ chạm NFC/QR, trò chơi học đường. Khung bên phải bấm thử được ngay trên trang: di chuột để rọi sáng hoa văn, bấm vào tường để hoa văn lan ra, chọn một trong ba tông màu trình chiếu. Các số 1 đến 6 ở góc trên chuyển sang mô phỏng của từng dịch vụ; số 6 có trò ghép hoa văn trống đồng. Hình ảnh là phối cảnh và mô phỏng, chưa phải công trình đã lắp đặt.', w=True)
+
+SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<h2 class="title w rise" style="--i:1">@@</h2>\n', ''))
+assert '@@' not in SLIDES[-1][1]
 
 # ---------- 12. Hành trình ----------
 HT = [('Trước chuyến đi', 'Xem trước ba hiện vật tiêu biểu trên triển lãm số, chọn ngôn ngữ và lộ trình.'), ('Đón khách', 'Nhận thẻ chạm bằng ngôn ngữ đã chọn. Bản đồ gợi ý lộ trình theo thời gian của khách.'), ('Tại hiện vật', 'Chạm thẻ để nghe chuyện. AR cho thấy hiện vật khi còn nguyên vẹn.'),
@@ -225,7 +228,7 @@ PI = [('Tường chiếu cong', 'Hoa văn chuyển động theo kịch bản b�
 SLIDES.append(('phong-immersive', f'''<section id="phong-immersive" class="night" lang="vi" data-transition="fade">
 <img class="pi-pic fade" src="{{{{room}}}}" alt="Phối cảnh không gian immersive tại bảo tàng: tường chiếu hoa văn trống đồng, bàn nghệ nhân và kệ sản phẩm">
 <div class="pi-sh"></div><div class="pi-top"></div>
-<div style="position:relative"><div class="eyebrow rise"><div class="rule"></div><p class="kicker">Không gian immersive tại bảo tàng</p></div>
+<div style="position:relative"><div class="eyebrow rise"><div class="rule"></div><p class="kicker">Demo không gian immersive</p></div>
 <h2 class="title w rise" style="--i:1">Bước vào hoa văn, <i>bước ra cùng câu chuyện</i></h2></div>
 {''.join(f'<p class="pi-pin{" on" if i == 0 else ""} fade" style="--i:{i+4};left:{x}px;top:{y}px" data-pi="{i}">{i+1}</p>' for i, (h, d, x, y) in enumerate(PI))}
 <div class="pi-l">{''.join(f'<div class="pi-i{" on" if i == 0 else ""} rise" style="--i:{i+3}" data-pi="{i}"><p class="n">{i+1}</p><div><h3>{h}</h3><p class="d">{d}</p></div></div>' for i, (h, d, x, y) in enumerate(PI))}</div>
@@ -375,10 +378,10 @@ NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
   ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
   ('Hình ảnh', 'Không gian immersive là phối cảnh. Màn hình dịch vụ và bảng tính nguồn thu là minh hoạ.')]
-S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Phần lớn số liệu ở trang 8, 9 và 15 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
+S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Phần lớn số liệu ở trang 8, 9 và 16 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
 
 # thứ tự trang theo bản người dùng đã xếp trong Slides
-ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh ip-hub quyen kha-thi dich-vu cham-hien-vat hanh-trinh phong-immersive trien-khai nguon-thu phuong-an loi-moi nguon'.split()
+ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh ip-hub quyen dich-vu kha-thi cham-hien-vat hanh-trinh phong-immersive trien-khai nguon-thu phuong-an loi-moi nguon'.split()
 assert sorted(ORDER) == sorted(i for i, _ in SLIDES)
 SLIDES.sort(key=lambda x: ORDER.index(x[0]))
 SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'doi-tuong'}, 's3': {'description': P3, 'start': 'giai-phap'}}

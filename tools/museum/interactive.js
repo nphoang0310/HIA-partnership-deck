@@ -11,37 +11,12 @@ const AN=["Bàn chạm, AR đưa bối cảnh, công dụng của hiện vật �
 $$('[data-ch]').forEach(e=>{e.insertAdjacentHTML('beforeend',`<div class="an"><p class="k">Hướng xử lý của HIA</p><p class="v">${AN[e.dataset.ch]}</p></div>`);e.setAttribute('aria-expanded',false);btn(e,()=>e.setAttribute('aria-expanded',e.getAttribute('aria-expanded')!=='true'))});
 $('#thach-thuc .foot img')?.insertAdjacentHTML('afterend','<p class="hint">Bấm vào từng dòng để xem hướng xử lý</p>');
 
-/* dịch vụ */
-const DV=[['Bước vào không gian hoa văn chuyển động theo mạch chuyện, có âm thanh và ánh sáng.','Bảo tàng có một phòng trống hoặc cần điểm nhấn cho trưng bày chuyên đề.'],
-['Đưa điện thoại trước tủ kính, thấy cây đèn được thắp sáng như khi còn sử dụng.','Hiện vật đã mất một phần, phai màu hoặc khó hình dung cách dùng.'],
-['Xoay hiện vật, đọc hồ sơ và xem trưng bày ở bất cứ đâu.','Cần tiếp cận người chưa đến được bảo tàng và lưu lại trưng bày đã kết thúc.'],
-['Di tay để phóng to từng chi tiết hoa văn mà mắt thường khó nhìn qua kính.','Sưu tập lớn, nhiều hiện vật chưa có chỗ trưng bày.'],
-['Chạm thẻ hoặc quét mã, nghe chuyện bằng ngôn ngữ của mình.','Có nhiều khách quốc tế, cần triển khai nhanh và không can thiệp hiện vật.'],
-['Xoay ba vòng cho hoa văn khớp nhau rồi trả lời câu hỏi về hiện vật.','Có đoàn học sinh thường xuyên, cần hoạt động đi kèm giờ học.']];
-const st=$('.dv-st'),items=$$('[data-dv]');
-st.insertAdjacentHTML('beforeend',`
-<div class="dv-p off" data-pane="1"><div class="ar"><img src="${IMGS.lamp}" alt="Đèn đồng hình người quỳ"><div class="gl"></div><div class="fr"></div></div><p class="stg-t" style="left:430px;top:110px;width:430px"><b>Đèn đồng hình người quỳ</b><br>Người quỳ nâng đĩa đèn. Thắp thử để xem ánh sáng từ đĩa đèn chiếu lên khuôn mặt.</p><button type="button" class="bt" id="ar-b" aria-pressed="false" style="position:absolute;left:430px;top:290px">Thắp đèn</button></div>
-<div class="dv-p off" data-pane="2"><div class="web" data-hold="1"><img src="${IMGS.drum3d}" alt="Mô hình trống đồng"><p class="tn">Kéo ngang để đổi góc nhìn</p></div></div>
-<div class="dv-p off" data-pane="3"><div class="tch" data-hold="1"><img src="${IMGS.drum}" alt="Mặt trống đồng"><div class="lens" style="background-image:url(${IMGS.drum})"></div></div><p class="stg-t" style="left:590px;top:130px;width:300px"><b>Kính soi hoa văn</b><br>Di chuột hoặc kéo tay trên mặt trống để phóng to chi tiết.</p></div>
-<div class="dv-p off" data-pane="4"><div class="phn"><img src="${IMGS.lamp}" alt=""><h4></h4><p></p></div><p class="stg-t" style="left:400px;top:96px;width:470px"><b>Một lần chạm, ba ngôn ngữ</b><br>Chọn ngôn ngữ để xem nội dung đổi trên điện thoại của khách.</p><div style="position:absolute;left:400px;top:260px;display:flex;gap:12px"><button type="button" class="bt" data-lg="0">Tiếng Việt</button><button type="button" class="bt" data-lg="1">English</button><button type="button" class="bt" data-lg="2">한국어</button></div></div>
-<div class="dv-p off" data-pane="5"><div class="pz"></div><p class="stg-t" style="left:510px;top:110px;width:370px" aria-live="polite" id="pz-t"></p><button type="button" class="bt" id="pz-n" style="position:absolute;left:510px;top:300px">Xáo lại</button></div>`);
-const cap=$('.dv-cap');st.append(cap);cap.style.pointerEvents='none';
-const dv=n=>{pick(items,n);$$('.dv-p').forEach(p=>{const on=+p.dataset.pane===n;p.classList.toggle('off',!on);p.inert=!on});$('[data-f=v]').textContent=DV[n][0];$('[data-f=p]').textContent=DV[n][1];cap.textContent=n?'Mô phỏng':'Phối cảnh minh hoạ';cap.style.cssText=n&&n!==2?'left:auto;right:24px;pointer-events:none':'pointer-events:none'};
-items.forEach((e,i)=>btn(e,()=>dv(i)));dv(0);
-$('#ar-b').onclick=e=>{const l=$('.ar').classList.toggle('lit');e.target.setAttribute('aria-pressed',l);e.target.textContent=l?'Tắt đèn':'Thắp đèn'};
+/* dịch vụ: khung phối cảnh ở phong-canh.js, danh sách bên trái và số trong khung cùng điều khiển */
+const items=$$('[data-dv]'),dr0=$('.dv-r');dr0.innerHTML='';dr0.dataset.hold=1;
+const PC=moPhong(dr0,IMGS,{onchange:n=>pick(items,n)});items.forEach((e,i)=>btn(e,()=>PC.go(i)));
 document.addEventListener('dragstart',e=>e.preventDefault());
 /* đổi toạ độ con trỏ về hệ 1920x1080 của phần tử */
 const at=(el,e)=>{const r=el.getBoundingClientRect();return[(e.clientX-r.left)/r.width*el.offsetWidth,(e.clientY-r.top)/r.height*el.offsetHeight]};
-const T=$('.tch'),L=$('.lens');const lens=(x,y)=>{L.style.left=x+'px';L.style.top=y+'px';L.style.backgroundPosition=`${-((x-60)*2.2-111)}px ${-(y*2.2-111)}px`};lens(382,132);
-T.addEventListener('pointermove',e=>lens(...at(T,e)));T.addEventListener('pointerdown',e=>lens(...at(T,e)));
-const W=$('.web'),wi=$('img',W);let wx=null,wa=0;W.addEventListener('pointerdown',e=>{wx=e.clientX;W.setPointerCapture(e.pointerId)});W.addEventListener('pointermove',e=>{if(wx===null)return;wa=Math.max(-26,Math.min(26,wa+(e.clientX-wx)/8));wx=e.clientX;wi.style.transform=`perspective(1200px) translateX(${wa*5}px) rotateY(${wa}deg)`});['pointerup','pointercancel'].forEach(v=>W.addEventListener(v,()=>wx=null));
-const LG=[['Đèn người quỳ','Cây đèn đồng tạo hình người quỳ, hai tay nâng đĩa đèn.'],['Kneeling lamp','A bronze lamp shaped as a kneeling figure, holding up an oil dish.'],['무릎 꿇은 인물 등잔','무릎을 꿇은 인물이 등잔 접시를 받쳐 든 청동 등잔.']];
-const lb=$$('[data-lg]'),lg=n=>{lb.forEach((b,i)=>b.setAttribute('aria-pressed',i===n));$('.phn h4').textContent=LG[n][0];$('.phn p').textContent=LG[n][1]};lb.forEach((b,i)=>b.onclick=()=>lg(i));lg(0);
-/* ghép hoa văn: ba đĩa đồng tâm, mỗi lần bấm xoay 45 độ */
-const pz=$('.pz'),R=[420,284,170];let ang;
-R.forEach((d,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',['Vòng ngoài','Vòng giữa','Vòng trong'][i]+', bấm để xoay');b.style.cssText=`width:${d}px;height:${d}px;left:${(420-d)/2}px;top:${(420-d)/2}px;background-image:url(${IMGS.drum});background-color:#15140f`;b.onclick=()=>{ang[i]+=45;draw()};pz.append(b)});
-const draw=()=>{[...pz.children].forEach((b,i)=>b.style.transform=`rotate(${ang[i]}deg)`);const ok=ang.every(a=>(a-ang[0])%360===0);$('#pz-t').innerHTML=ok?'<b>Hoa văn đã khớp!</b><br>Câu hỏi tiếp theo: vành nào có nhà sàn và người giã gạo?':'<b>Ghép hoa văn</b><br>Bấm từng vòng để xoay cho tới khi hoa văn thẳng hàng.'};
-const mix=()=>{ang=[0,135,225];if(pz.dataset.m){ang=[0,45*(1+Math.floor(Math.random()*7)),45*(1+Math.floor(Math.random()*7))]}pz.dataset.m=1;draw()};$('#pz-n').onclick=mix;mix();
 
 /* hành trình theo nhóm khách */
 const base=$$('.ht-c .d').map(p=>p.textContent),HT=[base,

@@ -67,6 +67,10 @@ doc = f'''<!DOCTYPE html>
 <nav id="bar" aria-label="Điều khiển trình chiếu"><button id="b-prev" type="button">Trước</button><button id="b-toc" type="button" aria-haspopup="dialog">1 / {len(SLIDES)}</button><button id="b-next" type="button">Sau</button></nav>
 <dialog id="toc" aria-label="Danh sách slide"></dialog>
 <script>const IMGS={imgs};document.querySelectorAll('[data-i]').forEach(e=>e.src=IMGS[e.dataset.i]);</script>
-<script>{open(H+"/player.js").read()}</script><script>{open(H+"/interactive.js").read()}</script></body></html>'''
+<script>{open(H+"/player.js").read()}</script><script>{open(H+"/phong-canh.js").read()+open(H+"/interactive.js").read()}</script></body></html>'''
 os.makedirs(R + '/export', exist_ok=True); open(R + '/export/HIA-museum-deck.html', 'w').write(doc)
 print(len(SLIDES), 'slide | css', len(css)//1024, 'KB | html', len(doc)//1024, 'KB')
+
+# khung phối cảnh nhúng trong trang dịch vụ, một tệp riêng
+pc = open(H + '/phong-canh.html').read().replace('{{js}}', open(H + '/phong-canh.js').read()).replace('{{imgs}}', json.dumps({n: f'data:{mt(n)};base64,{b64(IMG[n])}' for n in ('room', 'lamp', 'drum', 'drum3d')}))
+open(R + '/export/HIA-phoi-canh-dich-vu.html', 'w').write(pc)
