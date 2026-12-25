@@ -434,3 +434,9 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .tt-g.b .tt-r .t { color: var(--paper); }
 .tt-r .d { font-size: 24px; line-height: 1.32; color: var(--body); margin-top: 3px; }
 .tt-g.b .tt-r .d { color: var(--on-dark); }
+/* muc-luc: phần 3 có hai mảng */
+.ml-on { background: var(--deep); border-radius: 14px; padding-bottom: 14px; }
+.ml-on .ml-row { height: 124px; }
+.ml-sub { display: grid; grid-template-columns: 1fr 260px; align-items: center; height: 72px; margin: 0 36px 0 256px; border-top: 1px solid rgba(243,210,122,0.35); }
+.ml-sub .t { font-size: 32px; line-height: 1.2; font-weight: 600; color: var(--champagne); }
+.ml-sub .r { font-size: 26px; font-weight: 600; text-align: right; color: var(--on-dark); }

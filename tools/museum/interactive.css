@@ -1,5 +1,6 @@
 /* Chỉ có ở bản HTML: trạng thái bấm, kéo, chơi */
 [role=button],[role=tab],[role=switch]{cursor:pointer;user-select:none;-webkit-user-select:none;transition:background-color .2s ease-out,border-color .2s ease-out,box-shadow .2s ease-out}
+.ml-sub[role=button]:hover{background:rgba(243,210,122,.12)}
 .ml-row:hover{box-shadow:inset 6px 0 0 #C98A1F}
 .dv-i:not(.on):hover,.pi-i:not(.on):hover,.hv-i:not(.on):hover{background:rgba(201,138,31,.16)}
 .ht-w:not(.on):hover,.px:hover{border-color:#8A4A12}

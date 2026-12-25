@@ -41,11 +41,13 @@ SLIDES.append(('muc-luc', f'''<section id="muc-luc" class="alt" lang="vi" data-t
 <div class="ml" style="top:360px">
 <div class="ml-row rise" style="--i:2" data-go="gioi-thieu"><p class="n">01</p><p class="t">{P1}</p><p class="r">Trang 3–5</p></div>
 <div class="ml-row rise" style="--i:3" data-go="doi-tuong"><p class="n">02</p><p class="t">{P2}</p><p class="r">Trang 6–10</p></div>
-<div class="ml-row on rise" style="--i:4" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 11–22</p></div>
+<div class="ml-on rise" style="--i:4"><div class="ml-row on" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 11–22</p></div>
+<div class="ml-sub" data-go="quy-trinh"><p class="t">Số hoá &amp; khai thác hiện vật</p><p class="r">Trang 12–15</p></div>
+<div class="ml-sub" data-go="cham-hien-vat"><p class="t">Trải nghiệm immersive</p><p class="r">Trang 16–20</p></div></div>
 </div>
 {MK}
 <div class="foot"><img src="{{{{logo-red}}}}" alt="Logo HIA"><p class="pg"></p></div>
-<aside>Tài liệu có ba phần. Một, giới thiệu HIA. Hai, cơ hội và thách thức của bảo tàng khi đổi mới trải nghiệm. Ba, phần chính: giải pháp của HIA, trong đó trọng tâm là dịch vụ truyền thông tương tác và trải nghiệm immersive, sau đó đến cách triển khai, quyền của bảo tàng, nguồn thu và phương án hợp tác. Trang cuối là nguồn số liệu.</aside>
+<aside>Tài liệu có ba phần. Một, giới thiệu HIA. Hai, cơ hội và thách thức của bảo tàng khi đổi mới trải nghiệm. Ba, phần chính: giải pháp của HIA, gồm hai mảng. Mảng thứ nhất là số hoá và khai thác hiện vật: quy trình, quyền của bảo tàng và nguồn thu. Mảng thứ hai là trải nghiệm immersive: trình diễn trên hiện vật, dịch vụ, hành trình tham quan và cách triển khai. Phần này khép lại bằng phương án hợp tác và lời mời. Trang cuối là nguồn số liệu.</aside>
 </section>
 '''))
 
@@ -173,7 +175,7 @@ GP = [('Trải nghiệm tương tác và immersive', 'Thiết kế, sản xuất
   ('Nguồn thu từ tài sản trí tuệ', 'Cấp quyền thiết kế sản phẩm qua HIA IP Hub, bán tại cửa hàng bảo tàng và HIA Store, đối soát bằng tem truy xuất.')]
 S('giai-phap', 'alt', 3, 'Giải pháp', '05 giải pháp của HIA <i>cho bảo tàng</i>',
   '<div class="g5" style="top:300px;width:1580px">' + ''.join(f'<div class="g5-row rise" style="--i:{i+2};padding:16px 0 17px"><p class="n">0{i+1}</p><div class="g5-h"><h3>{h}</h3></div><p class="g5-d">{d}</p></div>' for i, (h, d) in enumerate(GP)) + '</div>',
-  'Năm giải pháp. Giải pháp đầu tiên là trọng tâm của lời mời này và được trình bày kỹ ở bốn trang tiếp theo: danh mục dịch vụ, hành trình tham quan, phần trình diễn trên một hiện vật, và phòng immersive. Các giải pháp còn lại bảo đảm trải nghiệm chính xác, bền và có nguồn thu quay về bảo tàng.')
+  'Năm giải pháp. Giải pháp đầu tiên là trọng tâm của lời mời này và được trình bày kỹ ở mảng trải nghiệm immersive, từ trang 16. Các trang ngay sau đây nói về số hoá và khai thác hiện vật. Các giải pháp còn lại bảo đảm trải nghiệm chính xác, bền và có nguồn thu quay về bảo tàng.')
 
 # ---------- 11. Dịch vụ ----------
 DV = [('Phòng chiếu immersive', 'Tường, sàn và âm thanh dựng lại bối cảnh hiện vật.'),
@@ -358,4 +360,8 @@ NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14
   ('Hình ảnh', 'Không gian immersive là phối cảnh. Màn hình dịch vụ, bảng phạm vi sử dụng và bảng tính nguồn thu là minh hoạ.')]
 S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Phần lớn số liệu ở trang 8, 9 và 14 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
 
+# thứ tự trang theo bản người dùng đã xếp trong Slides
+ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh quyen kha-thi nguon-thu cham-hien-vat dich-vu hanh-trinh phong-immersive trien-khai phuong-an loi-moi nguon'.split()
+assert sorted(ORDER) == sorted(i for i, _ in SLIDES)
+SLIDES.sort(key=lambda x: ORDER.index(x[0]))
 SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'doi-tuong'}, 's3': {'description': P3, 'start': 'giai-phap'}}
