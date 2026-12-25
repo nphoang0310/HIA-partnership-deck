@@ -159,11 +159,10 @@ CH = [('Hiện vật và thương mại hoá', '<path d="M18 12 H78 V84 H18 Z M1
     ('Lo ngại sai lệch và mất quyền', 'Hình ảnh bị phóng tác quá mức hoặc bị dùng ngoài phạm vi cho phép.')]),
   ('Khai thác trải nghiệm tương tác', '<path d="M12 20 H84 V66 H12 Z M34 82 H62 M48 66 V82 M40 32 L60 43 L40 54 Z"/>', [
     ('Du khách chưa thực sự đắm chìm', 'Phần lớn trưng bày vẫn dừng ở việc xem, khách chưa hoà vào không gian.'),
-    ('Chi phí đầu tư cao', 'Thiết bị, nội dung và lắp đặt đều cần vốn lớn ngay từ đầu.'),
-    ('Nguồn thu từ vé không đủ', 'Tiền vé khó bù cho đầu tư thêm và duy trì sau khi khánh thành.'),
+    ('Chi phí cao, tiền vé không đủ bù', 'Thiết bị, nội dung cần vốn lớn ngay từ đầu. Nguồn thu từ vé khó đủ để đầu tư thêm và duy trì sau khi khánh thành.'),
     ('Thiếu nguồn lực triển khai', 'Chưa đủ tài nguyên, con người, công cụ để nghiên cứu và đầu tư.')])]
 S('thach-thuc', 'alt', 2, 'Thách thức', 'Hai nhóm thách thức <i>của bảo tàng</i>',
-  '<div class="tt">' + ''.join(f'<div class="tt-g{" b" if g else " r3"} rise" style="--i:{g+2}"><div class="tt-h">{svg(p).replace("#9E3412", "#F3D27A") if g else svg(p)}<h3>{t}</h3></div>' + ''.join(f'<div class="tt-r" data-ch="{g*3+k}"><p class="n">{k+1}</p><div><p class="t">{h}</p><p class="d">{d}</p></div></div>' for k, (h, d) in enumerate(R)) + '</div>' for g, (t, p, R) in enumerate(CH)) + '</div>',
+  '<div class="tt">' + ''.join(f'<div class="tt-g{" b" if g else ""} rise" style="--i:{g+2}"><div class="tt-h">{svg(p).replace("#9E3412", "#F3D27A") if g else svg(p)}<h3>{t}</h3></div>' + ''.join(f'<div class="tt-r" data-ch="{g*3+k}"><p class="n">{k+1}</p><div><p class="t">{h}</p><p class="d">{d}</p></div></div>' for k, (h, d) in enumerate(R)) + '</div>' for g, (t, p, R) in enumerate(CH)) + '</div>',
   'Hai nhóm thách thức. Nhóm bên trái là hiện vật và việc thương mại hoá hiện vật. Nhóm bên phải là khai thác trải nghiệm tương tác: khách chưa đắm chìm, chi phí cao, tiền vé không đủ để đầu tư thêm và duy trì, thiếu nguồn lực để tự nghiên cứu và triển khai. Nên hỏi người nghe đang vướng nhất ở điểm nào. Trong bản tương tác, bấm vào từng dòng để xem hướng xử lý của HIA. Đây là nhận định của HIA để cùng trao đổi, chưa phải kết quả khảo sát.', grid=True)
 
 # ---------- 10. Giải pháp ----------
