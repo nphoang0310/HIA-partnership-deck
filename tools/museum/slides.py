@@ -173,9 +173,9 @@ GP = [('Trải nghiệm tương tác và immersive', 'Thiết kế, sản xuất
   ('Nội dung được bảo tàng thẩm định', 'Kịch bản, hình ảnh phục dựng và lời thuyết minh chỉ công bố sau khi cán bộ chuyên môn của bảo tàng phê duyệt.'),
   ('Vận hành, bảo trì và đo lường', 'Đào tạo nhân sự tại chỗ, bảo trì thiết bị, làm mới nội dung theo mùa trưng bày, báo cáo mức độ tham gia của khách.'),
   ('Nguồn thu từ tài sản trí tuệ', 'Cấp quyền thiết kế sản phẩm qua HIA IP Hub, bán tại cửa hàng bảo tàng và HIA Store, đối soát bằng tem truy xuất.')]
-S('giai-phap', 'alt', 3, 'Giải pháp', '05 giải pháp của HIA <i>cho bảo tàng</i>',
-  '<div class="g5" style="top:300px;width:1580px">' + ''.join(f'<div class="g5-row rise" style="--i:{i+2};padding:16px 0 17px"><p class="n">0{i+1}</p><div class="g5-h"><h3>{h}</h3></div><p class="g5-d">{d}</p></div>' for i, (h, d) in enumerate(GP)) + '</div>',
-  'Năm giải pháp. Giải pháp đầu tiên là trọng tâm của lời mời này và được trình bày kỹ ở mảng trải nghiệm immersive, từ trang 15. Các trang ngay sau đây nói về số hoá và khai thác hiện vật. Các giải pháp còn lại bảo đảm trải nghiệm chính xác, bền và có nguồn thu quay về bảo tàng.')
+S('giai-phap', 'alt', 3, 'Giải pháp', '05 giải pháp của HIA&nbsp;',
+  '<div class="g5" style="top:300px;width:1580px">' + ''.join(f'<div class="g5-row rise" style="--i:{i+2};padding:16px 0 17px"><p class="n">0{i+1}</p><div class="g5-h"><h3>{h}</h3></div><p class="g5-d">{d}</p></div>' for i, (h, d) in enumerate(GP[k] for k in (1, 2, 4, 0, 3))) + '</div>',
+  'Năm giải pháp. Ba giải pháp đầu thuộc mảng số hoá và khai thác hiện vật, được trình bày ở các trang ngay sau đây. Giải pháp 4 là trọng tâm của lời mời này, trình bày kỹ ở mảng trải nghiệm immersive, từ trang 15. Giải pháp 5 bảo đảm trải nghiệm vận hành bền sau khi bàn giao.')
 
 # ---------- 11. Dịch vụ ----------
 PHONG = 'https://claude.ai/artifact/AEEQ1r3WyFFMorQZnGFByS'  # tools/museum/phong-canh.html, nhúng trong trang
