@@ -328,31 +328,47 @@ S('nguon-thu', '', 3, 'Bài toán kinh tế', '@@',
 SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<h2 class="title w rise" style="--i:1">@@</h2>\n', '').replace('<div class="foot">', '<div class="foot" style="bottom:auto;top:952px;left:50%;transform:translateX(-50%)">'))
 
 # ---------- 18. Phương án ----------
-PA = [('A', 'Đặt hàng dịch vụ', 'Bảo tàng đặt hàng một hoặc nhiều dịch vụ. HIA thiết kế, sản xuất, lắp đặt và bàn giao.', 'Chi trả theo dự án', 'Thiết kế, sản xuất, bảo trì', 'Bảo tàng hưởng toàn bộ doanh thu vé'),
-  ('B', 'Cùng khai thác', 'Hai bên cùng xây dựng một không gian trải nghiệm và chia doanh thu theo thoả thuận.', 'Mặt bằng, hiện vật, chuyên môn', 'Đầu tư nội dung, thiết bị, vận hành', 'Chia theo tỷ lệ trong hợp đồng'),
-  ('C', 'Cấp quyền tư liệu', 'Bảo tàng mở một nhóm hiện vật trên HIA IP Hub để phát triển sản phẩm và nội dung.', 'Tư liệu, thẩm định', 'Nền tảng, kết nối, đối soát', '5% doanh thu thuần từ sản phẩm (đề xuất)')]
-S('phuong-an', 'alt', 3, 'Phương án hợp tác', 'Ba phương án, <i>có thể kết hợp</i>',
-  '''<div class="pa-q rise" style="--i:2"><p class="ht-lab">Ưu tiên của quý đơn vị:</p><p class="ht-w" data-pa="0">Đã có kinh phí dự án</p><p class="ht-w" data-pa="1">Có không gian, cần đối tác đầu tư</p><p class="ht-w" data-pa="2">Muốn khai thác tư liệu sẵn có</p></div>
-<div class="pa3">''' + ''.join(f'<div class="pa rise" style="--i:{i+3}" data-pac="{i}"><p class="l">{l}</p><h3>{h}</h3><p class="d">{d}</p><div class="rs"><div class="r"><p>Bảo tàng</p><p>{b}</p></div><div class="r"><p>HIA</p><p>{c}</p></div><div class="r"><p>Doanh thu</p><p>{r}</p></div></div></div>' for i, (l, h, d, b, c, r) in enumerate(PA)) + '</div>',
-  'Ba phương án. A dành cho đơn vị đã có kinh phí: đặt hàng dịch vụ, thủ tục theo quy định mua sắm. B dành cho đơn vị có không gian nhưng cần đối tác đầu tư; với bảo tàng công lập, việc dùng tài sản công để liên doanh, liên kết cần đề án được cấp có thẩm quyền phê duyệt (Luật Quản lý, sử dụng tài sản công), nên phải xác nhận với pháp chế và cơ quan chủ quản trước. C là cách bắt đầu nhẹ nhất: mở một nhóm tư liệu và nhận phí bản quyền. Ba phương án là khung để trao đổi, có thể kết hợp, ví dụ A và C.', 'Khung đề xuất. Hình thức hợp tác và lựa chọn đối tác do bảo tàng quyết định theo pháp luật hiện hành.')
+import math
+def pa_fig():
+    """Ba hình cho ba phương án: hiện vật thành dữ liệu, không gian immersive, hai thứ ghép lại."""
+    arc = lambda r: f'M266 {140-r} A{r} {r} 0 0 1 266 {140+r}'
+    pt = lambda r, d: f'{266+r*math.sin(math.radians(d)):.1f} {140-r*math.cos(math.radians(d)):.1f}'
+    ring = ' '.join(map(arc, (118, 98, 76, 52))); ray = ' '.join(f'M{pt(52, d)} L{pt(118, d)}' for d in range(15, 180, 15))
+    star = 'M266 92 ' + ' '.join(f'L{pt(20 if i % 2 else 48, i*180/14)}' for i in range(1, 15))
+    dots = ''.join(f'<circle cx="{pt(r, d).split()[0]}" cy="{pt(r, d).split()[1]}" r="4"/>' for r, d in ((118, 30), (118, 75), (98, 120), (76, 45), (76, 150), (118, 135), (98, 60)))
+    A = f'<div class="pa-f"><div class="pa-h"><img src="{{{{drum}}}}" alt="Mặt trống đồng, nửa trái là ảnh hiện vật"></div><svg width="533" height="280" viewBox="0 0 533 280" data-alt="Nửa phải mặt trống chuyển thành lưới dữ liệu 3D khi quét"><g fill="none" stroke="#E8BC42" stroke-width="2"><path d="{ring}"/><path d="{ray}" stroke-opacity="0.6"/><path d="{star}"/></g><g fill="#F3D27A">{dots}</g><path d="M266 6 V274" stroke="#F3D27A" stroke-width="4"/><path d="M112 44 V14 H142 M390 14 H420 V44 M420 236 V266 H390 M142 266 H112 V236" fill="none" stroke="#F7F3EA" stroke-width="4"/></svg></div>'
+    B = '<div class="pa-f"><img class="pa-r" src="{{room}}" alt="Phối cảnh phòng chiếu immersive với hoa văn trống đồng trên tường cong"></div>'
+    C = '<div class="pa-f"><div class="pa-c" style="left:86px"><img src="{{drum}}" alt="Hiện vật đã số hoá"></div><div class="pa-c" style="left:237px"><img class="pa-m" src="{{room}}" alt="Không gian trải nghiệm"></div></div>'
+    return A, B, C
+def ic(k): return f'<svg width="52" height="52" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#591B0E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">{IC[k]}</g></svg>'
+PA = [('A', 'Số hoá di sản', 'Bảo tàng đặt hàng một hoặc nhiều dịch vụ. HIA thiết kế, sản xuất, lắp đặt và bàn giao.', 'Tư liệu, thẩm định', 'Nền tảng, kết nối, đối soát'),
+  ('B', 'Trải nghiệm tương tác', 'Hai bên cùng xây dựng một không gian trải nghiệm và chia doanh thu theo thoả thuận.', 'Mặt bằng, hiện vật, chuyên môn', 'Đầu tư nội dung, thiết bị, vận hành'),
+  ('C', 'Kết hợp cả hai', 'Bảo tàng mở một nhóm hiện vật trên HIA IP Hub để phát triển sản phẩm và nội dung.', '', '')]
+PAC = f'<div class="pa-s"><div class="pa-k">{ic("quet")}<p>Số hoá di sản</p></div><p class="pa-p">+</p><div class="pa-k">{ic("nt")}<p>Trải nghiệm tương tác</p></div></div>'
+PAF = pa_fig()
+S('phuong-an', 'alt', 3, 'Phương án hợp tác', '@@',
+  '<div class="pa3">' + ''.join(f'<div class="pa rise" style="--i:{i+3}" data-pac="{i}">{PAF[i]}<p class="l">{l}</p><h3>{h}</h3><p class="d">{d}</p>' + (f'<div class="rs"><div class="r"><p>Quý đơn vị</p><p>{b}</p></div><div class="r"><p>HIA</p><p>{c}</p></div></div>' if b else PAC) + '</div>' for i, (l, h, d, b, c) in enumerate(PA)) + '</div>',
+  'Ba phương án. A dành cho đơn vị đã có kinh phí: đặt hàng dịch vụ, thủ tục theo quy định mua sắm. B dành cho đơn vị có không gian nhưng cần đối tác đầu tư; với bảo tàng công lập, việc dùng tài sản công để liên doanh, liên kết cần đề án được cấp có thẩm quyền phê duyệt (Luật Quản lý, sử dụng tài sản công), nên phải xác nhận với pháp chế và cơ quan chủ quản trước. C là cách bắt đầu nhẹ nhất: mở một nhóm tư liệu và nhận phí bản quyền. Ba phương án là khung để trao đổi, có thể kết hợp, ví dụ A và C.')
+SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<h2 class="title rise" style="--i:1">@@</h2>\n', ''))
 
 # ---------- 19. Lời mời ----------
-SLIDES.append(('loi-moi', f'''<section id="loi-moi" class="dark" lang="vi" data-transition="fade">
-<div class="lm-spin"><img src="{{{{drum}}}}" alt="" data-alt="decorative"></div>
+LM_FR = '<path d="M24 54 V24 H54 M336 24 H366 V54 M366 182 V212 H336 M54 212 H24 V182" fill="none" stroke="#F7F3EA" stroke-width="4"/>'
+LM_SV = lambda alt, x: f'<svg width="390" height="236" viewBox="0 0 390 236" data-alt="{alt}">{x}</svg>'
+LM_F = ['<img src="{{lamp}}" style="object-position:50% 8%" alt="Hiện vật được khảo sát trong sưu tập">' + LM_SV('decorative', LM_FR),
+  '<div class="lm-abc"><p>A</p><p class="o">B</p><p>C</p></div>',
+  LM_SV('Bản thoả thuận có hai chữ ký', '<path d="M112 22 H248 L278 52 V236 H112 Z" fill="#F7F3EA"/><path d="M248 22 V52 H278 Z" fill="#D9C9A3"/><path d="M136 62 H222 M136 86 H254 M136 108 H254 M136 130 H226" stroke="#C9B78E" stroke-width="6" stroke-linecap="round"/><path d="M134 190 C142 164 152 166 148 186 C145 202 158 176 166 180 C172 184 168 194 180 184" fill="none" stroke="#9B2D12" stroke-width="4" stroke-linecap="round"/><path d="M208 188 C214 166 228 166 220 188 C216 200 232 172 238 182 C242 192 248 184 256 180" fill="none" stroke="#C98A1F" stroke-width="4" stroke-linecap="round"/><path d="M132 206 H184 M206 206 H258" stroke="#591B0E" stroke-width="2"/>'),
+  '<img src="{{room}}" style="width:640px;max-width:none;object-fit:cover;object-position:0 40%" alt="Khách tham quan trong phòng chiếu immersive">']
+LM = [('Khảo sát', 'Tìm hiểu nhu cầu, xem không gian và sưu tập.'), ('Chọn phương án', 'Thống nhất phương án A, B, C và phạm vi thí điểm.'), ('Ký thoả thuận', 'Quyền tư liệu, kinh phí, trách nhiệm vận hành.'), ('Thí điểm', 'Ra mắt trải nghiệm đầu tiên, đánh giá rồi mở rộng.')]
+SLIDES.append(('loi-moi', '''<section id="loi-moi" class="dark" lang="vi" data-transition="fade">
+<div class="lm-spin"><img src="{{drum}}" alt="" data-alt="decorative"></div>
 <div class="eyebrow rise"><div class="rule"></div><p class="kicker">Lời mời</p></div>
-<h2 class="title rise" style="--i:1">Bắt đầu từ <i>một hiện vật</i></h2>
-<p class="lede rise" style="--i:2">Quý bảo tàng chọn hiện vật, HIA cùng phác thảo trải nghiệm.</p>
-<div class="lm-steps" style="top:396px">
-<p class="lm-k rise" style="--i:3">Bước tiếp theo</p>
-''' + ''.join(f'<div class="lm-st rise" style="--i:{i+4}"><p class="n">0{i+1}</p><div><h3>{h}</h3><p>{d}</p></div></div>' for i, (h, d) in enumerate([('Gặp và khảo sát', 'Tìm hiểu nhu cầu, xem không gian và sưu tập.'), ('Chọn phương án', 'Thống nhất phương án A, B, C và phạm vi thí điểm.'), ('Ký thoả thuận', 'Quyền tư liệu, kinh phí, trách nhiệm vận hành.'), ('Thí điểm', 'Ra mắt trải nghiệm đầu tiên, đánh giá rồi mở rộng.')])) + f'''
-</div>
-<div class="lm-card">
-<div class="lm-cm"></div>
-<p class="lm-h">Liên hệ</p>
+<p class="lm-k rise" style="--i:2;position:absolute;left:128px;top:196px">Bước tiếp theo</p>
+<div class="lm-g">''' + ''.join(f'<div class="lm-b rise" style="--i:{i+3}"><div class="lm-i">{LM_F[i]}</div><p class="n">0{i+1}</p><h3>{h}</h3><p class="d">{d}</p></div>' for i, (h, d) in enumerate(LM)) + f'''</div>
+<div class="lm-c rise" style="--i:8">
+<img src="{{{{logo-red}}}}" alt="Logo HIA">
 <div class="lm-f"><p class="k">Người phụ trách</p><p class="v">Mrs. Phương Hoàng</p></div>
 <div class="lm-f"><p class="k">Email</p><p class="v">congnghiepvanhoa@vtc.vn</p></div>
 <div class="lm-f"><p class="k">Điện thoại</p><p class="v">0365720250</p></div>
-<img src="{{{{logo-red}}}}" alt="Logo HIA">
 </div>
 <div class="sn" aria-label="Phần 3: {P3}"><p class="">1</p><p class="">2</p><p class="on">3</p></div>
 {MK}
