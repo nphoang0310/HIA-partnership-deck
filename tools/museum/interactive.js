@@ -26,20 +26,6 @@ const GET=[$('[data-ht-get]').textContent,'Số lớp tham gia, nhiệm vụ ho�
 const ON=[[2,3],[1,2,3],[2,3,5]],who=$$('[data-ht]');
 const ht=n=>{pick(who,n);$$('.ht-c').forEach((c,i)=>{$('.d',c).textContent=HT[n][i];c.classList.toggle('on',ON[n].includes(i))});$('[data-ht-get]').textContent=GET[n]};who.forEach((e,i)=>btn(e,()=>ht(i)));ht(0);
 
-/* mặt trống: chọn vành, đèn soi, kéo xoay */
-const D=$('.hv-d'),im=$('img',D),sh=$('.hv-sh'),rg=$('.hv-rg'),hv=$$('[data-hv]'),RG=[[0,94],[128,190],[190,242],[242,294]];let tor=false,rot=0,dr=null;
-const ringOn=n=>{pick(hv,n);const[a,b]=RG[n],k='rgba(20,6,2,.82)';sh.style.background=`radial-gradient(circle at 50% 50%,${a?`${k} 0,${k} ${a-2}px,`:''}rgba(20,6,2,0) ${a}px,rgba(20,6,2,0) ${b}px,${k} ${b+2}px)`;rg.innerHTML=[a,b].filter(Boolean).map(r=>`<circle cx="410" cy="410" r="${r}" fill="none" stroke="#F3D27A" stroke-width="3" stroke-dasharray="4 8"/>`).join('')};
-const torch=(x,y)=>{sh.style.background=`radial-gradient(circle at ${x}px ${y}px,rgba(20,6,2,0) 0,rgba(20,6,2,.12) 105px,rgba(16,5,2,.95) 190px)`};
-$('[data-hv-hint]').outerHTML='<div class="hv-tl"><button type="button" class="bt" id="hv-t" aria-pressed="false">Bật đèn soi</button><button type="button" class="bt" id="hv-a">Xem toàn bộ</button><p class="hint" style="margin-left:10px">Kéo mặt trống để xoay</p></div>';
-const tb=$('#hv-t');D.dataset.hold=1;
-const tset=v=>{tor=v;tb.setAttribute('aria-pressed',v);tb.textContent=v?'Tắt đèn soi':'Bật đèn soi';D.classList.toggle('tor',v);if(v){pick(hv,-1);rg.innerHTML='';torch(410,150)}};
-hv.forEach((e,i)=>btn(e,()=>{tset(false);ringOn(i)}));ringOn(0);
-tb.onclick=()=>{tset(!tor);if(!tor)ringOn(0)};$('#hv-a').onclick=()=>{tset(false);pick(hv,-1);rg.innerHTML='';sh.style.background='none'};
-const an=e=>{const[x,y]=at(D,e);return Math.atan2(y-410,x-410)*180/Math.PI};
-D.addEventListener('pointerdown',e=>{if(tor){torch(...at(D,e));return}dr=an(e)-rot;D.classList.add('drag');D.setPointerCapture(e.pointerId)});
-D.addEventListener('pointermove',e=>{if(tor)return torch(...at(D,e));if(dr!==null){rot=an(e)-dr;im.style.transform=`rotate(${rot}deg)`}});
-['pointerup','pointercancel'].forEach(v=>D.addEventListener(v,()=>{dr=null;D.classList.remove('drag')}));
-
 /* phòng immersive */
 const pp=$$('.pi-pin'),pl=$$('.pi-i'),pi=n=>{pick(pp,n);pick(pl,n)};pp.forEach((e,i)=>{e.setAttribute('aria-label',`Điểm ${i+1}: ${$('h3',pl[i]).textContent}`);btn(e,()=>pi(i))});pl.forEach((e,i)=>btn(e,()=>pi(i)));pi(0);
 
@@ -52,6 +38,7 @@ qs.forEach((e,i)=>{e.setAttribute('aria-label',$('h3',e).textContent+': '+$('.o'
 const N=k=>$(`[data-nt=${k}]`),pr=[],mk=(k,lb,min,max,step,v)=>{const r=N(k),i=document.createElement('input');Object.assign(i,{type:'range',min,max,step,value:v});i.setAttribute('aria-label',lb);r.append(i);pr.push(()=>{const x=(i.value-min)/(max-min)*640+16;$('.f',r).style.width=x+'px';$('.b',r).style.left=x+'px'});i.oninput=calc;return i};
 const calc=()=>{const o=+ip.value*+iq.value*.05/1e6;N('out').textContent=o.toLocaleString('vi-VN',{maximumFractionDigits:o<100?1:0});N('pv').textContent=vn(+ip.value)+' đ';N('qv').textContent=vn(+iq.value)+' sản phẩm';ip.setAttribute('aria-valuetext',N('pv').textContent);iq.setAttribute('aria-valuetext',N('qv').textContent);pr.forEach(f=>f())};
 const ip=mk('p','Giá bán một sản phẩm',50000,1000000,10000,250000),iq=mk('q','Số lượng bán trong năm',500,20000,500,5000);calc();
+const ve=$('.nt-ve');ve.innerHTML='';ve.style.padding=0;ve.dataset.hold=1;tinhVe(ve);
 
 /* phương án */
 /* quy trình: làm nổi phần việc của một bên */

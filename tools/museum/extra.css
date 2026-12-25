@@ -119,7 +119,7 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .qh-p .d { font-size: 25px; line-height: 1.4; color: var(--body); margin-top: 6px; }
 
 /* nguon-thu */
-.nt-calc { position: absolute; left: 128px; top: 300px; width: 760px; height: 612px; box-sizing: border-box; padding: 34px 44px; border-radius: 22px; background: var(--deep); }
+.nt-calc { position: absolute; left: 128px; top: 252px; width: 760px; height: 618px; box-sizing: border-box; padding: 34px 44px; border-radius: 22px; background: var(--deep); }
 .nt-calc .k { font-size: 26px; color: var(--on-dark); }
 .nt-big { font-family: var(--serif); font-size: 104px; line-height: 1.05; font-weight: 600; color: var(--champagne); white-space: nowrap; margin-top: 2px; font-variant-numeric: lining-nums; }
 .nt-big span { font-size: 40px; }
@@ -133,11 +133,6 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .nt-tr .b { position: absolute; top: 6px; width: 32px; height: 32px; margin-left: -16px; border-radius: 50%; background: var(--champagne); }
 .nt-tr input { position: absolute; left: 0; top: 0; width: 672px; height: 44px; margin: 0; opacity: 0; cursor: pointer; }
 .nt-nt { margin-top: 26px; padding-top: 18px; border-top: 1px solid rgba(243,210,122,0.35); font-size: 24px; line-height: 1.38; color: var(--on-dark-2); }
-.nt-l { position: absolute; left: 948px; top: 300px; width: 844px; }
-.nt-i { display: grid; grid-template-columns: 1fr 250px; column-gap: 28px; padding: 19px 0 20px; border-top: 1px solid var(--line); }
-.nt-i h3 { font-size: 30px; line-height: 1.2; font-weight: 700; color: var(--ink); }
-.nt-i .d { font-size: 25px; line-height: 1.4; color: var(--body); margin-top: 6px; }
-.nt-i .m { font-size: 25px; line-height: 1.3; font-weight: 700; color: var(--gold-ink); text-align: right; padding-top: 4px; }
 
 /* phuong-an */
 .pa3 { position: absolute; left: 128px; top: 372px; width: 1664px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
@@ -213,7 +208,6 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .qt-s.out p { font-weight: 700; color: var(--ink); }
 
 /* nguon-thu bản Slides: khung nhúng bảng tính sống và ảnh bìa dạng dòng chảy */
-.nt-live { height: 652px; }
 .nt-live a { color: var(--on-dark); }
 .nt-cv { display: flex; align-items: center; height: 44px; margin-top: 4px; }
 .nt-cf { height: 8px; border-radius: 4px; background: var(--gold-light); }
@@ -274,3 +268,12 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .iu-b { position: absolute; left: 128px; top: 806px; width: 1664px; height: 92px; box-sizing: border-box; padding: 0 30px; border-radius: 14px; border: 2px solid var(--gold); display: grid; grid-template-columns: 300px 1fr 1fr 1fr; column-gap: 24px; align-items: center; }
 .iu-b p { font-size: 25px; line-height: 1.28; color: var(--paper); }
 .iu-b .k { font-size: 28px; font-weight: 700; color: var(--champagne); }
+
+/* bài toán kinh tế: bảng tính vé đặt cạnh bảng phí bản quyền */
+.nt-h { position: absolute; top: 186px; font-family: var(--serif); font-size: 40px; line-height: 1.2; font-weight: 600; color: var(--red); }
+.nt-ve { position: absolute; left: 928px; top: 252px; width: 864px; height: 618px; box-sizing: border-box; padding: 34px 44px; border-radius: 22px; overflow: hidden; background: var(--deep); }
+.nt-ve .k { font-size: 26px; color: var(--on-dark); }
+.nt-ve a { color: var(--on-dark); }
+.nt-ve .nt-rh { margin-top: 12px; }
+.nt-b { position: absolute; top: 890px; font-size: 25px; line-height: 1.35; color: var(--body); white-space: nowrap; }
+.nt-b b { font-weight: 700; color: var(--ink); }
