@@ -13,7 +13,7 @@ $('#thach-thuc .foot img')?.insertAdjacentHTML('afterend','<p class="hint">Bấm
 
 /* dịch vụ: khung phối cảnh ở phong-canh.js, danh sách bên trái và số trong khung cùng điều khiển */
 const items=$$('[data-dv]'),dr0=$('.dv-r');dr0.innerHTML='';dr0.dataset.hold=1;
-const PC=moPhong(dr0,IMGS,{onchange:n=>pick(items,n)});items.forEach((e,i)=>btn(e,()=>PC.go(i)));
+const PC=moPhong(dr0,IMGS,{onchange:n=>pick(items,n)});items.forEach((e,i)=>{if(i!==2)btn(e,()=>PC.go(i))});
 document.addEventListener('dragstart',e=>e.preventDefault());
 /* đổi toạ độ con trỏ về hệ 1920x1080 của phần tử */
 const at=(el,e)=>{const r=el.getBoundingClientRect();return[(e.clientX-r.left)/r.width*el.offsetWidth,(e.clientY-r.top)/r.height*el.offsetHeight]};

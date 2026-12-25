@@ -184,12 +184,12 @@ DV = [('Phòng chiếu immersive', 'Tường, sàn, âm thanh dựng lại bối
   ('Triển lãm số trên web', 'Xoay hiện vật 3D, xem trưng bày từ xa.'),
   ('Bàn chạm khám phá sưu tập', 'Phóng to hoa văn, tra cứu theo chủ đề.'),
   ('Thẻ chạm kể chuyện NFC/QR', 'Đa ngữ, không cần cài ứng dụng.'),
-  ('Trò chơi học đường', 'Nhiệm vụ theo tuổi, gắn với giờ học.')]
+  ('Trò chơi giáo dục', 'Nhiệm vụ theo tuổi, gắn với giờ học.')]
 di = lambda i: f'<div class="dv-i{" on" if i == 0 else ""}" data-dv="{i}"><p class="n">{i+1}</p><div><h3>{DV[i][0]}</h3><p class="d">{DV[i][1]}</p></div></div>'
 S('dich-vu', 'alt', 3, 'Dịch vụ dành cho bảo tàng', '@@',
   f'''<div class="dv-l rise" style="--i:2"><p class="dv-g">Trải nghiệm immersive</p>{di(0)}{di(1)}{di(2)}<p class="dv-g b">Truyền thông tương tác</p>{di(3)}{di(4)}{di(5)}</div>
-<div class="dv-r rise" style="--i:4" data-artifact="{PHONG}" data-live><img class="dv-room" src="{{{{room}}}}" alt="Phối cảnh phòng chiếu immersive với hoa văn trống đồng trên tường cong"><p class="dv-k"><a href="{PHONG}">Phối cảnh minh hoạ phòng chiếu immersive</a></p><p class="dv-v">Bước vào không gian hoa văn chuyển động theo mạch chuyện, có âm thanh và ánh sáng.</p></div>''',
-  'Đây là danh mục dịch vụ HIA cung cấp, chia hai nhóm. Nhóm immersive đưa khách vào bên trong câu chuyện: phòng chiếu, AR, triển lãm số. Nhóm truyền thông tương tác để khách chủ động khám phá: bàn chạm, thẻ chạm NFC/QR, trò chơi học đường. Khung bên phải bấm thử được ngay trên trang: di chuột để rọi sáng hoa văn, bấm vào tường để hoa văn lan ra, chọn một trong ba tông màu trình chiếu. Các số 1 đến 6 ở góc trên chuyển sang mô phỏng của từng dịch vụ; số 6 có trò ghép hoa văn trống đồng. Hình ảnh là phối cảnh và mô phỏng, chưa phải công trình đã lắp đặt.', w=True)
+<div class="dv-r rise" style="--i:4;top:148px;left:792px" data-artifact="{PHONG}" data-live><img class="dv-room" src="{{{{room}}}}" alt="Phối cảnh phòng chiếu immersive với hoa văn trống đồng trên tường cong"><p class="dv-k"><a href="{PHONG}">Phối cảnh minh hoạ phòng chiếu immersive</a></p><p class="dv-v">Bước vào không gian hoa văn chuyển động theo mạch chuyện, có âm thanh và ánh sáng.</p></div>''',
+  'Đây là danh mục dịch vụ HIA cung cấp, chia hai nhóm. Nhóm immersive đưa khách vào bên trong câu chuyện: phòng chiếu, AR, triển lãm số. Nhóm truyền thông tương tác để khách chủ động khám phá: bàn chạm, thẻ chạm NFC/QR, trò chơi học đường. Khung bên phải bấm thử được ngay trên trang: di chuột để rọi sáng hoa văn, bấm vào tường để hoa văn lan ra, chọn một trong ba tông màu trình chiếu. Các số ở góc trên chuyển sang mô phỏng của dịch vụ tương ứng, riêng triển lãm số không có mô phỏng; số 6 có trò ghép hoa văn trống đồng. Hình ảnh là phối cảnh và mô phỏng, chưa phải công trình đã lắp đặt.', w=True)
 
 SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<h2 class="title w rise" style="--i:1">@@</h2>\n', ''))
 assert '@@' not in SLIDES[-1][1]
