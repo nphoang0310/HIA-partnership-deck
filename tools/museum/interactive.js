@@ -7,7 +7,7 @@ const vn=n=>n.toLocaleString('vi-VN');
 $$('[data-go]').forEach(e=>btn(e,()=>deckGo(e.dataset.go)));
 
 /* thách thức -> hướng xử lý */
-const AN=["Bàn chạm, AR đưa bối cảnh, công dụng của hiện vật đến ngay trước tủ kính. Cùng câu chuyện đó được phát triển thành sản phẩm bán tại cửa hàng bảo tàng và HIA Store.", "Dùng lại dữ liệu đã số hoá cho trưng bày, truyền thông và thiết kế sản phẩm.", "Bảo tàng duyệt nội dung, cấp quyền theo từng mục đích và có quyền dừng khi có sai lệch.", "Không gian immersive, trò chơi và nhiệm vụ theo lứa tuổi để khách tham gia trực tiếp.", "Bắt đầu từ một hiện vật, một căn phòng, mở rộng khi đã có số liệu về khách. Vé trải nghiệm riêng và phí bản quyền sản phẩm bổ sung cho tiền vé tham quan.", "HIA đảm nhận thiết kế, sản xuất, đào tạo và bảo trì, ghi rõ trong phạm vi hợp đồng."];
+const AN=["Bàn chạm, AR đưa bối cảnh, công dụng của hiện vật đến ngay trước tủ kính. Cùng câu chuyện đó được phát triển thành sản phẩm bán tại cửa hàng bảo tàng và HIA Store.", "Dùng lại dữ liệu đã số hoá cho trưng bày, truyền thông và thiết kế sản phẩm.", "Bảo tàng thẩm định nội dung trước khi công bố và đồng ý bằng văn bản trước khi dữ liệu đến bên thứ ba.", "Không gian immersive, trò chơi và nhiệm vụ theo lứa tuổi để khách tham gia trực tiếp.", "Bắt đầu từ một hiện vật, một căn phòng, mở rộng khi đã có số liệu về khách. Vé trải nghiệm riêng và phí bản quyền sản phẩm bổ sung cho tiền vé tham quan.", "HIA đảm nhận thiết kế, sản xuất, đào tạo và bảo trì, ghi rõ trong phạm vi hợp đồng."];
 $$('[data-ch]').forEach(e=>{e.insertAdjacentHTML('beforeend',`<div class="an"><p class="k">Hướng xử lý của HIA</p><p class="v">${AN[e.dataset.ch]}</p></div>`);e.setAttribute('aria-expanded',false);btn(e,()=>e.setAttribute('aria-expanded',e.getAttribute('aria-expanded')!=='true'))});
 $('#thach-thuc .foot img')?.insertAdjacentHTML('afterend','<p class="hint">Bấm vào từng dòng để xem hướng xử lý</p>');
 
@@ -68,10 +68,10 @@ D.addEventListener('pointermove',e=>{if(tor)return torch(...at(D,e));if(dr!==nul
 /* phòng immersive */
 const pp=$$('.pi-pin'),pl=$$('.pi-i'),pi=n=>{pick(pp,n);pick(pl,n)};pp.forEach((e,i)=>{e.setAttribute('aria-label',`Điểm ${i+1}: ${$('h3',pl[i]).textContent}`);btn(e,()=>pi(i))});pl.forEach((e,i)=>btn(e,()=>pi(i)));pi(0);
 
-/* phạm vi sử dụng */
-const qs=$$('[data-qh]'),qn=['trưng bày tương tác','giáo dục','thiết kế sản phẩm','truyền thông của bên thứ ba'];
-const qo=()=>{const a=qn.filter((_,i)=>qs[i].classList.contains('on'));$('[data-qh-out]').textContent=a.length?`Cho phép: ${a.join(', ')}. ${a.length<4?'Các mục đích khác phải xin phép bảo tàng.':'Mỗi lần sử dụng vẫn cần ghi nguồn bảo tàng.'}`:'Hiện vật đang đóng: mọi mục đích sử dụng đều phải xin phép bảo tàng.'};
-qs.forEach(e=>{e.setAttribute('aria-checked',e.classList.contains('on'));e.setAttribute('aria-label',$('h3',e).textContent);btn(e,()=>{e.setAttribute('aria-checked',e.classList.toggle('on'));qo()},'switch')});
+/* bốn lớp dữ liệu */
+const qs=$$('[data-qh]'),QT=['Quyền sở hữu và quản lý hiện vật không thay đổi trong suốt quá trình hợp tác.','HIA bàn giao đầy đủ cho bảo tàng, giữ bản sao để phát triển sản phẩm trong danh mục đã thống nhất.','Bảo tàng nhận bản sao để lưu trữ, nghiên cứu. Khai thác ngoài phạm vi thoả thuận cần hai bên đồng ý bằng văn bản.','Quyền này không bao gồm tài liệu gốc, dữ liệu số gốc và dữ liệu chuẩn hoá đã dùng để sáng tạo.'];
+const qi=n=>{pick(qs,n);$('[data-qh-out]').textContent=QT[n]};
+qs.forEach((e,i)=>{e.setAttribute('aria-label',$('h3',e).textContent+': '+$('.o',e).textContent);btn(e,()=>qi(i))});qi(0);
 
 /* bảng tính nguồn thu */
 const N=k=>$(`[data-nt=${k}]`),pr=[],mk=(k,lb,min,max,step,v)=>{const r=N(k),i=document.createElement('input');Object.assign(i,{type:'range',min,max,step,value:v});i.setAttribute('aria-label',lb);r.append(i);pr.push(()=>{const x=(i.value-min)/(max-min)*640+16;$('.f',r).style.width=x+'px';$('.b',r).style.left=x+'px'});i.oninput=calc;return i};

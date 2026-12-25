@@ -206,7 +206,7 @@ KT = [('Làm trước', 'Một hiện vật, một căn phòng', 'Bản sao đ�
   ('Bước hai', 'Tour đêm 3D mapping', 'Dùng sân và kiến trúc sẵn có, bán vé riêng.', 'TP. Hồ Chí Minh', 'Gần 2.000 vé', 'đặt trong chưa đầy hai tuần, Bảo tàng Chứng tích Chiến tranh'),
   ('Bước ba', 'Bộ trải nghiệm lưu động', 'Làm một lần, luân chuyển qua nhiều bảo tàng để chia chi phí.', 'Paris, REVIVRE', 'Từ 150 m²', 'trải nghiệm AR 15 phút, có bản lưu động'),
   ('Dài hạn', 'Phòng immersive cố định', 'Đầu tư khi thí điểm đã có số liệu về khách.', 'Singapore Odyssea', 'Mở từ 8/2025', 'vòng tay RFID cá nhân hoá hành trình')]
-S('kha-thi', 'dark', 3, 'Khả thi tại Việt Nam', 'Bốn mô hình immersive, <i>bắt đầu từ quy mô nhỏ</i>',
+S('kha-thi', 'dark', 3, 'Khả thi tại Việt Nam', '4 mô hình trải nghiệm tương tác theo từng giai đoạn',
   '<div class="kt4">' + ''.join(f'<div class="kt rise" style="--i:{i+2};margin-top:{(3-i)*42}px"><p class="b">{b}</p><h3>{h}</h3><p class="d">{d}</p><div class="rf"><p class="pl">{pl}</p><p class="num">{n}</p><p class="s">{x}</p></div></div>' for i, (b, h, d, pl, n, x) in enumerate(KT)) + '</div>',
   'Bốn mô hình xếp theo thứ tự nên làm. Đọc từ trái sang phải: quy mô và mức đầu tư tăng dần. Nhật Bản: số liệu của Trung tâm Khai thác Di sản Văn hoá, cộng 20 hoạt động có đếm khách. TP. Hồ Chí Minh: tour đêm của Bảo tàng Chứng tích Chiến tranh, vé người lớn 150.000 đồng, không phải dự án của HIA. Không tìm thấy số khách công bố của Singapore Odyssea. Thứ tự ưu tiên là đánh giá sơ bộ, chưa có báo giá kỹ thuật; cần khảo sát từng bảo tàng.',
   foot='Thứ tự ưu tiên là đánh giá sơ bộ, sẽ xác nhận sau khảo sát')
@@ -302,22 +302,24 @@ S('ip-hub', 'dark', 3, 'HIA IP Hub', 'Sau số hoá, dữ liệu <i>được đ�
 ''' + ''.join(f'<div class="iu-u rise" style="--i:{i+4};top:{300+i*247}px"><h3>{h}</h3><p class="d">{d}</p><p class="o">{o}</p></div>' for i, (h, d, o) in enumerate([
   ('Nhà thiết kế', 'Tìm hiện vật, đọc hồ sơ, tải dữ liệu đúng phạm vi cho phép.', 'Đăng thiết kế đã thẩm định'),
   ('Đơn vị sản xuất', 'Tìm thiết kế đã thẩm định, gửi đề nghị hợp tác và cấp phép.', 'Làm sản phẩm có tem truy xuất')])) + '''
-<div class="iu-b rise" style="--i:6"><p class="k">Trở lại bảo tàng</p><p>Duyệt mẫu trước sản xuất</p><p>Phí bản quyền từ sản phẩm</p><p>Báo cáo đối soát định kỳ</p></div>''',
+<div class="iu-b rise" style="--i:6"><p class="k" style="text-align:center">Trở lại đơn vị quản lý IP gốc</p><p style="transform:translate(205px, 0)">Phí bản quyền từ sản phẩm</p><p style="transform:translate(409px, 0)">Báo cáo đối soát định kỳ</p></div>''',
   'Trang này trả lời câu hỏi: sau khi số hoá, dữ liệu đi về đâu. Đọc từ trái sang phải. Kho dữ liệu gốc là điểm cuối của quy trình ở trang trước; bảo tàng chọn phần dữ liệu được đưa lên HIA IP Hub. Trên Hub, mỗi tệp ghi rõ phạm vi sử dụng và đi kèm hồ sơ nguồn gốc. Nhà thiết kế tìm hiện vật, đọc hồ sơ, tải dữ liệu trong phạm vi được cấp quyền, rồi đưa thiết kế đã thẩm định lên Hub. Đơn vị sản xuất tìm thiết kế ở đó, gửi đề nghị hợp tác và cấp phép, sau đó làm sản phẩm có tem truy xuất. Hàng dưới là phần quay về bảo tàng: duyệt mẫu, phí bản quyền, báo cáo đối soát. Ảnh giữa là giao diện bản demo. Nguyên tắc về quyền ở trang sau.', 'Giao diện IP Hub trong ảnh là bản demo')
 
 # ---------- 19. Quyền ----------
-QH = [('Trưng bày tương tác tại bảo tàng', 'Phòng immersive, bàn chạm, AR', True), ('Giáo dục, nghiên cứu', 'Phi thương mại, ghi nguồn', True), ('Thiết kế sản phẩm', 'Từng mẫu cần bảo tàng duyệt', True), ('Bên thứ ba quảng cáo', 'Xét riêng từng đề nghị', False)]
-S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Bảo tàng giữ quyền quyết định <i>với từng hiện vật</i>',
-  '''<div class="qh-win rise" style="--i:2"><div class="qh-bar"><p>Phạm vi sử dụng tư liệu</p><p class="r">Minh hoạ</p></div>
-<div class="qh-pic"><img src="{{lamp}}" alt="Đèn đồng hình người quỳ trên nền tối"></div><p class="qh-nm"><b>Đèn người quỳ</b></p>
-<div class="qh-r">''' + ''.join(f'<div class="qh-t{" on" if on else ""}" data-qh="{i}"><div><h3>{h}</h3><p class="d">{d}</p></div><div class="qh-sw"><div class="kn"></div></div></div>' for i, (h, d, on) in enumerate(QH)) + '''</div>
-<p class="qh-out" data-qh-out="1">Cho phép: trưng bày tương tác, giáo dục, thiết kế sản phẩm. Các mục đích khác phải xin phép bảo tàng.</p></div>
+QH = [('Tài liệu gốc', 'Hiện vật và hồ sơ gắn với hiện vật', 'Sở hữu toàn dân', 'Bảo tàng quản lý'),
+  ('Dữ liệu số gốc', 'Ảnh chụp, file quét 3D nguyên bản', 'Đồng sở hữu', 'Bảo tàng là chủ quản'),
+  ('Dữ liệu chuẩn hoá', 'Đã làm sạch, phân loại, bổ sung', 'Đồng sở hữu', 'Bảo tàng và HIA'),
+  ('Dữ liệu sáng tạo', 'Thiết kế lấy cảm hứng từ dữ liệu gốc', 'Đơn vị thiết kế', 'Với phần tự sáng tạo')]
+S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Quyền với dữ liệu <i>được phân định theo từng lớp</i>',
+  '''<div class="qh-win rise" style="--i:2"><div class="qh-bar"><p>Bốn lớp dữ liệu</p><p class="r">Quyền sở hữu, quản lý</p></div>
+<div class="qh-r">''' + ''.join(f'<div class="qh-t{" on" if i == 0 else ""}" data-qh="{i}"><div><h3>{h}</h3><p class="d">{d}</p></div><div class="w"><p class="o">{o}</p><p class="d">{m}</p></div></div>' for i, (h, d, o, m) in enumerate(QH)) + '''</div>
+<p class="qh-out" data-qh-out="1">Quyền sở hữu và quản lý hiện vật không thay đổi trong suốt quá trình hợp tác.</p></div>
 <div class="qh-l">''' + ''.join(f'<div class="qh-p rise" style="--i:{i+3}"><p class="n">{i+1}</p><div><h3>{h}</h3><p class="d">{d}</p></div></div>' for i, (h, d) in enumerate([
-  ('Quyền ghi rõ trong hợp đồng', 'HIA đề xuất dữ liệu số hoá từ hiện vật thuộc về bảo tàng; HIA dùng trong phạm vi và thời hạn được cấp.'),
-  ('Mỗi mục đích, một lần cho phép', 'Trưng bày, giáo dục và thương mại được tách riêng trên HIA IP Hub, thay cho một giấy phép chung.'),
-  ('Thẩm định trước khi công bố', 'Nội dung và mẫu sản phẩm được cán bộ chuyên môn của bảo tàng duyệt.'),
-  ('Rút lại khi có sai phạm', 'Bảo tàng có quyền dừng việc sử dụng nếu nội dung làm sai lệch giá trị di sản.')])) + '</div>',
-  'Điều bảo tàng thường lo nhất là mất kiểm soát. HIA đề xuất bốn nguyên tắc: quyền ghi rõ trong hợp đồng, cho phép theo từng mục đích, thẩm định trước khi công bố, và quyền rút lại. Khung bên trái minh hoạ cách bảo tàng bật hoặc tắt phạm vi sử dụng của một hiện vật; đây là mô phỏng để trao đổi, không phải ảnh chụp tính năng đang vận hành. Lưu ý: Luật Di sản văn hoá hạn chế làm bản sao cổ vật vì mục đích lợi nhuận, nên sản phẩm cần là thiết kế phát triển từ hiện vật. Các điều khoản cụ thể cần pháp chế hai bên xác nhận.', w=True)
+  ('Thống nhất danh mục trước khi khai thác', 'Biên bản đồng thuận ghi rõ từng hiện vật, loại dữ liệu, mục đích, phạm vi và thời hạn.'),
+  ('Bên thứ ba cần bảo tàng đồng ý', 'Đồng ý bằng văn bản trong 10 ngày làm việc. Quá hạn không trả lời được coi là không đồng ý.'),
+  ('Thẩm định trước khi công bố', 'Lãnh đạo bảo tàng làm Chủ tịch Hội đồng thẩm định nội dung lịch sử, văn hoá.'),
+  ('HIA chi trả kinh phí xây dựng dữ liệu', 'Bảo tàng không phải hoàn trả. Khoản này được trừ khi tính lợi nhuận, đối soát hằng quý.')])) + '</div>',
+  'Trang này trả lời câu hỏi bảo tàng thường đặt ra đầu tiên: dữ liệu số hoá thuộc về ai. Bảng bên trái chia dữ liệu thành bốn lớp. Tài liệu gốc thuộc sở hữu toàn dân, do bảo tàng quản lý, và không thay đổi khi hợp tác. Dữ liệu số gốc là ảnh và file 3D nguyên bản: hai bên đồng sở hữu, bảo tàng là chủ quản, HIA bàn giao đầy đủ và được giữ bản sao để phát triển sản phẩm trong danh mục đã thống nhất. Dữ liệu chuẩn hoá do hai bên đồng sở hữu; bảo tàng nhận bản sao để lưu trữ, nghiên cứu, quản lý. Dữ liệu sáng tạo thuộc đơn vị thiết kế, chỉ với phần do đơn vị đó sáng tạo. Bên phải là bốn nguyên tắc vận hành. Hai bên cùng thống nhất danh mục hiện vật trước khi khai thác. Đối tác thiết kế, sản xuất được nhận dữ liệu khi biên bản đồng thuận đã ghi rõ việc cho phép. Sản phẩm làm giống hiện vật phải có ít nhất một đặc điểm khác so với hiện vật, không dùng bản sao di vật, cổ vật, bảo vật quốc gia vì mục đích lợi nhuận. Đây là khung nguyên tắc đề xuất; điều khoản áp dụng theo thoả thuận ký với từng bảo tàng.', 'Khung nguyên tắc đề xuất, điều khoản cụ thể theo thoả thuận với từng bảo tàng', w=True)
 
 # ---------- 17. Nguồn thu ----------
 S('nguon-thu', '', 3, 'Nguồn thu của bảo tàng', 'Giá trị hiện vật <i>quay về nuôi hoạt động bảo tàng</i>',
@@ -374,7 +376,7 @@ NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14
   ('Mô hình immersive', 'Trung tâm Khai thác Di sản Văn hoá Nhật Bản, 8/2023. MNHN Paris. Bảo tàng Quốc gia Singapore. Việt Nam: Báo Văn hóa, 8/2026 (177 bảo tàng), 12/2026 (tour đêm); SGGP (giá vé).'),
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
   ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
-  ('Hình ảnh', 'Không gian immersive là phối cảnh. Màn hình dịch vụ, bảng phạm vi sử dụng và bảng tính nguồn thu là minh hoạ.')]
+  ('Hình ảnh', 'Không gian immersive là phối cảnh. Màn hình dịch vụ và bảng tính nguồn thu là minh hoạ.')]
 S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Phần lớn số liệu ở trang 8, 9 và 16 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
 
 # thứ tự trang theo bản người dùng đã xếp trong Slides

@@ -59,7 +59,7 @@ for f in sorted(glob.glob(H + '/fonts/*.woff2')):
 mt = lambda n: 'image/png' if IMG[n].endswith('png') else 'image/jpeg'
 body = re.sub(r'<aside>[\s\S]*?</aside>', '', html)
 body = re.sub(r'src="\{\{([\w-]+)\}\}"', r'data-i="\1"', body); assert '{{' not in body
-imgs = json.dumps({n: f'data:{mt(n)};base64,{b64(IMG[n])}' for n in sorted(names | {'drum3d'})})
+imgs = json.dumps({n: f'data:{mt(n)};base64,{b64(IMG[n])}' for n in sorted(names | {'drum3d', 'lamp'})})
 doc = f'''<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1"><title>{TITLE}</title><meta name="claude:search" content="Bộ slide tương tác mời bảo tàng hợp tác với HIA. Người xem chuyển trang bằng phím mũi tên, soi hoa văn trống đồng, thử sáu dịch vụ truyền thông tương tác và immersive, đổi nhóm khách và kéo bảng tính phí bản quyền. Tông nâu đồng và vàng, chữ Playfair Display.">
 <style>{faces}</style><style>{open(H+"/player.css").read()}</style><style>{css}</style><style>{open(H+"/interactive.css").read()}</style></head>

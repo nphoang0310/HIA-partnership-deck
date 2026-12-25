@@ -113,18 +113,12 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .qh-bar { height: 60px; box-sizing: border-box; padding: 0 28px; background: var(--deep); display: flex; align-items: center; justify-content: space-between; }
 .qh-bar p { font-size: 24px; font-weight: 600; color: var(--champagne); }
 .qh-bar .r { font-weight: 400; color: var(--on-dark-2); }
-.qh-pic { position: absolute; left: 28px; top: 88px; width: 250px; height: 360px; border-radius: 10px; overflow: hidden; }
-.qh-pic img { width: 250px; height: 434px; object-fit: cover; display: block; }
-.qh-nm { position: absolute; left: 28px; top: 462px; width: 250px; font-size: 24px; line-height: 1.3; color: var(--body); }
-.qh-nm b { color: var(--ink); }
-.qh-r { position: absolute; left: 310px; top: 78px; width: 562px; }
-.qh-t { display: grid; grid-template-columns: 1fr 104px; column-gap: 20px; align-items: center; padding: 15px 0; border-bottom: 1px solid var(--line); }
-.qh-t h3 { font-size: 26px; line-height: 1.2; font-weight: 700; color: var(--ink); }
-.qh-t .d { font-size: 24px; line-height: 1.3; color: var(--body); margin-top: 2px; }
-.qh-sw { position: relative; width: 96px; height: 52px; box-sizing: border-box; border-radius: 999px; background: #A08F7E; }
-.qh-sw .kn { position: absolute; left: 6px; top: 6px; width: 40px; height: 40px; border-radius: 50%; background: #FCFAF5; transition: transform 0.25s ease-out; }
-.qh-t.on .qh-sw { background: #2F6B3A; }
-.qh-t.on .qh-sw .kn { transform: translateX(44px); }
+.qh-r { position: absolute; left: 0; top: 60px; width: 898px; }
+.qh-t { display: grid; grid-template-columns: 1fr 306px; column-gap: 24px; align-items: center; height: 107px; box-sizing: border-box; padding: 0 28px; border-bottom: 1px solid var(--line); }
+.qh-t h3 { font-size: 28px; line-height: 1.2; font-weight: 700; color: var(--ink); }
+.qh-t .o { font-size: 26px; line-height: 1.2; font-weight: 700; color: var(--deep); }
+.qh-t .d { font-size: 24px; line-height: 1.25; color: var(--body); margin-top: 4px; }
+.qh-t.on { background: #F6E7C3; }
 .qh-out { position: absolute; left: 28px; right: 28px; bottom: 22px; box-sizing: border-box; padding: 13px 20px; border-radius: 10px; background: #F6E7C3; font-size: 24px; line-height: 1.34; font-weight: 600; color: var(--ink); }
 .qh-l { position: absolute; left: 1088px; top: 300px; width: 704px; }
 .qh-p { display: grid; grid-template-columns: 66px 1fr; column-gap: 16px; padding: 18px 0 19px; border-top: 1px solid #D8C49A; }
