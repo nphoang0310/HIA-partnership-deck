@@ -307,7 +307,7 @@ S('ip-hub', 'dark', 3, 'HIA IP Hub', 'Sau số hoá, dữ liệu <i>được đ�
 
 # ---------- 19. Quyền ----------
 QH = [('Tài liệu gốc', 'Hiện vật và hồ sơ gắn với hiện vật', 'Sở hữu toàn dân', 'Bảo tàng quản lý'),
-  ('Dữ liệu số gốc', 'Ảnh chụp, file quét 3D nguyên bản', 'Đồng sở hữu', 'Bảo tàng là chủ quản'),
+  ('Dữ liệu số hoá', 'Ảnh chụp, file quét 3D nguyên bản', 'Đồng sở hữu', 'Bảo tàng là chủ quản'),
   ('Dữ liệu chuẩn hoá', 'Đã làm sạch, phân loại, bổ sung', 'Đồng sở hữu', 'Bảo tàng và HIA'),
   ('Dữ liệu sáng tạo', 'Thiết kế lấy cảm hứng từ dữ liệu gốc', 'Đơn vị thiết kế', 'Với phần tự sáng tạo')]
 S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Quyền với dữ liệu <i>được phân định theo từng lớp</i>',
@@ -316,10 +316,10 @@ S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Quyền với dữ liệu <i>đ
 <p class="qh-out" data-qh-out="1">Quyền sở hữu và quản lý hiện vật không thay đổi trong suốt quá trình hợp tác.</p></div>
 <div class="qh-l">''' + ''.join(f'<div class="qh-p rise" style="--i:{i+3}"><p class="n">{i+1}</p><div><h3>{h}</h3><p class="d">{d}</p></div></div>' for i, (h, d) in enumerate([
   ('Thống nhất danh mục trước khi khai thác', 'Biên bản đồng thuận ghi rõ từng hiện vật, loại dữ liệu, mục đích, phạm vi và thời hạn.'),
-  ('Bên thứ ba cần bảo tàng đồng ý', 'Đồng ý bằng văn bản trong 10 ngày làm việc. Quá hạn không trả lời được coi là không đồng ý.'),
+  ('Bảo tàng duyệt bên nhận dữ liệu', 'HIA chỉ chia sẻ dữ liệu khi có văn bản đồng ý, hoặc theo biên bản đồng thuận.'),
   ('Thẩm định trước khi công bố', 'Lãnh đạo bảo tàng làm Chủ tịch Hội đồng thẩm định nội dung lịch sử, văn hoá.'),
   ('HIA chi trả kinh phí xây dựng dữ liệu', 'Bảo tàng không phải hoàn trả kinh phí này. Doanh thu sản phẩm được đối soát hằng quý.')])) + '</div>',
-  'Trang này trả lời câu hỏi bảo tàng thường đặt ra đầu tiên: dữ liệu số hoá thuộc về ai. Bảng bên trái chia dữ liệu thành bốn lớp. Tài liệu gốc thuộc sở hữu toàn dân, do bảo tàng quản lý, và không thay đổi khi hợp tác. Dữ liệu số gốc là ảnh và file 3D nguyên bản: hai bên đồng sở hữu, bảo tàng là chủ quản, HIA bàn giao đầy đủ và được giữ bản sao để phát triển sản phẩm trong danh mục đã thống nhất. Dữ liệu chuẩn hoá do hai bên đồng sở hữu; bảo tàng nhận bản sao để lưu trữ, nghiên cứu, quản lý. Dữ liệu sáng tạo thuộc đơn vị thiết kế, chỉ với phần do đơn vị đó sáng tạo. Bên phải là bốn nguyên tắc vận hành. Hai bên cùng thống nhất danh mục hiện vật trước khi khai thác. Đối tác thiết kế, sản xuất được nhận dữ liệu khi biên bản đồng thuận đã ghi rõ việc cho phép. Sản phẩm làm giống hiện vật phải có ít nhất một đặc điểm khác so với hiện vật, không dùng bản sao di vật, cổ vật, bảo vật quốc gia vì mục đích lợi nhuận. Đây là khung nguyên tắc đề xuất; điều khoản áp dụng theo thoả thuận ký với từng bảo tàng.', 'Khung nguyên tắc đề xuất, điều khoản cụ thể theo thoả thuận với từng bảo tàng', w=True)
+  'Trang này trả lời câu hỏi bảo tàng thường đặt ra đầu tiên: dữ liệu số hoá thuộc về ai. Bảng bên trái chia dữ liệu thành bốn lớp. Tài liệu gốc thuộc sở hữu toàn dân, do bảo tàng quản lý, và không thay đổi khi hợp tác. Dữ liệu số hoá là ảnh và file 3D nguyên bản: hai bên đồng sở hữu, bảo tàng là chủ quản, HIA bàn giao đầy đủ và được giữ bản sao để phát triển sản phẩm trong danh mục đã thống nhất. Dữ liệu chuẩn hoá do hai bên đồng sở hữu; bảo tàng nhận bản sao để lưu trữ, nghiên cứu, quản lý. Dữ liệu sáng tạo thuộc đơn vị thiết kế, chỉ với phần do đơn vị đó sáng tạo. Bên phải là bốn nguyên tắc vận hành. Hai bên cùng thống nhất danh mục hiện vật trước khi khai thác. HIA không tự chuyển dữ liệu cho bên thứ ba. Đối tác thiết kế, sản xuất được nhận dữ liệu khi biên bản đồng thuận đã ghi rõ việc cho phép. Với các bên khác, HIA gửi hồ sơ đề nghị; bảo tàng trả lời bằng văn bản trong 10 ngày làm việc kể từ ngày nhận đủ hồ sơ, hết hạn mà chưa có văn bản thì coi là không đồng ý. Sản phẩm làm giống hiện vật phải có ít nhất một đặc điểm khác so với hiện vật, không dùng bản sao di vật, cổ vật, bảo vật quốc gia vì mục đích lợi nhuận. Đây là khung nguyên tắc đề xuất; điều khoản áp dụng theo thoả thuận ký với từng bảo tàng.', 'Khung nguyên tắc đề xuất, điều khoản cụ thể theo thoả thuận với từng bảo tàng', w=True)
 
 # ---------- 17. Nguồn thu ----------
 S('nguon-thu', '', 3, 'Nguồn thu của bảo tàng', 'Giá trị hiện vật <i>quay về nuôi hoạt động bảo tàng</i>',

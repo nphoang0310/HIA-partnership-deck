@@ -69,7 +69,7 @@ D.addEventListener('pointermove',e=>{if(tor)return torch(...at(D,e));if(dr!==nul
 const pp=$$('.pi-pin'),pl=$$('.pi-i'),pi=n=>{pick(pp,n);pick(pl,n)};pp.forEach((e,i)=>{e.setAttribute('aria-label',`Điểm ${i+1}: ${$('h3',pl[i]).textContent}`);btn(e,()=>pi(i))});pl.forEach((e,i)=>btn(e,()=>pi(i)));pi(0);
 
 /* bốn lớp dữ liệu */
-const qs=$$('[data-qh]'),QT=['Quyền sở hữu và quản lý hiện vật không thay đổi trong suốt quá trình hợp tác.','HIA bàn giao đầy đủ cho bảo tàng, giữ bản sao để phát triển sản phẩm trong danh mục đã thống nhất.','Bảo tàng nhận bản sao để lưu trữ, nghiên cứu. Khai thác ngoài phạm vi thoả thuận cần hai bên đồng ý bằng văn bản.','Quyền này không bao gồm tài liệu gốc, dữ liệu số gốc và dữ liệu chuẩn hoá đã dùng để sáng tạo.'];
+const qs=$$('[data-qh]'),QT=['Quyền sở hữu và quản lý hiện vật không thay đổi trong suốt quá trình hợp tác.','HIA bàn giao đầy đủ cho bảo tàng, giữ bản sao để phát triển sản phẩm trong danh mục đã thống nhất.','Bảo tàng nhận bản sao để lưu trữ, nghiên cứu. Khai thác ngoài phạm vi thoả thuận cần hai bên đồng ý bằng văn bản.','Quyền này không bao gồm tài liệu gốc, dữ liệu số hoá và dữ liệu chuẩn hoá đã dùng để sáng tạo.'];
 const qi=n=>{pick(qs,n);$('[data-qh-out]').textContent=QT[n]};
 qs.forEach((e,i)=>{e.setAttribute('aria-label',$('h3',e).textContent+': '+$('.o',e).textContent);btn(e,()=>qi(i))});qi(0);
 
