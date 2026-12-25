@@ -27,6 +27,7 @@
   "quy-trinh",
   "ip-hub",
   "hia-store",
+  "san-pham",
   "dich-vu",
   "kha-thi",
   "hanh-trinh",
@@ -51,7 +52,7 @@
   },
   "s4": {
    "description": "Dịch vụ khác",
-   "start": "dich-vu"
+   "start": "san-pham"
   }
  },
  "faces": {

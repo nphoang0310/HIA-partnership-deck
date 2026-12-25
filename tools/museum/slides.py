@@ -391,20 +391,28 @@ NG = [('Chính sách trong nước', 'Luật 45/2024/QH15, Điều 74, 75, 77. N
   ('Mô hình immersive', 'Bảo tàng Nghệ thuật Cleveland, 5/2019. Euronews, 10/2022: game Father and Son. Newsis, 7/2022: phòng chiếu số Hàn Quốc. Việt Nam: Báo Văn hóa, 8/2026 (177 bảo tàng), 12/2026 (tour đêm); SGGP (giá vé).'),
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
   ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Tượng Ganesha: Bảo tàng Điêu khắc Chăm Đà Nẵng. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
-  ('Hình ảnh', 'Phối cảnh là minh hoạ. Wikimedia, đã cắt, chỉnh màu. Trang 6: Ltn12345, BY-SA 4.0; Supanut Arunoprayote, BY 4.0; Mortel, BY 2.0. Trang 16: CMA, BY 4.0; Prenn, BY-SA 3.0; Lalupa, BY-SA 4.0; Mortel, BY 2.0 (giấy phép CC).')]
+  ('Hình ảnh', 'Phối cảnh là minh hoạ. Wikimedia, đã cắt, chỉnh màu. Trang 6: Ltn12345, BY-SA 4.0; Supanut Arunoprayote, BY 4.0; Mortel, BY 2.0. Trang 17: CMA, BY 4.0; Prenn, BY-SA 3.0; Lalupa, BY-SA 4.0; Mortel, BY 2.0 (giấy phép CC).')]
 S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', '')
 
+# ---------- Phát triển sản phẩm merchandise ----------
+S('san-pham', '', 4, 'Phát triển sản phẩm merchandise', 'Từ một hiện vật <i>đến một bộ sưu tập sản phẩm</i>',
+  '''<div class="md-src rise" style="--i:2"><img src="{{drum}}" alt="Hoa văn mặt trống đồng Ngọc Lũ"><p class="k">Hiện vật gốc</p><p class="v">Trống đồng Ngọc Lũ</p></div>
+<svg class="fade" style="--i:3;position:absolute;left:534px;top:448px" width="44" height="44" viewBox="0 0 44 44" data-alt="decorative"><path d="M6 22 H36 M24 10 L36 22 L24 34" fill="none" stroke="#9E3412" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="md-ps"><div class="md-p rise" style="--i:3"><img src="{{sp1}}" alt="Túi vải lấy hoa văn trống đồng, hình minh hoạ"><p>Túi vải</p></div><div class="md-p rise" style="--i:4"><img src="{{sp2}}" alt="Khăn lụa lấy hoa văn trống đồng, hình minh hoạ"><p>Khăn lụa</p></div><div class="md-p rise" style="--i:5"><img src="{{sp3}}" alt="Sổ tay, bút ký lấy hoa văn trống đồng, hình minh hoạ"><p>Sổ tay, bút ký</p></div><div class="md-p rise" style="--i:6"><img src="{{sp4}}" alt="Móc khoá lấy hoa văn trống đồng, hình minh hoạ"><p>Móc khoá</p></div></div>
+<div class="md-st rise" style="--i:7"><div><p class="n">1</p><p class="t">Tư vấn danh mục</p><p class="d">Chọn hiện vật, nhóm khách và mức giá phù hợp.</p></div><div><p class="n">2</p><p class="t">Thiết kế</p><p class="d">Phát triển mẫu từ dữ liệu số hoá của hiện vật.</p></div><div><p class="n">3</p><p class="t">Thẩm định</p><p class="d">Bảo tàng duyệt mẫu trước khi sản xuất.</p></div><div><p class="n">4</p><p class="t">Sản xuất</p><p class="d">Kết nối làng nghề, xưởng thủ công, OEM/ODM.</p></div><div><p class="n">5</p><p class="t">Phân phối</p><p class="d">Bán tại cửa hàng bảo tàng và HIA Store, gắn mã QR/NFC.</p></div></div>''',
+  'HIA nhận phát triển trọn gói sản phẩm merchandise cho bảo tàng. Ví dụ trên trang: từ hoa văn mặt trống đồng Ngọc Lũ có thể phát triển thành túi vải, khăn lụa, sổ tay và móc khoá. Dịch vụ gồm năm bước: tư vấn danh mục, thiết kế, thẩm định, sản xuất và phân phối. Bảo tàng duyệt mẫu trước khi đưa vào sản xuất. Hình sản phẩm trên trang là minh hoạ.', foot='Hình sản phẩm là minh hoạ')
+
 # thứ tự trang theo bản người dùng đã xếp trong Slides
-ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh ip-hub hia-store dich-vu kha-thi hanh-trinh phong-immersive nguon-thu phuong-an loi-moi nguon'.split()
+ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh ip-hub hia-store san-pham dich-vu kha-thi hanh-trinh phong-immersive nguon-thu phuong-an loi-moi nguon'.split()
 SLIDES = [x for x in SLIDES if x[0] != 'quyen']  # người dùng đã gỡ trang Quyền trong Slides
 assert sorted(ORDER) == sorted(i for i, _ in SLIDES)
 SLIDES.sort(key=lambda x: ORDER.index(x[0]))
-SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'doi-tuong'}, 's3': {'description': P3, 'start': 'giai-phap'}, 's4': {'description': P4, 'start': 'dich-vu'}}
+SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'doi-tuong'}, 's3': {'description': P3, 'start': 'giai-phap'}, 's4': {'description': P4, 'start': 'san-pham'}}
 
 # trang người dùng đã sửa tay trong Slides: live/<id>.html thay cho bản dựng ở trên, sửa tiếp thì sửa trong tệp đó
 SLIDES = [(i, open(f'{H}/live/{i}.html').read() if os.path.exists(f'{H}/live/{i}.html') else h) for i, h in SLIDES]
 
-# dấu phần 1–4 bên phải: từ trang dich-vu trở đi thuộc phần 4
+# dấu phần 1–4 bên phải: từ trang san-pham trở đi thuộc phần 4
 _sn = lambda h, n: re.sub(r'(<div class="sn"[^>]*?)aria-label="[^"]*"([^>]*>).*?</div>', lambda m: f'{m[1]}aria-label="Phần {n}: {(P1, P2, P3, P4)[n-1]}"{m[2]}' + ''.join(f'<p class="{"on" if k == n else ""}">{k}</p>' for k in (1, 2, 3, 4)) + '</div>', h)
-_pt = lambda i: 1 if ORDER.index(i) < ORDER.index('doi-tuong') else 2 if ORDER.index(i) < ORDER.index('giai-phap') else 3 if ORDER.index(i) < ORDER.index('dich-vu') else 4
+_pt = lambda i: 1 if ORDER.index(i) < ORDER.index('doi-tuong') else 2 if ORDER.index(i) < ORDER.index('giai-phap') else 3 if ORDER.index(i) < ORDER.index('san-pham') else 4
 SLIDES = [(i, _sn(h, _pt(i))) for i, h in SLIDES]
