@@ -26,7 +26,6 @@
   "giai-phap",
   "quy-trinh",
   "ip-hub",
-  "quyen",
   "hia-store",
   "dich-vu",
   "kha-thi",
@@ -49,6 +48,10 @@
   "s3": {
    "description": "Giải pháp của HIA",
    "start": "giai-phap"
+  },
+  "s4": {
+   "description": "Dịch vụ khác",
+   "start": "dich-vu"
   }
  },
  "faces": {

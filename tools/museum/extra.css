@@ -322,3 +322,10 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .hs-p .ic { flex: none; width: 84px; height: 84px; border-radius: 50%; background: var(--deep); display: flex; align-items: center; justify-content: center; }
 .hs-p h3 { font-size: 32px; line-height: 1.2; font-weight: 700; color: var(--ink); }
 .hs-p .d { font-size: 25px; line-height: 1.38; color: var(--body); margin-top: 6px; }
+
+.op-law { top: 316px; }
+.op-law .op-k { font-size: 26px; line-height: 1.3; font-weight: 700; color: var(--gold-ink); margin-bottom: 14px; }
+.op-law .op-ref { font-size: 24px; line-height: 1.35; color: var(--body); margin-top: 14px; }
+.op-law .op .what { font-size: 26px; min-height: 178px; margin-top: 26px; }
+.op-law .op .so { font-size: 25px; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); }
+.ml-row .t span { font-size: 28px; line-height: 1.3; font-weight: 500; color: var(--champagne); }

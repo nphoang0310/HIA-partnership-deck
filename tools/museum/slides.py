@@ -1,11 +1,11 @@
 TITLE = 'HIA – Mời bảo tàng cùng kiến tạo trải nghiệm di sản'
-P1, P2, P3 = 'Giới thiệu về HIA', 'Cơ hội, thách thức của bảo tàng', 'Giải pháp của HIA'
+P1, P2, P3, P4 = 'Giới thiệu về HIA', 'Cơ hội, thách thức của bảo tàng', 'Giải pháp của HIA', 'Dịch vụ khác'
 MK = '<div class="mk tl"></div><div class="mk tr"></div><div class="mk bl"></div><div class="mk br"></div>'
 SLIDES = []
 
 def S(id, cls, part, kicker, title, body, note, foot='', grid=False, w=False):
     dark = cls in ('dark', 'night')
-    sn = '' if not part else f'<div class="sn" aria-label="Phần {part}: {(P1, P2, P3)[part-1]}">' + ''.join(f'<p class="{"on" if n == part else ""}">{n}</p>' for n in (1, 2, 3)) + '</div>\n'
+    sn = '' if not part else f'<div class="sn" aria-label="Phần {part}: {(P1, P2, P3, P4)[part-1]}">' + ''.join(f'<p class="{"on" if n == part else ""}">{n}</p>' for n in (1, 2, 3, 4)) + '</div>\n'
     logo = 'logo-ivory' if dark else 'logo-red'
     f = f'<div class="foot"><img src="{{{{{logo}}}}}" alt="Logo HIA">' + (f'<p>{foot}</p>' if foot else '') + '<p class="pg"></p></div>'
     SLIDES.append((id, f'''<section id="{id}"{f' class="{cls}"' if cls else ''} lang="vi" data-transition="fade">
@@ -119,14 +119,13 @@ S('doi-tuong', '', 2, 'Đơn vị quản lý di sản', 'Ba nhóm đơn vị <i>
 
 # ---------- 7. Cơ hội ----------
 S('co-hoi', '', 2, 'Cơ hội', 'Chính sách mới trong thời kỳ <i>công nghiệp Văn hoá</i>',
-  '''<div class="op3 op4">
-<div class="op rise" style="--i:2"><p class="big">31/12/2027</p><p class="what">Thời hạn phải số hoá di sản và chia sẻ dữ liệu với Kho dữ liệu văn hoá số quốc gia</p><p class="so">Mỗi hiện vật được số hoá có thể dùng tiếp cho trưng bày tương tác, giáo dục và thiết kế sản phẩm.</p></div>
-<div class="op rise" style="--i:3"><p class="big">7% GDP</p><p class="what">Mục tiêu đóng góp của công nghiệp văn hoá vào năm 2030</p><p class="so">Hiện vật trong kho là tài nguyên sẵn có. Số hoá và cấp quyền khai thác giúp bảo tàng tăng nguồn thu.</p></div>
-<div class="op rise" style="--i:4"><p class="big">100%</p><p class="what">Học sinh tham gia hoạt động văn hoá, nghệ thuật, giáo dục di sản ít nhất một lần mỗi năm học, đến năm 2030</p><p class="so">Bảo tàng có nhu cầu trực tiếp về chương trình tương tác dành cho nhà trường.</p></div>
-<div class="op rise" style="--i:5"><p class="big">3/2027</p><p class="what">Thời điểm dự kiến ban hành bộ tiêu chí hiệu quả hoạt động bảo tàng</p><p class="so">Số liệu về khách và mức độ tham gia sẽ cần được ghi nhận thường xuyên.</p></div>
-</div>
-<div class="op-so rise" style="--i:6"><p class="k">Luật Di sản văn hoá</p><p class="v">Hoạt động trưng bày của bảo tàng bao gồm trưng bày điện tử. Luật cũng ghi nhận hoạt động trải nghiệm tại bảo tàng và cho phép bảo tàng công lập sử dụng tài sản công để cung cấp dịch vụ theo quy định.</p></div>''',
-  'Bốn mốc này lấy từ văn bản của Đảng và Chính phủ. Quyết định 1956 năm 2026 đặt hạn cuối năm 2027 cho việc số hoá và chia sẻ dữ liệu di sản, và dự kiến ban hành bộ tiêu chí hiệu quả hoạt động bảo tàng vào tháng 3 năm 2027. Nghị quyết 299 năm 2026 đặt mục tiêu 80 phần trăm người học vào năm 2028 và 100 phần trăm vào năm 2030; đây là chỉ tiêu chung về hoạt động văn hoá và giáo dục di sản, không phải chỉ tiêu riêng về thăm bảo tàng. Luật Di sản văn hoá 2024 có hiệu lực từ 1/7/2025, các điều 74, 75 và 77. Mục tiêu công nghiệp văn hoá đóng góp 7 phần trăm GDP vào năm 2030 nằm trong Nghị quyết 80 của Bộ Chính trị năm 2026 và Quyết định 2486 năm 2025 của Thủ tướng; đây là mục tiêu của cả ngành, không phải của riêng bảo tàng. Phần của bảo tàng là đưa hiện vật đang lưu kho vào khai thác: số hoá một lần, sau đó cấp quyền cho trưng bày, trải nghiệm và sản phẩm.', grid=True, w=True)
+  '''<div class="op3 op4 op-law">
+<div class="op rise" style="--i:2"><p class="op-k">Luật Di sản văn hoá</p><p class="big">45/2024</p><p class="op-ref">Số 45/2024/QH15, hiệu lực 1/7/2025</p><p class="what">Bảo tàng được trưng bày điện tử và tổ chức hoạt động trải nghiệm</p><p class="so">Bảo tàng công lập được sử dụng tài sản công để cung cấp dịch vụ theo quy định.</p></div>
+<div class="op rise" style="--i:3"><p class="op-k">Nghị định của Chính phủ</p><p class="big">282/2026</p><p class="op-ref">Số 282/2026/NĐ-CP, hiệu lực 14/7/2026</p><p class="what">Quảng bá, phát triển sản phẩm và thị trường công nghiệp văn hoá</p><p class="so">Hướng dẫn Nghị quyết 28/2026/QH16 của Quốc hội về phát triển văn hoá.</p></div>
+<div class="op rise" style="--i:4"><p class="op-k">Nghị định của Chính phủ</p><p class="big">277/2026</p><p class="op-ref">Số 277/2026/NĐ-CP, hiệu lực 9/7/2026</p><p class="what">Khuyến khích đầu tư sản phẩm, dịch vụ văn hoá số theo hình thức đối tác công tư</p><p class="so">Bảo tàng có thêm cơ sở để cùng doanh nghiệp khai thác dữ liệu hiện vật đã số hoá.</p></div>
+<div class="op rise" style="--i:5"><p class="op-k">Nghị quyết của Chính phủ</p><p class="big">100%</p><p class="op-ref">Số 299/NQ-CP, ngày 29/9/2026</p><p class="what">Học sinh tham gia hoạt động văn hoá, nghệ thuật, giáo dục di sản ít nhất một lần mỗi năm học, đến năm 2030</p><p class="so">Bảo tàng có nhu cầu trực tiếp về chương trình tương tác dành cho nhà trường.</p></div>
+</div>''',
+  'Bốn văn bản liên quan đến công nghiệp văn hoá và bảo tàng. Luật Di sản văn hoá 2024: các điều 74, 75 và 77. Nghị định 282 năm 2026 hướng dẫn Nghị quyết 28 của Quốc hội về phát triển văn hoá Việt Nam. Nghị định 277 năm 2026 quy định về hạ tầng văn hoá số. Nghị quyết 299 năm 2026 đặt mục tiêu 80 phần trăm người học vào năm 2028 và 100 phần trăm vào năm 2030; đây là chỉ tiêu chung về hoạt động văn hoá và giáo dục di sản, không phải chỉ tiêu riêng về thăm bảo tàng.', grid=True, w=True)
 
 # ---------- 8. Tiềm năng thương mại ----------
 TN = [('21,55 triệu', 'khách quốc tế trong 11 tháng năm 2026, cao nhất từ trước tới nay'),
@@ -385,21 +384,27 @@ SLIDES.append(('loi-moi', '''<section id="loi-moi" class="dark" lang="vi" data-t
 '''))
 
 # ---------- 20. Nguồn ----------
-NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14, 16. NQ 299/NQ-CP (29/9/2026), Điều 1 khoản 4đ. Luật 45/2024/QH15, Điều 74, 75, 77. 7% GDP: NQ 80-NQ/TW (7/1/2026), QĐ 2486/QĐ-TTg (14/11/2025).'),
+NG = [('Chính sách trong nước', 'Luật 45/2024/QH15, Điều 74, 75, 77. NĐ 282/2026/NĐ-CP, NĐ 277/2026/NĐ-CP: thông cáo báo chí của Bộ Tư pháp, 7/2026. NQ 299/NQ-CP (29/9/2026), Điều 1 khoản 4đ.'),
   ('Case immersive', 'IBJ, Blooloop, IndyStar: THE LUME, 2021–2022. Musée d’Orsay; Paris Region, 5/2025: VR “Paris 1874”. teamLab, Guinness World Records, 7/2024: teamLab Planets.'),
-  ('MU:DS, Cố Cung', 'MU:DS: Herald Business, Segye, 1/2026; Korea.net, 12/2026; Dong-A Ilbo, 10/2025. Cố Cung: Xinhua, 5/2018 và 2/2019; báo cáo Zhiyan, 2/2019.'),
+  ('Thượng Hải, Cố Cung', 'Thượng Hải: Cục Văn vật Thượng Hải (2017); báo cáo bảo tàng Thượng Hải 2024, dẫn trên Sina, 5/2025; Xinhua, 8/2025. Cố Cung: Xinhua, 5/2018, 2/2019; Zhiyan, 2/2019. USD quy đổi theo tỷ giá bình quân năm.'),
   ('Thị trường Việt Nam', 'Cục Thống kê, 12/2026: khách quốc tế. BCG, dẫn trên CafeF, 10/2026: chi mua sắm. Khảo sát của HIA: Gen Z, giá quà lưu niệm.'),
   ('Mô hình immersive', 'Bảo tàng Nghệ thuật Cleveland, 5/2019. Euronews, 10/2022: game Father and Son. Newsis, 7/2022: phòng chiếu số Hàn Quốc. Việt Nam: Báo Văn hóa, 8/2026 (177 bảo tàng), 12/2026 (tour đêm); SGGP (giá vé).'),
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
   ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Tượng Ganesha: Bảo tàng Điêu khắc Chăm Đà Nẵng. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
-  ('Hình ảnh', 'Phối cảnh, màn hình, bảng tính là minh hoạ. Trang 17 (Wikimedia Commons, đã cắt): Cleveland Museum of Art, CC BY 4.0; Prenn, CC BY-SA 3.0; Lalupa, CC BY-SA 4.0; Richard Mortel, CC BY 2.0.')]
+  ('Hình ảnh', 'Phối cảnh là minh hoạ. Wikimedia, đã cắt, chỉnh màu. Trang 6: Ltn12345, BY-SA 4.0; Supanut Arunoprayote, BY 4.0; Mortel, BY 2.0. Trang 16: CMA, BY 4.0; Prenn, BY-SA 3.0; Lalupa, BY-SA 4.0; Mortel, BY 2.0 (giấy phép CC).')]
 S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', '')
 
 # thứ tự trang theo bản người dùng đã xếp trong Slides
-ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh ip-hub quyen hia-store dich-vu kha-thi hanh-trinh phong-immersive nguon-thu phuong-an loi-moi nguon'.split()
+ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh ip-hub hia-store dich-vu kha-thi hanh-trinh phong-immersive nguon-thu phuong-an loi-moi nguon'.split()
+SLIDES = [x for x in SLIDES if x[0] != 'quyen']  # người dùng đã gỡ trang Quyền trong Slides
 assert sorted(ORDER) == sorted(i for i, _ in SLIDES)
 SLIDES.sort(key=lambda x: ORDER.index(x[0]))
-SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'doi-tuong'}, 's3': {'description': P3, 'start': 'giai-phap'}}
+SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'doi-tuong'}, 's3': {'description': P3, 'start': 'giai-phap'}, 's4': {'description': P4, 'start': 'dich-vu'}}
 
 # trang người dùng đã sửa tay trong Slides: live/<id>.html thay cho bản dựng ở trên, sửa tiếp thì sửa trong tệp đó
 SLIDES = [(i, open(f'{H}/live/{i}.html').read() if os.path.exists(f'{H}/live/{i}.html') else h) for i, h in SLIDES]
+
+# dấu phần 1–4 bên phải: từ trang dich-vu trở đi thuộc phần 4
+_sn = lambda h, n: re.sub(r'(<div class="sn"[^>]*?)aria-label="[^"]*"([^>]*>).*?</div>', lambda m: f'{m[1]}aria-label="Phần {n}: {(P1, P2, P3, P4)[n-1]}"{m[2]}' + ''.join(f'<p class="{"on" if k == n else ""}">{k}</p>' for k in (1, 2, 3, 4)) + '</div>', h)
+_pt = lambda i: 1 if ORDER.index(i) < ORDER.index('doi-tuong') else 2 if ORDER.index(i) < ORDER.index('giai-phap') else 3 if ORDER.index(i) < ORDER.index('dich-vu') else 4
+SLIDES = [(i, _sn(h, _pt(i))) for i, h in SLIDES]

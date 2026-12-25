@@ -32,7 +32,7 @@ const pp=$$('.pi-pin'),pl=$$('.pi-i'),pi=n=>{pick(pp,n);pick(pl,n)};pp.forEach((
 /* bốn lớp dữ liệu */
 const qs=$$('[data-qh]'),QT=['Quyền sở hữu và quản lý hiện vật không thay đổi trong suốt quá trình hợp tác.','HIA bàn giao đầy đủ cho bảo tàng, giữ bản sao để phát triển sản phẩm trong danh mục đã thống nhất.','Bảo tàng nhận bản sao để lưu trữ, nghiên cứu. Khai thác ngoài phạm vi thoả thuận cần hai bên đồng ý bằng văn bản.','Quyền này không bao gồm tài liệu gốc, dữ liệu số hoá và dữ liệu chuẩn hoá đã dùng để sáng tạo.'];
 const qi=n=>{pick(qs,n);$('[data-qh-out]').textContent=QT[n]};
-qs.forEach((e,i)=>{e.setAttribute('aria-label',$('h3',e).textContent+': '+$('.o',e).textContent);btn(e,()=>qi(i))});qi(0);
+qs.forEach((e,i)=>{e.setAttribute('aria-label',$('h3',e).textContent+': '+$('.o',e).textContent);btn(e,()=>qi(i))});if(qs.length)qi(0);
 
 /* bảng tính nguồn thu */
 const N=k=>$(`[data-nt=${k}]`),pr=[],mk=(k,lb,min,max,step,v)=>{const r=N(k),i=document.createElement('input');Object.assign(i,{type:'range',min,max,step,value:v});i.setAttribute('aria-label',lb);r.append(i);pr.push(()=>{const x=(i.value-min)/(max-min)*640+16;$('.f',r).style.width=x+'px';$('.b',r).style.left=x+'px'});i.oninput=calc;return i};
