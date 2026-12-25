@@ -14,8 +14,7 @@ def S(id, cls, part, kicker, title, body, note, foot='', grid=False, w=False):
 <h2 class="title{' w' if w else ''} rise" style="--i:1">{title}</h2>
 {body}
 {sn}{MK}
-{f}
-<aside>{note}</aside>
+{f}{chr(10)+'<aside>'+note+'</aside>' if note else ''}
 </section>
 '''))
 
@@ -116,7 +115,7 @@ S('doi-tuong', '', 2, 'Đơn vị quản lý di sản', 'Ba nhóm đơn vị <i>
   '<div class="seg4 seg3">' + sg('01','#591B0E','bt','Bảo tàng công lập','Giữ sưu tập lớn và đội ngũ chuyên môn. Cần làm mới cách kể chuyện, phục vụ học sinh và khách quốc tế trong khuôn khổ ngân sách.','Phù hợp: phòng trải nghiệm, trưng bày tương tác, chương trình học đường.')
   + sg('02','#7F3D11','dt','Ban quản lý di tích, di sản','Không gian gốc là hiện vật lớn nhất và cũng dễ tổn thương nhất. Cần thêm nội dung mà không can thiệp vào kết cấu di tích.','Phù hợp: AR tại điểm, trình chiếu không chạm, thuyết minh số đa ngữ.')
   + sg('03','#9E3412','st','Bảo tàng tư nhân, nhà sưu tập','Sưu tập riêng, câu chuyện riêng, quyết định nhanh. Cần đưa sưu tập ra công chúng rộng hơn và có nguồn thu để duy trì.','Phù hợp: triển lãm số, trải nghiệm lưu động, cấp quyền thiết kế sản phẩm.') + '</div>',
-  'HIA hướng tới ba nhóm. Bảo tàng công lập có sưu tập và chuyên gia nhưng phải tính theo ngân sách. Ban quản lý di tích cần giải pháp không xâm lấn. Bảo tàng ngoài công lập và nhà sưu tập cần đưa sưu tập ra công chúng rộng hơn. Khi trình bày, hỏi người nghe thuộc nhóm nào để chọn ví dụ phù hợp ở các trang sau.', grid=True)
+  '', grid=True)
 
 # ---------- 7. Cơ hội ----------
 S('co-hoi', '', 2, 'Cơ hội', 'Chính sách mới trong thời kỳ <i>công nghiệp Văn hoá</i>',
@@ -141,7 +140,7 @@ S('so-sanh', '', 2, 'Tiềm năng thương mại', 'Hiện vật là tài sản 
   + ''.join(f'<div class="tn-col"><p class="tn-bv">{v}</p><div class="tn-b" style="height:{h}px"></div><p class="tn-by">{y}</p></div>' for y, v, h in bars)
   + f'</div><p class="tn-s">{cap}</p><div class="tn-cc"><p class="tn-big">{big}</p><p class="tn-s">{d}</p></div></div>' for n, (a, b, bars, cap, big, d) in enumerate(TB, 2))
   + '<div class="tn-c me rise" style="--i:4"><h3>Việt Nam đang có nhu cầu</h3>' + ''.join(f'<div class="tn-r"><p class="tn-rv">{v}</p><p class="tn-rd">{d}</p></div>' for v, d in TN) + '</div></div>',
-  'Hai cột đầu là bằng chứng hiện vật tạo ra doanh thu lớn. MU:DS tăng từ 21,3 lên 41,3 tỷ won trong năm 2025, một phần nhờ làn sóng văn hoá Hàn. Cố Cung đạt khoảng 1,5 tỷ tệ năm 2017 theo lời giám đốc khi đó; có nguồn khác nêu trên 1 tỷ tệ do khác phạm vi tính. Số năm 2013 và 2016 lấy từ báo cáo tư vấn được báo chí dẫn lại. Hai số khác năm và khác phạm vi, không dùng để xếp hạng. Cột bên phải cho thấy Việt Nam có khách và có nhu cầu, nhưng thiếu sản phẩm chính hãng. Số Gen Z và mức chênh giá lấy từ khảo sát của HIA. Khi được hỏi về cách tổ chức: MU:DS do một quỹ điều hành toàn bộ, Cố Cung để nhiều đơn vị cùng khai thác và năm 2018 từng gây nhầm lẫn về nguồn chính thức, vì vậy HIA đề xuất một đầu mối cấp quyền.')
+  '')
 
 # ---------- 9. Tiềm năng của immersive ----------
 IM = [('Indianapolis, Hoa Kỳ', 'THE LUME, Bảo tàng Newfields', '235.000', 'lượt khách', 'Hơn 8.600 lượt mua, gia hạn thẻ hội viên trong bốn tháng đầu', 'Triển lãm đông khách nhất trong 140 năm của bảo tàng'),
@@ -151,7 +150,7 @@ S('kinh-nghiem', 'dark', 2, 'Tiềm năng của immersive', 'Immersive lan toả
   '<div class="im">' + ''.join(f'<div class="im-c rise" style="--i:{i+2}"><p class="im-p">{p}</p><h3>{h}</h3><p class="im-n">{n} <span>{u}</span></p><p class="im-k">Thương mại</p><p class="im-d">{a}</p><p class="im-k">Lan toả</p><p class="im-d">{b}</p></div>' for i, (p, h, n, u, a, b) in enumerate(IM)) + '</div>'
   + '<div class="im-v"><div class="im-g rise" style="--i:5;min-width:0;width:821px;height:223px;box-sizing:border-box"><h3>Khoảng trống tại Việt Nam</h3><p>Nhiều bảo tàng, khu di tích có không gian rộng, nhiều chỗ cho trải nghiệm tương tác. Một số nơi đã có 3D mapping, VR, nhưng triển khai còn sơ sài, vận hành công nghệ chưa mượt mà và thiếu yếu tố sáng tạo.</p></div>'
   + '<div class="im-g me rise" style="--i:6;min-width:0;width:821px;height:219px;box-sizing:border-box"><h3>Nguồn thu mới cho thiết chế văn hoá</h3><p>Tour đêm 3D mapping ở Bảo tàng Chứng tích Chiến tranh: vé <b>150.000 đ</b>, vé tham quan thường <b>40.000 đ</b>. <b>853 vé</b> được đặt trong 1,5 ngày đầu mở bán.</p></div></div>',
-  'Ba trường hợp cho thấy immersive vừa bán được vé, vừa đưa bảo tàng đến công chúng mới. Newfields: số khách do đơn vị vận hành công bố, báo Indianapolis Business Journal dẫn lại; triển lãm Van Gogh, 7/2021 đến 5/2022. Triển lãm sau còn khoảng 120.000 khách, nên nội dung cần làm mới đều đặn. Orsay: trải nghiệm VR “Một tối với các hoạ sĩ Ấn tượng, Paris 1874”, năm 2024; tỷ lệ 96% là khảo sát do bảo tàng đặt hàng một viện độc lập. teamLab Planets: 4/2023 đến 3/2024, là bảo tàng nghệ thuật số, không trưng bày hiện vật. Ba nơi đều không công bố doanh thu riêng của phần immersive. Việt Nam có 177 bảo tàng, hơn 4 triệu tài liệu, hiện vật. Nhận xét về cách triển khai hiện nay là đánh giá của HIA, nên nói về mặt bằng chung và không nêu tên bảo tàng cụ thể. Chưa tìm thấy bảo tàng nào công bố doanh thu riêng từ immersive, đây là điều HIA có thể giúp đo từ dự án đầu tiên. Tour đêm tại Bảo tàng Chứng tích Chiến tranh không phải dự án của HIA.', 'Nguồn đầy đủ ở trang cuối')
+  '', 'Nguồn đầy đủ ở trang cuối')
 
 # ---------- 11. Thách thức ----------
 svg = lambda p: f'<svg width="72" height="72" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#9E3412" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">{p}</g></svg>'
@@ -165,7 +164,7 @@ CH = [('Hiện vật và thương mại hoá', '<path d="M18 12 H78 V84 H18 Z M1
     ('Thiếu nguồn lực triển khai', 'Chưa đủ tài nguyên, con người, công cụ để nghiên cứu và đầu tư.')])]
 S('thach-thuc', 'alt', 2, 'Thách thức', 'Hai nhóm thách thức <i>của bảo tàng</i>',
   '<div class="tt">' + ''.join(f'<div class="tt-g{" b" if g else ""} rise" style="--i:{g+2}"><div class="tt-h">{svg(p).replace("#9E3412", "#F3D27A") if g else svg(p)}<h3>{t}</h3></div>' + ''.join(f'<div class="tt-r" data-ch="{g*3+k}"><p class="n">{k+1}</p><div><p class="t">{h}</p><p class="d">{d}</p></div></div>' for k, (h, d) in enumerate(R)) + '</div>' for g, (t, p, R) in enumerate(CH)) + '</div>',
-  'Hai nhóm thách thức. Nhóm bên trái là hiện vật và việc thương mại hoá hiện vật. Nhóm bên phải là khai thác trải nghiệm tương tác: khách chưa đắm chìm, chi phí cao, tiền vé không đủ để đầu tư thêm và duy trì, thiếu nguồn lực để tự nghiên cứu và triển khai. Nên hỏi người nghe đang vướng nhất ở điểm nào. Trong bản tương tác, bấm vào từng dòng để xem hướng xử lý của HIA. Đây là nhận định của HIA để cùng trao đổi, chưa phải kết quả khảo sát.', grid=True)
+  '', grid=True)
 
 # ---------- 10. Giải pháp ----------
 GP = [('Trải nghiệm tương tác và immersive', 'Thiết kế, sản xuất và lắp đặt phòng chiếu immersive, bàn chạm, AR, trò chơi khám phá, xây dựng từ chính hiện vật và hồ sơ khoa học của bảo tàng.'),
@@ -211,7 +210,7 @@ KT = [('Bước một', 'Showcase BST/hiện vật đặc sắc', 'Bản 3D, bà
   ('Dài hạn', 'Phòng immersive cố định', 'Đầu tư khi thí điểm đã có số liệu về khách.', 'Bảo tàng Quốc gia Hàn Quốc, Seoul', 'Hơn 800.000', 'lượt khách sau hai năm mở phòng chiếu số', 'Tháp đá Gyeongcheonsa trong Bảo tàng Quốc gia Hàn Quốc')]
 S('kha-thi', 'dark', 3, 'Khả thi tại Việt Nam', 'Mô hình trải nghiệm tương tác theo từng giai đoạn',
   '<div class="kt4">' + ''.join(f'<div class="kt rise" style="--i:{i+2}"><img src="{{{{kt{i+1}}}}}" alt="{al}"><div class="kt-t"><p class="b">{b}</p><h3>{h}</h3><p class="d">{d}</p><div class="rf"><p class="pl">{pl}</p><p class="num">{n}</p><p class="s">{x}</p></div></div></div>' for i, (b, h, d, pl, n, x, al) in enumerate(KT)) + '</div>',
-  'Bốn mô hình xếp theo thứ tự nên làm, quy mô và mức đầu tư tăng dần từ trái sang phải. Mỗi bước có một bảo tàng đang làm tương tự; không phải dự án của HIA. Cleveland: khảo sát của bảo tàng, 11/2017 đến 1/2018, công bố 5/2019; 76% tính trên khách có vào phòng ArtLens. Chứng tích Chiến tranh: 853 vé đặt trong gần 1,5 ngày đầu, từ 1/12/2026, theo Báo Văn hóa; 150.000 đồng là giá vé người lớn. Napoli: lượt tải, không phải lượt khách; người chơi mở thêm nội dung khi có mặt tại bảo tàng. Hàn Quốc: phòng chiếu số mở 5/2020, vượt 800.000 lượt khách vào 7/2022 theo Newsis, chưa tìm thấy số mới hơn. Ảnh chụp không gian bảo tàng; ảnh bước hai và bước bốn không phải ảnh tour đêm hay phòng chiếu. Thứ tự ưu tiên là đánh giá sơ bộ, cần khảo sát từng bảo tàng.',
+  '',
   )
 SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<div class="eyebrow rise"><div class="rule"></div><p class="kicker">Khả thi tại Việt Nam</p></div>\n', '').replace('style="--i:1">Mô hình', 'style="--i:1;translate:0 -1px">Mô hình'))
 
@@ -305,7 +304,7 @@ S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Quyền của mỗi bên đối
 <div class="qh-l">''' + ''.join(f'<div class="qh-p rise" style="--i:{i+3}"><p class="n">{i+1}</p><div><h3>{h}</h3><p class="d">{d}</p></div></div>' for i, (h, d) in enumerate([
   ('Thống nhất danh mục trước khi khai thác', 'Biên bản đồng thuận ghi rõ từng hiện vật, loại dữ liệu, mục đích, phạm vi và thời hạn.'),
   ('HIA chi trả kinh phí xây dựng dữ liệu', 'Bảo tàng không phải hoàn trả kinh phí này. Doanh thu sản phẩm được đối soát hằng quý.')])) + '</div>',
-  'Trang này trả lời câu hỏi bảo tàng thường đặt ra đầu tiên: dữ liệu số hoá thuộc về ai. Bảng chia dữ liệu thành bốn lớp. Tài liệu gốc thuộc sở hữu toàn dân, do bảo tàng quản lý, và không thay đổi khi hợp tác. Dữ liệu số hoá là ảnh và file 3D nguyên bản: hai bên đồng sở hữu, bảo tàng là chủ quản, HIA bàn giao đầy đủ và được giữ bản sao để phát triển sản phẩm trong danh mục đã thống nhất. Dữ liệu chuẩn hoá do hai bên đồng sở hữu; bảo tàng nhận bản sao để lưu trữ, nghiên cứu, quản lý. Dữ liệu sáng tạo thuộc đơn vị thiết kế, chỉ với phần do đơn vị đó sáng tạo. Bên dưới là hai nguyên tắc vận hành. Hai bên cùng thống nhất danh mục hiện vật trước khi khai thác. HIA không tự chuyển dữ liệu cho bên thứ ba. Đối tác thiết kế, sản xuất được nhận dữ liệu khi biên bản đồng thuận đã ghi rõ việc cho phép. Với các bên khác, HIA gửi hồ sơ đề nghị; bảo tàng trả lời bằng văn bản trong 10 ngày làm việc kể từ ngày nhận đủ hồ sơ, hết hạn mà chưa có văn bản thì coi là không đồng ý. Sản phẩm làm giống hiện vật phải có ít nhất một đặc điểm khác so với hiện vật, không dùng bản sao di vật, cổ vật, bảo vật quốc gia vì mục đích lợi nhuận. Đây là khung nguyên tắc đề xuất; điều khoản áp dụng theo thoả thuận ký với từng bảo tàng.', 'Khung nguyên tắc đề xuất, điều khoản cụ thể theo thoả thuận với từng bảo tàng', w=True)
+  '', 'Khung nguyên tắc đề xuất, điều khoản cụ thể theo thoả thuận với từng bảo tàng', w=True)
 
 # ---------- 15. HIA Store ----------
 HS = [('cot', 'Tiết kiệm chi phí', 'Không phải tự xây và vận hành một website bán hàng riêng.'),
@@ -314,7 +313,7 @@ HS = [('cot', 'Tiết kiệm chi phí', 'Không phải tự xây và vận hành
 S('hia-store', '', 3, 'HIA Store', 'Nền tảng shop online tích hợp cho Bảo tàng&nbsp;',
   '''<div class="hs-w rise" style="--i:2"><div class="hs-bar"><div></div><div></div><div></div><p>HIA Store: nền tảng merch di sản</p></div><div class="hs-im"><img src="{{store2}}" alt="Trang chủ HIA Store, bản demo"></div></div>
 <div class="hs-l">''' + ''.join(f'<div class="hs-p rise" style="--i:{i+3}"><div class="ic">{ihi(IC[k], "#F7F3EA")}</div><div><h3>{h}</h3><p class="d">{d}</p></div></div>' for i, (k, h, d) in enumerate(HS)) + '</div>',
-  'Trang này dành cho bảo tàng chưa có kênh bán hàng trực tuyến. Thay vì tự xây website, bảo tàng đưa sản phẩm lên HIA Store, nền tảng bán sản phẩm di sản của HIA. Ba lợi ích: tiết kiệm chi phí, dùng ngay công cụ có sẵn, đối soát minh bạch qua mã trên từng sản phẩm và báo cáo hằng quý. Ảnh là giao diện bản demo. Nếu được hỏi về phí mở gian hàng hoặc tỷ lệ chia, trả lời rằng hai bên thống nhất trong hợp đồng.')
+  '')
 
 # ---------- 17. Nguồn thu ----------
 TINHVE = 'https://claude.ai/artifact/GZCQgjy5qS4QQWf4siegMp'  # tools/museum/tinh-ve.html, nhúng trong trang
@@ -333,7 +332,7 @@ S('nguon-thu', '', 3, 'Bài toán kinh tế', '@@',
 <p class="nt-nt">Lợi nhuận là doanh thu trừ hết các chi phí. Tỷ lệ chia sẻ 50/50, lượt khách và mức chi phí là giả định. Giá vé tham chiếu tour đêm ở Bảo tàng Chứng tích Chiến tranh.</p></div>
 <p class="nt-b rise" style="--i:4;left:128px"><b>Cửa hàng tại bảo tàng:</b> lợi nhuận bán lẻ, thoả thuận riêng</p>
 <p class="nt-b rise" style="--i:5;left:928px"><b>Đối soát:</b> mỗi sản phẩm một mã QR/NFC, báo cáo định kỳ</p>'''.replace('@@VE', TINHVE),
-  'Trải nghiệm tại chỗ tạo quan tâm, sản phẩm từ hiện vật biến quan tâm đó thành nguồn thu. Mức 5 phần trăm doanh thu thuần là mức đề xuất đã dùng thống nhất trong tài liệu gửi doanh nghiệp; để tham chiếu, IP bảo tàng tại Mỹ bình quân 6,11 phần trăm theo The Licensing Letter 2018, Bảo tàng Cố cung Đài Bắc 4 đến 10 phần trăm. Bảng tính bên trái là minh hoạ: 250 nghìn đồng nhân 5.000 sản phẩm nhân 5 phần trăm bằng 62,5 triệu đồng. Bảng bên phải là kịch bản giả định khi hai bên cùng khai thác và chia đều lợi nhuận 50/50: vé 150 nghìn đồng nhân 20.000 lượt bằng 3 tỷ đồng; trừ chi phí nội dung, thiết bị, vận hành 60 phần trăm là 1,8 tỷ đồng, còn lợi nhuận 1,2 tỷ đồng; mỗi bên nhận 600 triệu đồng. Căn cứ giá vé: tour đêm của Bảo tàng Chứng tích Chiến tranh, 150 nghìn đồng một vé, 853 vé đặt trong 1,5 ngày đầu mở bán. Đợt mở bán đầu không đại diện cho cả năm, nên 20.000 lượt chỉ là con số để thử, tương đương khoảng 55 khách mỗi ngày. Mức chi phí 60 phần trăm cũng để thử, chưa có báo giá; cần thay bằng dự toán của từng dự án. Hai bên cần thống nhất trong hợp đồng khoản nào được tính là chi phí và cách kiểm tra sổ sách. Nếu bảo tàng tự đầu tư và đặt hàng dịch vụ, bảo tàng hưởng toàn bộ doanh thu vé. Với bảo tàng công lập, chia lợi nhuận trên tài sản công cần đề án được phê duyệt. Kéo các thanh để thử con số khác.', w=True)
+  '', w=True)
 SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<h2 class="title w rise" style="--i:1">@@</h2>\n', '').replace('<div class="foot">', '<div class="foot" style="bottom:auto;top:952px;left:50%;transform:translateX(-50%)">'))
 
 # ---------- 18. Phương án ----------
@@ -357,7 +356,7 @@ PAC = f'<div class="pa-s"><div class="pa-k">{ic("quet")}<p>Số hoá di sản</p
 PAF = pa_fig()
 S('phuong-an', 'alt', 3, 'Phương án hợp tác', '@@',
   '<div class="pa3">' + ''.join(f'<div class="pa rise" style="--i:{i+3}" data-pac="{i}">{PAF[i]}<p class="l">{l}</p><h3>{h}</h3><p class="d">{d}</p>' + (f'<div class="rs"><div class="r"><p>Quý đơn vị</p><p>{b}</p></div><div class="r"><p>HIA</p><p>{c}</p></div></div>' if b else PAC) + '</div>' for i, (l, h, d, b, c) in enumerate(PA)) + '</div>',
-  'Ba phương án. A dành cho đơn vị đã có kinh phí: đặt hàng dịch vụ, thủ tục theo quy định mua sắm. B dành cho đơn vị có không gian nhưng cần đối tác đầu tư; với bảo tàng công lập, việc dùng tài sản công để liên doanh, liên kết cần đề án được cấp có thẩm quyền phê duyệt (Luật Quản lý, sử dụng tài sản công), nên phải xác nhận với pháp chế và cơ quan chủ quản trước. C là cách bắt đầu nhẹ nhất: mở một nhóm tư liệu và nhận phí bản quyền. Ba phương án là khung để trao đổi, có thể kết hợp, ví dụ A và C.')
+  '')
 SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<h2 class="title rise" style="--i:1">@@</h2>\n', ''))
 
 # ---------- 19. Lời mời ----------
@@ -382,7 +381,6 @@ SLIDES.append(('loi-moi', '''<section id="loi-moi" class="dark" lang="vi" data-t
 <div class="sn" aria-label="Phần 3: {P3}"><p class="">1</p><p class="">2</p><p class="on">3</p></div>
 {MK}
 <div class="foot"><img src="{{{{logo-ivory}}}}" alt="Logo HIA"><p class="pg"></p></div>
-<aside>Kết thúc bằng một đề nghị cụ thể và dễ nhận lời: mời bảo tàng chọn một hiện vật để HIA phác thảo trải nghiệm đầu tiên. Bốn bước tiếp theo: gặp và khảo sát, chọn phương án, ký thoả thuận, thí điểm. Cố gắng chốt lịch khảo sát ngay trong buổi trình bày.</aside>
 </section>
 '''))
 
@@ -395,7 +393,7 @@ NG = [('Chính sách trong nước', 'QĐ 1956/QĐ-TTg (9/10/2026), mục 13, 14
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
   ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
   ('Hình ảnh', 'Phối cảnh, màn hình, bảng tính là minh hoạ. Trang 17 (Wikimedia Commons, đã cắt): Cleveland Museum of Art, CC BY 4.0; Prenn, CC BY-SA 3.0; Lalupa, CC BY-SA 4.0; Richard Mortel, CC BY 2.0.')]
-S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', 'Trang phụ lục, chỉ mở khi được hỏi về nguồn. Phần lớn số liệu ở trang 8, 9 và 17 lấy qua trích đoạn báo chí, nên mở lại nguồn gốc trước khi in ấn.')
+S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', '')
 
 # thứ tự trang theo bản người dùng đã xếp trong Slides
 ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh ip-hub quyen hia-store dich-vu kha-thi hanh-trinh phong-immersive nguon-thu phuong-an loi-moi nguon'.split()
