@@ -67,7 +67,6 @@ section.cover { background: linear-gradient(100deg, #1E0A04 0%, #1E0A04 46%, #3A
 .cv-kicker { font-size: 24px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-light); margin-top: 56px; }
 .cv-col h1 { font-family: var(--serif); font-size: 112px; line-height: 1.02; font-weight: 600; letter-spacing: -1.5px; color: var(--paper); margin-top: 22px; }
 .cv-col h1 i { font-style: italic; font-weight: 500; color: var(--champagne); }
-.cv-sub { font-size: 30px; line-height: 1.42; color: var(--on-dark); margin-top: 30px; width: 700px; }
 .sw { width: 128px; display: flex; flex-direction: column; gap: 8px; animation: rise 0.7s cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(1.2s + var(--i, 0) * 120ms); }
 .sw div { width: 128px; height: 72px; border-radius: 6px; border: 1px solid rgba(243,210,122,0.35); }
 .sw p { font-size: 24px; color: var(--on-dark); font-variant-numeric: tabular-nums; letter-spacing: 0; white-space: nowrap; }
