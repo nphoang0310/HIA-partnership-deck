@@ -354,7 +354,7 @@ SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<h2 class="title rise" style
 # ---------- 19. Lời mời ----------
 LM_FR = '<path d="M24 54 V24 H54 M336 24 H366 V54 M366 182 V212 H336 M54 212 H24 V182" fill="none" stroke="#F7F3EA" stroke-width="4"/>'
 LM_SV = lambda alt, x: f'<svg width="390" height="236" viewBox="0 0 390 236" data-alt="{alt}">{x}</svg>'
-LM_F = ['<img src="{{lamp}}" style="object-position:50% 8%" alt="Hiện vật được khảo sát trong sưu tập">' + LM_SV('decorative', LM_FR),
+LM_F = ['<img src="{{lamp}}" style="position:absolute;left:0;top:-36px;height:676px" alt="Hiện vật được khảo sát trong sưu tập">' + LM_SV('decorative', LM_FR),
   '<div class="lm-abc"><p>A</p><p class="o">B</p><p>C</p></div>',
   LM_SV('Bản thoả thuận có hai chữ ký', '<path d="M112 22 H248 L278 52 V236 H112 Z" fill="#F7F3EA"/><path d="M248 22 V52 H278 Z" fill="#D9C9A3"/><path d="M136 62 H222 M136 86 H254 M136 108 H254 M136 130 H226" stroke="#C9B78E" stroke-width="6" stroke-linecap="round"/><path d="M134 190 C142 164 152 166 148 186 C145 202 158 176 166 180 C172 184 168 194 180 184" fill="none" stroke="#9B2D12" stroke-width="4" stroke-linecap="round"/><path d="M208 188 C214 166 228 166 220 188 C216 200 232 172 238 182 C242 192 248 184 256 180" fill="none" stroke="#C98A1F" stroke-width="4" stroke-linecap="round"/><path d="M132 206 H184 M206 206 H258" stroke="#591B0E" stroke-width="2"/>'),
   '<img src="{{room}}" style="width:640px;max-width:none;object-fit:cover;object-position:0 40%" alt="Khách tham quan trong phòng chiếu immersive">']
