@@ -427,6 +427,7 @@ section.night .hint, section.dark .hint { color: var(--champagne); }
 .tt-h h3 { font-family: var(--serif); font-size: 38px; line-height: 1.15; font-weight: 600; color: var(--red); }
 .tt-g.b .tt-h h3 { color: var(--champagne); }
 .tt-r { box-sizing: border-box; height: 128px; display: grid; grid-template-columns: 52px 1fr; align-items: center; border-top: 1px solid var(--line); }
+.tt-g.r3 .tt-r { height: 170px; }
 .tt-g.b .tt-r { border-top-color: rgba(243,210,122,0.35); }
 .tt-r .n { font-family: var(--serif); font-style: italic; font-size: 44px; line-height: 1; color: var(--red); }
 .tt-g.b .tt-r .n { color: var(--champagne); }
