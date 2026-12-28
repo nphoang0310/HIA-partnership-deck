@@ -167,7 +167,7 @@ S('thach-thuc', 'alt', 2, 'Thách thức', 'Hai nhóm thách thức <i>của b�
 
 # ---------- 10. Giải pháp ----------
 # năm mắt xích của hệ sinh thái, mỗi mắt xích gỡ một thách thức ở trang 10; dịch vụ hỗ trợ nằm ở phần 4
-GP = [('Kho dữ liệu<br>hiện vật số', 'Số hoá một lần, dùng cho trưng bày, giáo dục và phát triển sản phẩm.', 'Đưa hiện vật trong kho đến với công chúng', 'quy-trinh',
+GP = [('Số hoá<br>hiện vật', 'Số hoá một lần, dùng cho trưng bày, giáo dục và phát triển sản phẩm.', 'Đưa hiện vật trong kho đến với công chúng', 'quy-trinh',
    '<ellipse cx="48" cy="24" rx="26" ry="10"/><path d="M22 24V72C22 78 34 82 48 82S74 78 74 72V24M22 40C22 46 34 50 48 50S74 46 74 40M22 56C22 62 34 66 48 66S74 62 74 56"/>'),
   ('HIA IP Hub', 'Nơi cấp quyền khai thác dữ liệu, mỗi tệp ghi rõ phạm vi sử dụng.', 'Có nguồn thu bản quyền từ hiện vật', 'ip-hub',
    '<circle cx="34" cy="48" r="16"/><path d="M50 48H82V62M68 48V58"/>'),
@@ -319,7 +319,7 @@ S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Quyền của mỗi bên đối
 HS = [('cot', 'Tiết kiệm chi phí', 'Không phải tự xây và vận hành một website bán hàng riêng.'),
   ('bang', 'Sẵn công cụ', 'Có gian hàng, giỏ hàng, trang sản phẩm kèm câu chuyện hiện vật.'),
   ('duyet', 'Đối soát minh bạch', 'Mỗi sản phẩm một mã QR/NFC, báo cáo doanh thu hằng quý.')]
-S('hia-store', '', 3, 'HIA Store', 'Nền tảng shop online tích hợp cho Bảo tàng&nbsp;',
+S('hia-store', '', 3, 'trang bán sản phẩm của hia', 'Nền tảng shop online tích hợp cho Bảo tàng&nbsp;',
   '''<div class="hs-w rise" style="--i:2"><div class="hs-bar"><div></div><div></div><div></div><p>HIA Store: nền tảng merch di sản</p></div><div class="hs-im"><img src="{{store4}}" alt="Trang sản phẩm Vòng tay hoạ tiết Đông Sơn trên HIA Store, bản demo" style="height:536px"></div></div>
 <div class="hs-l">''' + ''.join(f'<div class="hs-p rise" style="--i:{i+3}"><div class="ic">{ihi(IC[k], "#F7F3EA")}</div><div><h3>{h}</h3><p class="d">{d}</p></div></div>' for i, (k, h, d) in enumerate(HS)) + '</div>',
   '')
