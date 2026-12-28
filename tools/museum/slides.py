@@ -38,8 +38,8 @@ SLIDES.append(('muc-luc', f'''<section id="muc-luc" class="alt" lang="vi" data-t
 <div class="grid12"></div>
 <h2 class="title rise" style="--i:1;margin-top:60px">Mục lục</h2>
 <div class="ml" style="top:360px">
-<div class="ml-row rise" style="--i:2" data-go="gioi-thieu"><p class="n">01</p><p class="t">{P1}</p><p class="r">Trang 3–5</p></div>
-<div class="ml-row rise" style="--i:3" data-go="doi-tuong"><p class="n">02</p><p class="t">{P2}</p><p class="r">Trang 6–10</p></div>
+<div class="ml-row rise" style="--i:2" data-go="gioi-thieu"><p class="n">01</p><p class="t">{P1}</p><p class="r">Trang 3–6</p></div>
+<div class="ml-row rise" style="--i:3" data-go="co-hoi"><p class="n">02</p><p class="t">{P2}</p><p class="r">Trang 7–10</p></div>
 <div class="ml-on rise" style="--i:4"><div class="ml-row on" data-go="giai-phap"><p class="n">03</p><p class="t">{P3}</p><p class="r">Trang 11–22</p></div>
 <div class="ml-sub" data-go="quy-trinh"><p class="t">Số hoá &amp; khai thác hiện vật</p><p class="r">Trang 12–15</p></div>
 <div class="ml-sub" data-go="dich-vu"><p class="t">Trải nghiệm immersive</p><p class="r">Trang 16–19</p></div></div>
@@ -111,7 +111,7 @@ ic = {'bt': '<path d="M12 46 L60 14 L108 46 Z M20 100 H100 M12 110 H108 M28 54 V
       'dt': '<path d="M14 40 C34 38 46 28 60 14 C74 28 86 38 106 40 M26 42 V104 M94 42 V104 M12 104 H108 M44 104 V72 C44 62 76 62 76 72 V104 M26 58 H94"/>',
       'st': '<path d="M22 30 H98 V100 H22 Z M22 30 L34 14 H86 L98 30 M60 44 C48 56 46 70 60 88 C74 70 72 56 60 44 Z"/>'}
 def sg(no, bg, i, h, p, fit): return f'<div class="segc rise" style="--i:{int(no)+1}"><div class="seg-vis" style="background:{bg}"><p class="seg-no">{no}</p><svg style="left:auto;right:36px" width="120" height="120" viewBox="0 0 120 120" data-alt="decorative"><g fill="none" stroke="#F3D27A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">{ic[i]}</g></svg></div><div class="seg-body"><h3>{h}</h3><p>{p}</p><p class="fit">{fit}</p></div></div>'
-S('doi-tuong', '', 2, 'Đơn vị quản lý di sản', 'Ba nhóm đơn vị <i>HIA mong muốn đồng hành</i>',
+S('doi-tuong', '', 1, 'Đơn vị quản lý di sản', 'Ba nhóm đơn vị <i>HIA mong muốn đồng hành</i>',
   '<div class="seg4 seg3">' + sg('01','#591B0E','bt','Bảo tàng công lập','Giữ sưu tập lớn và đội ngũ chuyên môn. Cần làm mới cách kể chuyện, phục vụ học sinh và khách quốc tế trong khuôn khổ ngân sách.','Phù hợp: phòng trải nghiệm, trưng bày tương tác, chương trình học đường.')
   + sg('02','#7F3D11','dt','Ban quản lý di tích, di sản','Không gian gốc là hiện vật lớn nhất và cũng dễ tổn thương nhất. Cần thêm nội dung mà không can thiệp vào kết cấu di tích.','Phù hợp: AR tại điểm, trình chiếu không chạm, thuyết minh số đa ngữ.')
   + sg('03','#9E3412','st','Bảo tàng tư nhân, nhà sưu tập','Sưu tập riêng, câu chuyện riêng, quyết định nhanh. Cần đưa sưu tập ra công chúng rộng hơn và có nguồn thu để duy trì.','Phù hợp: triển lãm số, trải nghiệm lưu động, cấp quyền thiết kế sản phẩm.') + '</div>',
@@ -420,12 +420,12 @@ ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so
 SLIDES = [x for x in SLIDES if x[0] != 'quyen']  # người dùng đã gỡ trang Quyền trong Slides
 assert sorted(ORDER) == sorted(i for i, _ in SLIDES)
 SLIDES.sort(key=lambda x: ORDER.index(x[0]))
-SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'doi-tuong'}, 's3': {'description': P3, 'start': 'giai-phap'}, 's4': {'description': P4, 'start': 'san-pham'}}
+SECTIONS = {'s1': {'description': P1, 'start': 'cover'}, 's2': {'description': P2, 'start': 'co-hoi'}, 's3': {'description': P3, 'start': 'giai-phap'}, 's4': {'description': P4, 'start': 'san-pham'}}
 
 # trang người dùng đã sửa tay trong Slides: live/<id>.html thay cho bản dựng ở trên, sửa tiếp thì sửa trong tệp đó
 SLIDES = [(i, open(f'{H}/live/{i}.html').read() if os.path.exists(f'{H}/live/{i}.html') else h) for i, h in SLIDES]
 
 # dấu phần 1–4 bên phải: từ trang san-pham trở đi thuộc phần 4
 _sn = lambda h, n: re.sub(r'(<div class="sn"[^>]*?)aria-label="[^"]*"([^>]*>).*?</div>', lambda m: f'{m[1]}aria-label="Phần {n}: {(P1, P2, P3, P4)[n-1]}"{m[2]}' + ''.join(f'<p class="{"on" if k == n else ""}">{k}</p>' for k in (1, 2, 3, 4)) + '</div>', h)
-_pt = lambda i: 1 if ORDER.index(i) < ORDER.index('doi-tuong') else 2 if ORDER.index(i) < ORDER.index('giai-phap') else 3 if ORDER.index(i) < ORDER.index('san-pham') else 4
+_pt = lambda i: 1 if ORDER.index(i) < ORDER.index('co-hoi') else 2 if ORDER.index(i) < ORDER.index('giai-phap') else 3 if ORDER.index(i) < ORDER.index('san-pham') else 4
 SLIDES = [(i, _sn(h, _pt(i))) for i, h in SLIDES]
