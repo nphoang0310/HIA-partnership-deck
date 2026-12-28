@@ -310,7 +310,7 @@ HS = [('cot', 'Tiết kiệm chi phí', 'Không phải tự xây và vận hành
   ('bang', 'Sẵn công cụ', 'Có gian hàng, giỏ hàng, trang sản phẩm kèm câu chuyện hiện vật.'),
   ('duyet', 'Đối soát minh bạch', 'Mỗi sản phẩm một mã QR/NFC, báo cáo doanh thu hằng quý.')]
 S('hia-store', '', 3, 'HIA Store', 'Nền tảng shop online tích hợp cho Bảo tàng&nbsp;',
-  '''<div class="hs-w rise" style="--i:2"><div class="hs-bar"><div></div><div></div><div></div><p>HIA Store: nền tảng merch di sản</p></div><div class="hs-im"><img src="{{store2}}" alt="Trang chủ HIA Store, bản demo"></div></div>
+  '''<div class="hs-w rise" style="--i:2"><div class="hs-bar"><div></div><div></div><div></div><p>HIA Store: nền tảng merch di sản</p></div><div class="hs-im"><img src="{{store4}}" alt="Trang sản phẩm Vòng tay hoạ tiết Đông Sơn trên HIA Store, bản demo" style="height:536px"></div></div>
 <div class="hs-l">''' + ''.join(f'<div class="hs-p rise" style="--i:{i+3}"><div class="ic">{ihi(IC[k], "#F7F3EA")}</div><div><h3>{h}</h3><p class="d">{d}</p></div></div>' for i, (k, h, d) in enumerate(HS)) + '</div>',
   '')
 
