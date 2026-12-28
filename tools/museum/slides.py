@@ -178,8 +178,8 @@ GP = [('Kho dữ liệu<br>hiện vật số', 'Số hoá một lần, dùng cho
   ('HIA Store', 'Gian hàng trực tuyến kèm câu chuyện hiện vật trên từng sản phẩm.', 'Có kênh bán riêng, không cần tự xây website', 'hia-store',
    '<path d="M20 38L26 18H70L76 38M20 38C20 48 34 48 34 38C34 48 48 48 48 38C48 48 62 48 62 38C62 48 76 48 76 38M26 48V80H70V48M42 80V62H54V80"/>')]
 S('giai-phap', 'alt', 3, 'Giải pháp', '05 giải pháp từ <i>hệ sinh thái HIA</i>',
-  '<div class="hs-ln"></div><div class="hs">' + ''.join(
-    f'<div class="hs-c rise" style="--i:{i+2}"' + (f' data-go="{go}"' if go else '') + f'><div class="hs-i"><svg width="60" height="60" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#F3D27A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">{ic}</g></svg></div><h3>{h}</h3><p class="d">{d}</p><div class="hs-g"><p class="k">Lợi ích cho bảo tàng</p><p class="v">{g}</p></div></div>'
+  '<div class="hs-lg rise" style="--i:2"><div class="s"></div><p>Hoạt động của HIA</p><div class="s w"></div><p>Lợi ích của bảo tàng</p></div>\n<div class="hs-ln"></div><div class="hs">' + ''.join(
+    f'<div class="hs-c rise" style="--i:{i+2}"' + (f' data-go="{go}"' if go else '') + f'><div class="hs-i"><svg width="60" height="60" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#F3D27A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">{ic}</g></svg></div><h3>{h}</h3><p class="d">{d}</p><div class="hs-g"><p class="v">{g}</p></div></div>'
     for i, (h, d, g, go, ic) in enumerate(GP)) + '</div>\n'
   '<svg class="hs-ar" width="1384" height="66" viewBox="0 0 1384 66" data-alt="decorative"><path d="M1372 0V38Q1372 52 1358 52H26Q12 52 12 38V18" fill="none" stroke="#C98A1F" stroke-width="3"/><path d="M12 2L22 20H2Z" fill="#C98A1F"/></svg>\n'
   '<p class="hs-b">Phí bản quyền và báo cáo đối soát trở về bảo tàng</p>',
