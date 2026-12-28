@@ -342,8 +342,7 @@ S('nguon-thu', '', 3, 'Bài toán kinh tế', '@@',
 <div class="nt-rh"><p>Chi phí nội dung, thiết bị, vận hành</p><p class="v">60% doanh thu</p></div>
 <div class="nt-rh"><p>Lợi nhuận chia đôi</p><p class="v">1,2 tỷ đồng</p></div>
 <p class="nt-nt">Lợi nhuận là doanh thu trừ hết các chi phí. Tỷ lệ chia sẻ 50/50, lượt khách và mức chi phí là giả định. Giá vé tham chiếu tour đêm ở Bảo tàng Chứng tích Chiến tranh.</p></div>
-<p class="nt-b rise" style="--i:4;left:128px"><b>Cửa hàng tại bảo tàng:</b> lợi nhuận bán lẻ, thoả thuận riêng</p>
-<p class="nt-b rise" style="--i:5;left:928px"><b>Đối soát:</b> mỗi sản phẩm một mã QR/NFC, báo cáo định kỳ</p>'''.replace('@@VE', TINHVE),
+<p class="nt-b rise" style="--i:5;top:888px;left:945px"><b>Đối soát:</b> mỗi sản phẩm một mã QR/NFC, báo cáo định kỳ</p>'''.replace('@@VE', TINHVE),
   '', w=True)
 SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<h2 class="title w rise" style="--i:1">@@</h2>\n', '').replace('<div class="foot">', '<div class="foot" style="bottom:auto;top:952px;left:50%;transform:translateX(-50%)">'))
 
