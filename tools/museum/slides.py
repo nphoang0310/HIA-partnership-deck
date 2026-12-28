@@ -166,14 +166,24 @@ S('thach-thuc', 'alt', 2, 'Thách thức', 'Hai nhóm thách thức <i>của b�
   '', grid=True)
 
 # ---------- 10. Giải pháp ----------
-GP = [('Trải nghiệm tương tác và immersive', 'Phòng chiếu, bàn chạm, AR và trò chơi xây dựng từ chính hiện vật. Vé trải nghiệm tạo thêm nguồn thu, thu hút công chúng đến với bảo tàng.'),
-  ('Số hoá một lần, dùng nhiều lần', 'Bản quét 3D, ảnh và hoa văn vector dùng chung cho trưng bày, giáo dục, truyền thông và thiết kế sản phẩm.'),
-  ('Nội dung được bảo tàng thẩm định', 'Kịch bản, hình ảnh phục dựng và lời thuyết minh chỉ công bố sau khi cán bộ chuyên môn của bảo tàng phê duyệt.'),
-  ('Vận hành, bảo trì và đo lường', 'Đào tạo nhân sự tại chỗ, bảo trì thiết bị, làm mới nội dung theo mùa trưng bày, báo cáo mức độ tham gia của khách.'),
-  ('Nguồn thu từ tài sản trí tuệ', 'Cấp quyền thiết kế sản phẩm qua HIA IP Hub, bán tại cửa hàng bảo tàng và HIA Store, đối soát bằng tem truy xuất.')]
-S('giai-phap', 'alt', 3, 'Giải pháp', '05 giải pháp của HIA&nbsp;',
-  '<div class="g5" style="top:300px;width:1580px">' + ''.join(f'<div class="g5-row rise" style="--i:{i+2};padding:16px 0 17px;align-items:center"><p class="n">0{i+1}</p><div class="g5-h"><h3>{h}</h3></div><p class="g5-d">{d}</p></div>' for i, (h, d) in enumerate(GP[k] for k in (1, 4, 0, 2, 3))) + '</div>',
-  'Năm giải pháp. Hai giải pháp đầu thuộc mảng số hoá và khai thác hiện vật, được trình bày ở các trang ngay sau đây. Giải pháp 3 là trọng tâm của lời mời này, trình bày kỹ ở mảng trải nghiệm tương tác, từ trang 16. Giải pháp 4 áp dụng cho mọi nội dung trước khi công bố. Giải pháp 5 bảo đảm trải nghiệm vận hành bền sau khi bàn giao.')
+# năm mắt xích của hệ sinh thái, mỗi mắt xích gỡ một thách thức ở trang 10; dịch vụ hỗ trợ nằm ở phần 4
+GP = [('Kho dữ liệu<br>hiện vật số', 'Số hoá một lần, dùng cho trưng bày, giáo dục và phát triển sản phẩm.', 'Đưa hiện vật trong kho đến với công chúng', 'quy-trinh',
+   '<ellipse cx="48" cy="24" rx="26" ry="10"/><path d="M22 24V72C22 78 34 82 48 82S74 78 74 72V24M22 40C22 46 34 50 48 50S74 46 74 40M22 56C22 62 34 66 48 66S74 62 74 56"/>'),
+  ('HIA IP Hub', 'Nơi cấp quyền khai thác dữ liệu, mỗi tệp ghi rõ phạm vi sử dụng.', 'Có nguồn thu bản quyền từ hiện vật', 'ip-hub',
+   '<circle cx="34" cy="48" r="16"/><path d="M50 48H82V62M68 48V58"/>'),
+  ('Mạng lưới thiết kế, sản xuất', 'Kết nối nhà thiết kế, làng nghề, xưởng và doanh nghiệp đầu tư.', 'Phát triển sản phẩm dù ít nhân lực chuyên trách', '',
+   '<circle cx="48" cy="24" r="10"/><circle cx="24" cy="70" r="10"/><circle cx="72" cy="70" r="10"/><path d="M43 33L29 61M53 33L67 61M34 70H62"/>'),
+  ('Thẩm định và<br>tem truy xuất', 'Bảo tàng duyệt mẫu trước khi sản xuất, mỗi sản phẩm có một mã QR/NFC.', 'Kiểm soát tính chính thống của sản phẩm', '',
+   '<path d="M48 14L76 24V46C76 64 64 76 48 84C32 76 20 64 20 46V24ZM35 48L45 58L62 39"/>'),
+  ('HIA Store', 'Gian hàng trực tuyến kèm câu chuyện hiện vật trên từng sản phẩm.', 'Có kênh bán riêng, không cần tự xây website', 'hia-store',
+   '<path d="M20 38L26 18H70L76 38M20 38C20 48 34 48 34 38C34 48 48 48 48 38C48 48 62 48 62 38C62 48 76 48 76 38M26 48V80H70V48M42 80V62H54V80"/>')]
+S('giai-phap', 'alt', 3, 'Giải pháp', '05 giải pháp từ <i>hệ sinh thái HIA</i>',
+  '<div class="hs-ln"></div><div class="hs">' + ''.join(
+    f'<div class="hs-c rise" style="--i:{i+2}"' + (f' data-go="{go}"' if go else '') + f'><div class="hs-i"><svg width="60" height="60" viewBox="0 0 96 96" data-alt="decorative"><g fill="none" stroke="#F3D27A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">{ic}</g></svg></div><h3>{h}</h3><p class="d">{d}</p><div class="hs-g"><p class="k">Lợi ích cho bảo tàng</p><p class="v">{g}</p></div></div>'
+    for i, (h, d, g, go, ic) in enumerate(GP)) + '</div>\n'
+  '<svg class="hs-ar" width="1384" height="66" viewBox="0 0 1384 66" data-alt="decorative"><path d="M1372 0V38Q1372 52 1358 52H26Q12 52 12 38V18" fill="none" stroke="#C98A1F" stroke-width="3"/><path d="M12 2L22 20H2Z" fill="#C98A1F"/></svg>\n'
+  '<p class="hs-b">Phí bản quyền và báo cáo đối soát trở về bảo tàng</p>',
+  'Năm giải pháp là năm mắt xích của hệ sinh thái HIA, nối tiếp nhau. Hiện vật được số hoá thành kho dữ liệu, được cấp quyền khai thác qua IP Hub, đến tay mạng lưới thiết kế và sản xuất, được bảo tàng thẩm định, gắn tem truy xuất rồi bán trên HIA Store. Phí bản quyền và báo cáo đối soát quay về bảo tàng. Ba trang sau trình bày quy trình số hoá, IP Hub và HIA Store.')
 
 # ---------- 11. Dịch vụ ----------
 PHONG = 'https://claude.ai/artifact/AEEQ1r3WyFFMorQZnGFByS'  # tools/museum/phong-canh.html, nhúng trong trang
@@ -395,7 +405,7 @@ NG = [('Chính sách trong nước', 'Luật 45/2024/QH15, Điều 74, 75, 77. N
 S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', '')
 
 # ---------- Phát triển sản phẩm merchandise ----------
-S('san-pham', '', 4, 'Phát triển sản phẩm merchandise', 'Từ một hiện vật <i>đến một bộ sưu tập sản phẩm</i>',
+S('san-pham', '', 4, 'Dịch vụ Phát triển sản phẩm merchandise', 'Từ một hiện vật <i>đến một bộ sưu tập sản phẩm</i>',
   '''<div class="md-src rise" style="--i:2"><img src="{{drum}}" alt="Hoa văn mặt trống đồng Ngọc Lũ"><p class="k">Hiện vật gốc</p><p class="v">Trống đồng Ngọc Lũ</p></div>
 <svg class="fade" style="--i:3;position:absolute;left:534px;top:448px" width="44" height="44" viewBox="0 0 44 44" data-alt="decorative"><path d="M6 22 H36 M24 10 L36 22 L24 34" fill="none" stroke="#9E3412" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 <div class="md-ps"><div class="md-p rise" style="--i:3"><img src="{{sp1}}" alt="Túi vải lấy hoa văn trống đồng, hình minh hoạ"><p>Túi vải</p></div><div class="md-p rise" style="--i:4"><img src="{{sp2}}" alt="Khăn lụa lấy hoa văn trống đồng, hình minh hoạ"><p>Khăn lụa</p></div><div class="md-p rise" style="--i:5"><img src="{{sp3}}" alt="Sổ tay, bút ký lấy hoa văn trống đồng, hình minh hoạ"><p>Sổ tay, bút ký</p></div><div class="md-p rise" style="--i:6"><img src="{{sp4}}" alt="Móc khoá lấy hoa văn trống đồng, hình minh hoạ"><p>Móc khoá</p></div></div>
