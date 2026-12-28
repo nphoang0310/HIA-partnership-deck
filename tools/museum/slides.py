@@ -317,7 +317,7 @@ S('quyen', 'alt', 3, 'Quyền và dữ liệu', 'Quyền của mỗi bên đối
 
 # ---------- 15. HIA Store ----------
 HS = [('cot', 'Tiết kiệm chi phí', 'Không phải tự xây và vận hành một website bán hàng riêng.'),
-  ('bang', 'Sẵn công cụ', 'Có gian hàng, giỏ hàng, trang sản phẩm kèm câu chuyện hiện vật.'),
+  ('bang', 'Sẵn công cụ', 'Sẵn đầy đủ các chức năng của một trang thương mại điện tử, Bảo tàng chỉ cần có sản phẩm'),
   ('duyet', 'Đối soát minh bạch', 'Mỗi sản phẩm một mã QR/NFC, báo cáo doanh thu hằng quý.')]
 S('hia-store', '', 3, 'trang bán sản phẩm của hia', 'Nền tảng shop online tích hợp cho Bảo tàng&nbsp;',
   '''<div class="hs-w rise" style="--i:2"><div class="hs-bar"><div></div><div></div><div></div><p>HIA Store: nền tảng merch di sản</p></div><div class="hs-im"><img src="{{store4}}" alt="Trang sản phẩm Vòng tay hoạ tiết Đông Sơn trên HIA Store, bản demo" style="height:536px"></div></div>
@@ -396,7 +396,7 @@ SLIDES.append(('loi-moi', '''<section id="loi-moi" class="dark" lang="vi" data-t
 # ---------- 20. Nguồn ----------
 NG = [('Chính sách trong nước', 'Luật 45/2024/QH15, Điều 74, 75, 77. NĐ 282/2026/NĐ-CP, NĐ 277/2026/NĐ-CP: thông cáo báo chí của Bộ Tư pháp, 7/2026. NQ 299/NQ-CP (29/9/2026), Điều 1 khoản 4đ.'),
   ('Case immersive', 'IBJ, Blooloop, IndyStar: THE LUME, 2021–2022. Musée d’Orsay; Paris Region, 5/2025: VR “Paris 1874”. teamLab, Guinness World Records, 7/2024: teamLab Planets.'),
-  ('Thượng Hải, Cố Cung', 'Thượng Hải: Cục Văn vật Thượng Hải (2017); báo cáo bảo tàng Thượng Hải 2024, dẫn trên Sina, 5/2025; Xinhua, 8/2025. Cố Cung: Xinhua, 5/2018, 2/2019; Zhiyan, 2/2019. USD quy đổi theo tỷ giá bình quân năm.'),
+  ('Doanh thu bảo tàng châu Á', 'Thượng Hải: Sina, 5/2025. MU:DS: Herald, 1/2026. Tam Tinh Đôi: China News, 9/2025. Tô Châu: Sở Văn hoá Giang Tô, 1/2025. Đài Bắc: Artouch. Cố Cung: Xinhua, 2/2019. USD theo tỷ giá bình quân năm.'),
   ('Thị trường Việt Nam', 'Cục Thống kê, 12/2026: khách quốc tế. BCG, dẫn trên CafeF, 10/2026: chi mua sắm. Khảo sát của HIA: Gen Z, giá quà lưu niệm.'),
   ('Mô hình immersive', 'Bảo tàng Nghệ thuật Cleveland, 5/2019. Euronews, 10/2022: game Father and Son. Newsis, 7/2022: phòng chiếu số Hàn Quốc. Việt Nam: Báo Văn hóa, 8/2026 (177 bảo tàng), 12/2026 (tour đêm); SGGP (giá vé).'),
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
