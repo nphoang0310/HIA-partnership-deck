@@ -213,14 +213,17 @@ S('hanh-trinh', '', 3, 'Demo Một hành trình tham quan', 'Trải nghiệm n�
   'Các dịch vụ có giá trị nhất khi nối thành một hành trình. Trang này đi theo khách quốc tế từ trước chuyến đi đến sau khi về nhà. Trong bản tương tác, đổi nhóm khách để xem cùng sáu điểm chạm nhưng nội dung khác cho đoàn học sinh và gia đình. Dữ liệu chỉ thu ở dạng tổng hợp, không định danh; cách thu cụ thể do hai bên thống nhất theo quy định về bảo vệ dữ liệu cá nhân.', w=True)
 
 # ---------- 14. Mô hình khả thi ----------
-KT = [('Bước một', 'Showcase BST/hiện vật đặc sắc', 'Bản 3D, bàn chạm, không đụng đến hiện vật gốc.', 'Bảo tàng Nghệ thuật Cleveland, Mỹ', '76%', 'khách nói phòng ArtLens giúp chuyến thăm hay hơn', 'Khách khám phá hiện vật trên màn hình tương tác ở phòng ArtLens'),
-  ('Bước hai', 'Tour đêm 3D mapping', 'Dùng không gian, kiến trúc sẵn có. Hạng vé riêng.', 'Bảo tàng Chứng tích Chiến tranh, TP.HCM', '853 vé', 'được đặt trong 1,5 ngày đầu mở bán, giá 150.000 đ', 'Mặt trước Bảo tàng Chứng tích Chiến tranh'),
-  ('Bước ba', 'Trò chơi tương tác', 'Nhiệm vụ, giải đố theo hiện vật, chơi trên điện thoại.', 'Bảo tàng Khảo cổ học Quốc gia Napoli, Ý', 'Gần 5 triệu', 'lượt tải Father and Son, game do bảo tàng phát hành', 'Sảnh Meridiana của Bảo tàng Khảo cổ Napoli'),
-  ('Dài hạn', 'Phòng immersive cố định', 'Đầu tư khi thí điểm đã có số liệu về khách.', 'Bảo tàng Quốc gia Hàn Quốc, Seoul', 'Hơn 800.000', 'lượt khách sau hai năm mở phòng chiếu số', 'Tháp đá Gyeongcheonsa trong Bảo tàng Quốc gia Hàn Quốc')]
+KT = [(1, 'Showcase BST/hiện vật đặc sắc', 'Bản 3D, bàn chạm, không đụng đến hiện vật gốc.', 'Bảo tàng Nghệ thuật Cleveland, Mỹ', '76%', 'khách nói phòng ArtLens giúp chuyến thăm hay hơn', 'Khách khám phá hiện vật trên màn hình tương tác ở phòng ArtLens'),
+  (2, 'Tour đêm 3D mapping', 'Dùng không gian, kiến trúc sẵn có. Hạng vé riêng.', 'Bảo tàng Chứng tích Chiến tranh, TP.HCM', '853 vé', 'được đặt trong 1,5 ngày đầu mở bán, giá 150.000 đ', 'Mặt trước Bảo tàng Chứng tích Chiến tranh'),
+  (4, 'Phòng immersive cố định', 'Đầu tư khi thí điểm đã có số liệu về khách.', 'Bảo tàng Quốc gia Hàn Quốc, Seoul', 'Hơn 800.000', 'lượt khách sau hai năm mở phòng chiếu số', 'Tháp đá Gyeongcheonsa trong Bảo tàng Quốc gia Hàn Quốc'),
+  (3, 'Trò chơi tương tác', 'Nhiệm vụ, giải đố theo hiện vật, chơi trên điện thoại.', 'Bảo tàng Khảo cổ học Quốc gia Napoli, Ý', 'Gần 5 triệu', 'lượt tải Father and Son, game do bảo tàng phát hành', 'Sảnh Meridiana của Bảo tàng Khảo cổ Napoli')]
+# chấm mức độ ứng dụng: 1 chấm là dễ, 4 chấm là khó
+def cham(n):
+    return f'<svg style="display:block" width="116" height="31" viewBox="0 0 116 31" role="img" aria-label="Mức độ ứng dụng {n} trên 4" data-alt="Mức độ ứng dụng {n} trên 4">' + ''.join(f'<circle cx="{11+k*30}" cy="15" r="9" fill="{"#E8BC42" if k < n else "none"}" stroke="#E8BC42" stroke-width="2"/>' for k in range(4)) + '</svg>'
 S('kha-thi', 'dark', 3, 'Khả thi tại Việt Nam', 'Mô hình trải nghiệm tương tác theo từng giai đoạn',
-  '<div class="kt4">' + ''.join(f'<div class="kt rise" style="--i:{i+2}"><img src="{{{{kt{i+1}}}}}" alt="{al}"><div class="kt-t"><p class="b">{b}</p><h3>{h}</h3><p class="d">{d}</p><div class="rf"><p class="pl">{pl}</p><p class="num">{n}</p><p class="s">{x}</p></div></div></div>' for i, (b, h, d, pl, n, x, al) in enumerate(KT)) + '</div>',
+  '<div class="kt4">' + ''.join(f'<div class="kt rise" style="--i:{i+2}"><img src="{{{{kt{b}}}}}" alt="{al}"><div class="kt-t">{cham(i+1)}<h3>{h}</h3><p class="d">{d}</p><div class="rf"><p class="pl">{pl}</p><p class="num">{n}</p><p class="s">{x}</p></div></div></div>' for i, (b, h, d, pl, n, x, al) in enumerate(KT)) + '</div>',
   '',
-  )
+  foot='Số chấm thể hiện mức độ ứng dụng, từ dễ đến khó')
 SLIDES[-1] = (SLIDES[-1][0], SLIDES[-1][1].replace('<div class="eyebrow rise"><div class="rule"></div><p class="kicker">Khả thi tại Việt Nam</p></div>\n', '').replace('style="--i:1">Mô hình', 'style="--i:1;translate:0 -1px">Mô hình'))
 
 # ---------- 14. Phòng immersive ----------
@@ -401,7 +404,7 @@ NG = [('Chính sách trong nước', 'Luật 45/2024/QH15, Điều 74, 75, 77. N
   ('Mô hình immersive', 'Bảo tàng Nghệ thuật Cleveland, 5/2019. Euronews, 10/2022: game Father and Son. Newsis, 7/2022: phòng chiếu số Hàn Quốc. Việt Nam: Báo Văn hóa, 8/2026 (177 bảo tàng), 12/2026 (tour đêm); SGGP (giá vé).'),
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
   ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
-  ('Hình ảnh', 'Phối cảnh là minh hoạ. Wikimedia, đã cắt, chỉnh màu. Trang 6: Ltn12345, BY-SA 4.0; Supanut Arunoprayote, BY 4.0; Mortel, BY 2.0. Trang 17: CMA, BY 4.0; Prenn, BY-SA 3.0; Lalupa, BY-SA 4.0; Mortel, BY 2.0 (giấy phép CC).')]
+  ('Hình ảnh', 'Phối cảnh là minh hoạ. Wikimedia, đã cắt, chỉnh màu. Trang 6: Ltn12345, BY-SA 4.0; Supanut Arunoprayote, BY 4.0; Mortel, BY 2.0. Trang 17: CMA, BY 4.0; Prenn, BY-SA 3.0; Mortel, BY 2.0; Lalupa, BY-SA 4.0 (giấy phép CC).')]
 S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', '')
 
 # ---------- Phát triển sản phẩm merchandise ----------
