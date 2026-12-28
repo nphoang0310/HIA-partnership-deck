@@ -96,14 +96,14 @@ IC = ['<circle cx="14" cy="26" r="8"/><path d="M20 20 L34 6 M28 12 L32 16 M24 16
 nodes = ''.join(f'<circle cx="{x}" cy="360" r="46" fill="{"#F3D27A" if i == 0 else "#3A1208"}" stroke="#F3D27A" stroke-width="3"/><g transform="translate({x-20} 340)" fill="none" stroke="{"#591B0E" if i == 0 else "#F3D27A"}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">{IC[i]}</g>' for i, x in enumerate(X))
 gaps = ''.join(f'<p class="cg-gap" style="--i:{i};left:{X[i]+56}px">{t}</p>' for i, t in enumerate(['Tiếp cận dữ liệu gốc', 'Bảo vệ bản quyền', 'Bảo chứng chất lượng', 'Công cụ hỗ trợ', 'Gắn kết giá trị']))
 cols = ''.join(f'<div class="cg-col{" me" if i == 0 else ""} rise" style="--i:{i+2};left:{X[i]-132}px"><p class="n">{i+1}</p><h3>{h}</h3><p class="d">{d}</p></div>' for i, (h, d) in enumerate([
-  ('Nguồn sở hữu &amp; quản lý di sản', 'Bảo tàng, ban quản lý di tích, v.v.'), ('Thiết kế, sáng tạo', 'Studio, hoạ sĩ, nhà thiết kế, v.v.'), ('Thẩm định, bảo chứng', 'Hội đồng chuyên gia, cơ quan quản lý bản quyền, v.v.'), ('Sản xuất', 'Làng nghề, xưởng thủ công, OEM/ODM, v.v.'), ('Phân phối', 'Cửa hàng bảo tàng, khu di tích, kênh trực tuyến, v.v.'), ('Truy xuất, đo lường', 'Tem QR/NFC, đối soát minh bạch.')]))
+  ('Nguồn sở hữu &amp; quản lý di sản', 'Bảo tàng, ban quản lý di tích, v.v.'), ('Thiết kế, sáng tạo', 'Studio, hoạ sĩ, nhà thiết kế, v.v.'), ('Thẩm định, bảo chứng', 'Hội đồng chuyên gia, cơ quan quản lý bản quyền, v.v.'), ('Sản xuất', 'Làng nghề, xưởng thủ công, OEM/ODM, v.v.'), ('Phân phối', 'Cửa hàng bảo tàng, khu di tích, kênh trực tuyến, v.v.'), ('Truy xuất, đo lường', 'Hệ thống truy xuất và đánh giá phản hồi.')]))
 S('chuoi-gia-tri', 'dark', 1, 'Vai trò của HIA', 'Sáu mắt xích rời rạc, <i>HIA kết nối và liên kết</i>',
   f'''<svg style="position:absolute;left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080" aria-label="Chuỗi sáu mắt xích, HIA lấp năm khoảng trống giữa chúng"><path d="M266 360 H1652" stroke="#F3D27A" stroke-width="3" stroke-dasharray="6 8"/>{nodes}</svg>
 {gaps}
 <p class="cg-here" style="left:128px;width:276px;text-align:center">Quý đơn vị ở đây</p>
 {cols}
 <p class="cg-lg fade" style="--i:6"><span></span>Phần HIA tham gia để lấp khoảng trống giữa hai mắt xích trong chuỗi giá trị</p>
-<div class="cg-role rise" style="--i:7"><p class="k">Vai trò của HIA</p><p class="v">Xây dựng trải nghiệm và kho tài nguyên số từ hiện vật, tổ chức thẩm định yếu tố văn hoá, kết nối nhà thiết kế, xưởng sản xuất và kênh phân phối, đối soát minh bạch cho các bên.</p></div>''',
+<div class="cg-role rise" style="--i:7"><p class="k">Vai trò của HIA</p><p class="v">Xây dựng kho tài nguyên thiết kế sáng tạo từ di sản văn hoá, thẩm định yếu tố văn hoá của sản phẩm, kết nối xưởng sản xuất &amp; làng nghề và kênh phân phối, đảm bảo tính minh bạch và chất lượng sản phẩm.</p></div>''',
   'Chuỗi giá trị sản phẩm văn hoá có sáu mắt xích đang rời nhau. Bảo tàng đứng ở mắt xích đầu tiên, là nơi giữ hiện vật và tri thức gốc. HIA lấp năm khoảng trống ở giữa. Nếu mắt xích đầu tiên không tham gia, các mắt xích sau thiếu nguồn chính thống; vì vậy tài liệu này đi thẳng vào điều bảo tàng cần và điều HIA có thể làm.')
 
 # ---------- 6. Đối tượng ----------
