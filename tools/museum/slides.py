@@ -167,15 +167,15 @@ S('thach-thuc', 'alt', 2, 'Thách thức', 'Hai nhóm thách thức <i>của b�
 
 # ---------- 10. Giải pháp ----------
 # năm mắt xích của hệ sinh thái, mỗi mắt xích gỡ một thách thức ở trang 10; dịch vụ hỗ trợ nằm ở phần 4
-GP = [('Số hoá<br>hiện vật', 'Số hoá một lần, dùng cho trưng bày, giáo dục và phát triển sản phẩm.', 'Đưa hiện vật trong kho đến với công chúng', 'quy-trinh',
+GP = [('Số hoá<br>hiện vật', 'Một lần số hoá có thể triển khai bảo tàng số, hỗ trợ cho việc trưng bày, giáo dục, phát triển sản phẩm.', 'Đưa hiện vật ít được biết đến tới công chúng', 'quy-trinh',
    '<ellipse cx="48" cy="24" rx="26" ry="10"/><path d="M22 24V72C22 78 34 82 48 82S74 78 74 72V24M22 40C22 46 34 50 48 50S74 46 74 40M22 56C22 62 34 66 48 66S74 62 74 56"/>'),
-  ('HIA IP Hub', 'Nơi cấp quyền khai thác dữ liệu, mỗi tệp ghi rõ phạm vi sử dụng.', 'Có nguồn thu bản quyền từ hiện vật', 'ip-hub',
+  ('HIA IP Hub', 'Nơi cấp và quản lý quyền khai thác dữ liệu, mỗi hồ sơ hiện vật ghi rõ phạm vi sử dụng.', 'Có nguồn thu bản quyền từ hiện vật', 'ip-hub',
    '<circle cx="34" cy="48" r="16"/><path d="M50 48H82V62M68 48V58"/>'),
-  ('Mạng lưới thiết kế, sản xuất', 'Kết nối nhà thiết kế, làng nghề, xưởng và doanh nghiệp đầu tư.', 'Phát triển sản phẩm dù ít nhân lực chuyên trách', '',
+  ('Mạng lưới thiết kế, sản xuất', 'Kết nối nhà thiết kế, làng nghề, xưởng và doanh nghiệp đầu tư có thể tiếp cận dữ liệu số hoá.', 'Phát triển sản phẩm dù ít nhân lực chuyên trách', '',
    '<circle cx="48" cy="24" r="10"/><circle cx="24" cy="70" r="10"/><circle cx="72" cy="70" r="10"/><path d="M43 33L29 61M53 33L67 61M34 70H62"/>'),
-  ('Thẩm định và<br>tem truy xuất', 'Bảo tàng duyệt mẫu trước khi sản xuất, mỗi sản phẩm có một mã QR/NFC.', 'Kiểm soát tính chính thống của sản phẩm', '',
+  ('Thẩm định và<br>tem truy xuất', 'Bảo tàng duyệt thiết kế trước khi thiết kế được public lên IP hub. Mỗi sản phẩm đầu ra có một mã QR/NFC.', 'Kiểm soát tính chính thống của sản phẩm', '',
    '<path d="M48 14L76 24V46C76 64 64 76 48 84C32 76 20 64 20 46V24ZM35 48L45 58L62 39"/>'),
-  ('HIA Store', 'Gian hàng trực tuyến kèm câu chuyện hiện vật trên từng sản phẩm.', 'Có kênh bán riêng, không cần tự xây website', 'hia-store',
+  ('HIA Store', 'Gian hàng trực tuyến và giải pháp thương mại điện tử trọn gói.', 'Có kênh bán riêng, không cần tự xây website', 'hia-store',
    '<path d="M20 38L26 18H70L76 38M20 38C20 48 34 48 34 38C34 48 48 48 48 38C48 48 62 48 62 38C62 48 76 48 76 38M26 48V80H70V48M42 80V62H54V80"/>')]
 S('giai-phap', 'alt', 3, 'Giải pháp', '05 giải pháp từ <i>hệ sinh thái HIA</i>',
   '<div class="hs-lg rise" style="--i:2"><div class="s"></div><p>Hoạt động của HIA</p><div class="s w"></div><p>Lợi ích của bảo tàng</p></div>\n<div class="hs-ln"></div><div class="hs">' + ''.join(
