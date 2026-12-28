@@ -390,7 +390,7 @@ NG = [('Chính sách trong nước', 'Luật 45/2024/QH15, Điều 74, 75, 77. N
   ('Thị trường Việt Nam', 'Cục Thống kê, 12/2026: khách quốc tế. BCG, dẫn trên CafeF, 10/2026: chi mua sắm. Khảo sát của HIA: Gen Z, giá quà lưu niệm.'),
   ('Mô hình immersive', 'Bảo tàng Nghệ thuật Cleveland, 5/2019. Euronews, 10/2022: game Father and Son. Newsis, 7/2022: phòng chiếu số Hàn Quốc. Việt Nam: Báo Văn hóa, 8/2026 (177 bảo tàng), 12/2026 (tour đêm); SGGP (giá vé).'),
   ('Phí bản quyền', 'Mức 5% là đề xuất của HIA. Tham chiếu: The Licensing Letter 2018, IP bảo tàng bình quân 6,11%; Bảo tàng Cố cung Đài Bắc 4–10%.'),
-  ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Tượng Ganesha: Bảo tàng Điêu khắc Chăm Đà Nẵng. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
+  ('Hiện vật', 'Trống Ngọc Lũ, đèn người quỳ: Bảo tàng Lịch sử Quốc gia. Diễn giải hoa văn trong tài liệu ở dạng giới thiệu, cần chuyên môn duyệt khi dùng chính thức.'),
   ('Hình ảnh', 'Phối cảnh là minh hoạ. Wikimedia, đã cắt, chỉnh màu. Trang 6: Ltn12345, BY-SA 4.0; Supanut Arunoprayote, BY 4.0; Mortel, BY 2.0. Trang 17: CMA, BY 4.0; Prenn, BY-SA 3.0; Lalupa, BY-SA 4.0; Mortel, BY 2.0 (giấy phép CC).')]
 S('nguon', '', 0, 'Phụ lục', 'Nguồn số liệu <i>và ghi chú</i>', '<div class="ng">' + ''.join(f'<div class="ng-r"><p class="k">{k}</p><p class="v">{v}</p></div>' for k, v in NG) + '</div>', '')
 
