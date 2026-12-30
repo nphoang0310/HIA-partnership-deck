@@ -41,6 +41,7 @@
     "kha-thi",
     "kenh-ban",
     "nguon-thu",
+    "phuong-an",
     "giai-phap-dn",
     "ip-hub-dn",
     "so-sanh-thiet-ke",
@@ -49,7 +50,7 @@
     "kenh-ban-dn",
     "loi-ich-kd",
     "chia-doanh-thu",
-    "phuong-an",
+    "phuong-an-dn",
     "loi-moi",
     "nguon"
   ],
@@ -63,16 +64,16 @@
       "start": "so-sanh"
     },
     "s3": {
-      "description": "Giải pháp cho bảo tàng",
+      "description": "Dành cho bảo tàng",
       "start": "giai-phap-bt"
     },
     "s4": {
-      "description": "Giải pháp cho doanh nghiệp sản xuất",
+      "description": "Dành cho doanh nghiệp sản xuất",
       "start": "giai-phap-dn"
     },
     "s5": {
-      "description": "Phương án hợp tác",
-      "start": "chia-doanh-thu"
+      "description": "Lời mời hợp tác",
+      "start": "loi-moi"
     }
   },
   "title": "HIA – Mời hợp tác: doanh nghiệp sản xuất và bảo tàng"
