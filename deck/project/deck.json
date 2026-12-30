@@ -22,21 +22,27 @@
   "lists": "css",
   "order": [
     "cover",
+    "muc-luc",
     "gioi-thieu",
-    "luan-diem",
+    "nguon-luc",
+    "dong-hanh",
+    "he-sinh-thai",
     "mo-hinh",
+    "luan-diem",
+    "thach-thuc",
     "tai-san",
+    "ip-hub",
     "danh-muc",
-    "loi-ich",
-    "loi-ich-kd",
-    "thi-truong",
-    "chia-doanh-thu",
-    "gia-tri-tem",
+    "truy-xuat",
     "so-sanh-thiet-ke",
+    "loi-ich-kd",
+    "chia-doanh-thu",
+    "thi-truong",
+    "gia-tri-tem",
     "kenh-ban",
+    "loi-ich",
     "de-xuat",
     "cam-on",
-    "benchmark",
     "nguon"
   ],
   "sections": {
@@ -45,9 +51,10 @@
       "start": "cover"
     },
     "s2": {
-      "before": null,
+      "before": "tai-san",
       "description": "Thị trường và cách hệ sinh thái vận hành",
-      "start": "mo-hinh"
+      "seq": 0,
+      "start": null
     },
     "s3": {
       "before": null,
@@ -57,11 +64,12 @@
     "s4": {
       "before": null,
       "description": "Chia doanh thu, kênh bán và cách tham gia",
-      "start": "so-sanh-thiet-ke"
+      "start": "kenh-ban"
     },
     "s5": {
+      "before": null,
       "description": "Phụ lục: benchmark và nguồn số liệu",
-      "start": "benchmark"
+      "start": "nguon"
     }
   },
   "title": "HIA – Mời hợp tác khai thác giá trị di sản"
