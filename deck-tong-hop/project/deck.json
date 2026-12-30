@@ -1,18 +1,29 @@
 {
   "v": 5,
+  "attachments": {},
+  "cover": "cover",
   "createdOnFiles": {
-    "v": 1,
-    "at": "2026-12-30T08:53:39Z"
+    "at": "2026-12-30T08:53:39Z",
+    "v": 1
   },
-  "lists": "css",
+  "designSystems": [],
+  "faces": {
+    "be-vietnam-pro": {
+      "family": "Be Vietnam Pro",
+      "href": "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    },
+    "playfair-display": {
+      "family": "Playfair Display",
+      "href": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    }
+  },
   "format": {
-    "v": 1,
     "shared": [
       "project/deck.css"
-    ]
+    ],
+    "v": 1
   },
-  "title": "HIA – Mời hợp tác: doanh nghiệp sản xuất và bảo tàng",
-  "cover": "cover",
+  "lists": "css",
   "order": [
     "cover",
     "muc-luc",
@@ -23,19 +34,21 @@
     "so-sanh",
     "co-hoi",
     "thach-thuc",
-    "hai-ben",
-    "ip-hub",
-    "truy-xuat",
-    "kenh-ban",
+    "giai-phap-bt",
     "quy-trinh",
-    "quyen",
+    "ip-hub",
     "dich-vu",
     "kha-thi",
+    "kenh-ban",
+    "nguon-thu",
+    "giai-phap-dn",
+    "ip-hub-dn",
     "so-sanh-thiet-ke",
+    "truy-xuat",
     "gia-tri-tem",
+    "kenh-ban-dn",
     "loi-ich-kd",
     "chia-doanh-thu",
-    "nguon-thu",
     "phuong-an",
     "loi-moi",
     "nguon"
@@ -50,31 +63,17 @@
       "start": "so-sanh"
     },
     "s3": {
-      "description": "Giải pháp chung",
-      "start": "hai-ben"
+      "description": "Giải pháp cho bảo tàng",
+      "start": "giai-phap-bt"
     },
     "s4": {
-      "description": "Dành cho bảo tàng",
-      "start": "quy-trinh"
+      "description": "Giải pháp cho doanh nghiệp sản xuất",
+      "start": "giai-phap-dn"
     },
     "s5": {
-      "description": "Dành cho doanh nghiệp",
-      "start": "so-sanh-thiet-ke"
-    },
-    "s6": {
       "description": "Phương án hợp tác",
       "start": "chia-doanh-thu"
     }
   },
-  "faces": {
-    "be-vietnam-pro": {
-      "family": "Be Vietnam Pro",
-      "href": "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
-    },
-    "playfair-display": {
-      "family": "Playfair Display",
-      "href": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
-    }
-  },
-  "designSystems": []
+  "title": "HIA – Mời hợp tác: doanh nghiệp sản xuất và bảo tàng"
 }
