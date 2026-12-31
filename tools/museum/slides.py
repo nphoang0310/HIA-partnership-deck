@@ -415,7 +415,7 @@ S('san-pham', '', 4, 'Dịch vụ Phát triển sản phẩm merchandise', 'Phá
   'HIA nhận phát triển trọn gói sản phẩm merchandise cho bảo tàng. Ví dụ trên trang: hoa văn mặt trống đồng Ngọc Lũ được cách điệu để phát triển thành cốc sứ, khăn lụa, sổ tay và lót ly. Đây là ảnh demo. Dịch vụ gồm năm bước: tư vấn danh mục, thiết kế, thẩm định, sản xuất và phân phối. Bảo tàng duyệt mẫu trước khi đưa vào sản xuất.', foot='Ảnh demo sản phẩm, hoạ tiết cách điệu từ mặt trống đồng Ngọc Lũ')
 
 # thứ tự trang theo bản người dùng đã xếp trong Slides
-ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap quy-trinh ip-hub hia-store san-pham dich-vu kha-thi phong-immersive hanh-trinh nguon-thu phuong-an loi-moi nguon'.split()
+ORDER = 'cover muc-luc gioi-thieu vong-gia-tri chuoi-gia-tri doi-tuong co-hoi so-sanh kinh-nghiem thach-thuc giai-phap ip-hub quy-trinh hia-store san-pham dich-vu kha-thi phong-immersive hanh-trinh nguon-thu phuong-an loi-moi nguon'.split()
 SLIDES = [x for x in SLIDES if x[0] != 'quyen']  # người dùng đã gỡ trang Quyền trong Slides
 assert sorted(ORDER) == sorted(i for i, _ in SLIDES)
 SLIDES.sort(key=lambda x: ORDER.index(x[0]))
