@@ -31,13 +31,10 @@
     "nguon-luc",
     "chuoi-gia-tri",
     "hop-tac-nghe-si",
-    "so-sanh-thiet-ke",
     "thach-thuc",
-    "giai-phap",
     "bon-lop-quyen",
     "bao-ve-thu-tuc",
     "lo-trinh",
-    "workshop",
     "truy-xuat",
     "ip-hub",
     "kenh-ban",
@@ -57,7 +54,7 @@
     },
     "s3": {
       "description": "Bảo vệ sáng tạo của xưởng",
-      "start": "giai-phap"
+      "start": "bon-lop-quyen"
     },
     "s4": {
       "description": "Hợp tác thương mại",
