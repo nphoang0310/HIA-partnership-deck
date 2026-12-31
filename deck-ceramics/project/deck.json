@@ -3,8 +3,8 @@
   "attachments": {},
   "cover": "cover",
   "createdOnFiles": {
-    "v": 1,
-    "at": "2026-12-31T03:25:22Z"
+    "at": "2026-12-31T03:25:22Z",
+    "v": 1
   },
   "designSystems": [],
   "faces": {
@@ -52,6 +52,7 @@
       "start": "hop-tac-nghe-si"
     },
     "s3": {
+      "before": null,
       "description": "Bảo vệ sáng tạo của xưởng",
       "start": "bon-lop-quyen"
     },
