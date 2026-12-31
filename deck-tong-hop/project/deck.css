@@ -641,3 +641,8 @@ section.night .tag-mh, section.dark .tag-mh { color: var(--on-dark-2); border-co
 .opc-r.v { background: #F6E7C3; }
 .opc-r.v p:not(.k) { font-weight: 700; }
 .lm-c .lm-f .v { white-space: nowrap; }
+.op-law { top: 316px; }
+.op-law .op-k { font-size: 26px; line-height: 1.3; font-weight: 700; color: var(--gold-ink); margin-bottom: 14px; }
+.op-law .op-ref { font-size: 24px; line-height: 1.35; color: var(--body); margin-top: 14px; }
+.op-law .op .what { font-size: 26px; min-height: 178px; margin-top: 26px; }
+.op-law .op .so { font-size: 25px; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); }
