@@ -764,3 +764,16 @@ section.night .tag-mh, section.dark .tag-mh { color: var(--on-dark-2); border-co
 .ir-c .d { font-size: 25px; line-height: 1.35; color: var(--on-dark); margin-top: 8px; }
 .ir-c.on { background: var(--champagne); border-color: var(--champagne); }
 .ir-c.on .n, .ir-c.on h3, .ir-c.on .d { color: #3A1208; }
+/* ba phương án và bước tiếp theo */
+.pv-ws { position: absolute; left: 128px; top: 282px; width: 1664px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.pv-w { height: 336px; box-sizing: border-box; padding: 20px 30px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); border-top: 5px solid var(--brown); }
+.pv-w .l { font-family: var(--serif); font-style: italic; font-size: 56px; line-height: 1; color: var(--gold); }
+.pv-w h3 { font-size: 29px; line-height: 1.25; font-weight: 700; color: var(--ink); margin-top: 10px; }
+.pv-w .d { font-size: 25px; line-height: 1.38; color: var(--body); margin-top: 10px; }
+.pv-n { position: absolute; left: 128px; top: 640px; font-size: 30px; line-height: 1.2; font-weight: 700; color: var(--gold-ink); }
+.pv-ss { position: absolute; left: 128px; top: 692px; width: 1664px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.pv-s { height: 224px; box-sizing: border-box; padding: 20px 24px; border-radius: 14px; background: var(--deep); }
+.pv-s .t { display: flex; align-items: center; gap: 12px; font-size: 27px; line-height: 1.2; font-weight: 700; color: var(--paper); }
+.pv-s .t span { flex: 0 0 38px; height: 38px; border-radius: 50%; background: var(--gold-light); color: #3A1208; font-size: 24px; display: flex; align-items: center; justify-content: center; }
+.pv-s .k { font-size: 24px; line-height: 1.3; font-weight: 700; color: var(--champagne); margin-top: 12px; }
+.pv-s .g { font-size: 25px; line-height: 1.35; color: var(--on-dark); margin-top: 2px; }
